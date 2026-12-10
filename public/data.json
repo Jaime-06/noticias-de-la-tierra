@@ -1,140 +1,17 @@
 {
-  "generated_at": "2026-12-05T14:53:06.074022+00:00",
-  "date_formatted": "05 de December de 2026",
+  "generated_at": "2026-12-10T21:32:26.413591+00:00",
+  "date_formatted": "10 de December de 2026",
   "sources_count": 18,
-  "edition_title": "El PSOE recompone filas con Armengol mientras el PP perfila las condiciones del traspaso de poder",
-  "daily_briefing": "Buenos días. La resaca electoral del 29-N se asienta sobre dos tableros paralelos: Ferraz intenta contener la sangría interna blindando una gestora de consenso en torno a Francina Armengol, mientras los equipos de Núñez Feijóo aceleran las exigencias de congelación presupuestaria al Gobierno en funciones. En el plano internacional, la tensión militar en el estrecho de Ormuz y el pulso por el control de los microchips entre Washington y Pekín marcan un orden global cada vez más fracturado.",
+  "edition_title": "Relevo histórico en la RAE, transición institucional en Bruselas y nuevo tablero político",
+  "daily_briefing": "Buenos días. La jornada amanece con dos cambios de época bien distintos: la elección de Inés Fernández-Ordóñez como primera directora de la RAE en más de tres siglos y la salida de Benjamín Netanyahu del poder en Israel tras la investidura de Gadi Eisenkot. Mientras tanto, en España, la coreografía del traspaso de poderes traslada a enero la discusión presupuestaria europea mientras PP y Vox perfilan sus acuerdos programáticos.",
   "spain_topics": [
     {
       "id": 1,
-      "category": "Política",
-      "editorial_title": "El Comité Federal del PSOE avala a Francina Armengol al frente de la gestora para contener la crisis interna",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/QMZ6AYY5URCHJCMROUNUZP3BNQ.jpg?auth=53331757cd8589c43aa20c895893d15e5a74b5c13e55e5a5cc9f139f81905b74",
-      "image_caption": "Reunión del Comité Federal del PSOE en Ferraz tras la dimisión de Pedro Sánchez.",
-      "executive_summary": "Tras el golpe electoral del 29-N y la posterior dimisión de Pedro Sánchez, el PSOE ha optado por una salida de contención pactada entre las distintas federaciones territoriales. La elección por unanimidad de Francina Armengol para pilotar la comisión gestora busca evitar el enfrentamiento cainita de 2016 y aplazar el debate sucesorio hasta después de las fiestas navideñas. La consigna oficial apela a la defensa cerrada del legado gubernamental y a levantar un frente de oposición firme ante la previsible coalición de derechas, si bien bajo la superficie persisten las tensiones territoriales y la inquietud por el repliegue parlamentario de la izquierda.",
-      "coverage": {
-        "left": 45,
-        "center": 30,
-        "right": 25
-      },
-      "blindspot": {
-        "has_blindspot": false,
-        "ignored_by": "ninguno",
-        "explanation": ""
-      },
-      "perspectives": [
-        {
-          "source_name": "El País",
-          "bias": "izquierda",
-          "headline": "El PSOE aprueba por unanimidad la gestora pilotada por Armengol: “Ahora más que nunca nos toca defender una democracia fuerte y robusta”",
-          "angle": "Destaca la cohesión interna alcanzada de urgencia y la reivindicación explícita del balance político de Sánchez para frenar divisiones tempranas.",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-aprueba-por-unanimidad-la-gestora-pilotada-por-armengol-ahora-mas-que-nunca-nos-toca-defender-una-democracia-fuerte-y-robusta.html"
-        },
-        {
-          "source_name": "20minutos",
-          "bias": "centro",
-          "headline": "Armengol celebra la \"unidad\" del PSOE en su primer discurso al frente de la gestora: \"Empezamos bien y terminaremos mejor\"",
-          "angle": "Enfoca la noticia en la voluntad de pacificación orgánica y el aplazamiento deliberado de la carrera por el liderazgo.",
-          "url": "https://www.20minutos.es/nacional/armengol-celebra-unidad-psoe-su-primer-discurso-frente-gestora-empezamos-bien-terminaremos-mejor_7070149_0.html"
-        },
-        {
-          "source_name": "El Mundo",
-          "bias": "derecha",
-          "headline": "El PSOE arranca su terapia sin Sánchez: \"La gente está jodida. Hay 14 millones de votos a la derecha\"",
-          "angle": "Subraya la desmoralización de los cuadros socialistas y la magnitud del giro conservador reflejado en las urnas.",
-          "url": "https://www.elmundo.es/espana/2026/12/04/6b12d271e4d4d8e9258b45be.html"
-        }
-      ]
-    },
-    {
-      "id": 2,
-      "category": "Gobierno",
-      "editorial_title": "El PP exige al Ejecutivo en funciones una congelación de nombramientos y gasto en el inicio del traspaso de poderes",
-      "image_url": "https://static.eldiario.es/clip/df7b95a3-ef69-440f-9a71-20b1871a3374_16-9-discover-aspect-ratio_default_0_x878y604.jpg",
-      "image_caption": "Sede de la Presidencia del Gobierno en el complejo de La Moncloa.",
-      "executive_summary": "La maquinaria del traspaso de poderes ha echado a andar con fricciones formales inmediatas. La dirección del Partido Popular, a través del gabinete de Alberto Núñez Feijóo, ha trasladado a Moncloa un memorando de diez folios en el que demanda neutralidad institucional estricta, la entrega detallada del cuadro macroeconómico y la paralización cautelar de cualquier compromiso financiero relevante o designación administrativa. La iniciativa busca acotar al máximo el margen de maniobra de los ministerios salientes y proyectar ante la opinión pública la imagen de un relevo de ciclo inevitable.",
-      "coverage": {
-        "left": 30,
-        "center": 35,
-        "right": 35
-      },
-      "blindspot": {
-        "has_blindspot": false,
-        "ignored_by": "ninguno",
-        "explanation": ""
-      },
-      "perspectives": [
-        {
-          "source_name": "elDiario.es",
-          "bias": "izquierda",
-          "headline": "PSOE y PP vuelven a mantener contactos para la transición del poder y los de Feijóo preparan diez folios de peticiones",
-          "angle": "Analiza las exigencias del PP como una presión preventiva para limitar la acción residual ordinaria del Gobierno saliente.",
-          "url": "https://www.eldiario.es/politica/psoe-pp-mantener-contactos-transicion-feijoo-preparan-diez-folios-peticiones_1_13719168.html"
-        },
-        {
-          "source_name": "La Vanguardia",
-          "bias": "centro",
-          "headline": "El equipo de Feijóo conversa con el Gobierno para exigir neutralidad y transparencia para el traspaso de poder",
-          "angle": "Se centra en los aspectos institucionales y protocolarios del cambio gubernamental y los canales abiertos entre gabinetes.",
-          "url": "https://www.lavanguardia.com/politica/20261205/11701704/equipo-feijoo-contacta-gobierno-exigir-neutralidad-transparencia-traspaso.html"
-        },
-        {
-          "source_name": "ABC",
-          "bias": "derecha",
-          "headline": "El PP pide al Gobierno en funciones que no comprometa gasto ni haga nombramientos durante el traspaso",
-          "angle": "Pone el acento en la vigilancia del gasto público y la necesidad de fiscalizar el legado presupuestario de las carteras ministeriales.",
-          "url": "https://www.abc.es/espana/pp-pide-gobierno-funciones-comprometa-gasto-haga-20261205143146-nt.html"
-        }
-      ]
-    },
-    {
-      "id": 3,
-      "category": "Justicia",
-      "editorial_title": "El Tribunal Supremo desestima la querella de Vox contra Sánchez por el informe de la UCO",
-      "image_url": "https://static.eldiario.es/clip/f324521a-4244-45a5-86ec-0b2304d9e1ef_16-9-discover-aspect-ratio_default_0_x2966y414.jpg",
-      "image_caption": "Fachada principal del Tribunal Supremo en Madrid.",
-      "executive_summary": "La Sala de lo Penal del Tribunal Supremo ha inadmitido de plano la querella presentada por Vox contra el presidente en funciones Pedro Sánchez y el ministro Félix Bolaños, argumentando que la formación ultra se limitó a reproducir extractos parciales de un informe policial que ya está siendo sustanciado en la Audiencia Nacional. La resolución frena, al menos en la cúpula judicial, la ofensiva penal lanzada por las acusaciones populares de la derecha tras las filtraciones de la UCO, mientras la Fiscalía Anticorrupción insiste en escuchar primero a los implicados directos antes de abrir nuevas piezas.",
-      "coverage": {
-        "left": 50,
-        "center": 35,
-        "right": 15
-      },
-      "blindspot": {
-        "has_blindspot": true,
-        "ignored_by": "derecha",
-        "explanation": "La prensa conservadora relega el archivo judicial de la querella de Vox para mantener el foco en las sospechas policiales contra el entorno del Gobierno saliente."
-      },
-      "perspectives": [
-        {
-          "source_name": "elDiario.es",
-          "bias": "izquierda",
-          "headline": "El Supremo rechaza de plano la petición de Vox de imputar a Sánchez y Bolaños por el informe de la UCO",
-          "angle": "Subraya el reproche procesal de los magistrados a la instrumentalización partidista del informe policial.",
-          "url": "https://www.eldiario.es/politica/supremo-rechaza-plano-peticion-vox-imputar-sanchez-bolanos-informe-uco_1_13717204.html"
-        },
-        {
-          "source_name": "Kloshletter",
-          "bias": "centro",
-          "headline": "Anticorrupción frena la imputación de Sánchez hasta que se interrogue a los investigados del caso Leire",
-          "angle": "Resume la cautela de la Fiscalía y la exigencia de diligencias previas antes de atribuir responsabilidades penales.",
-          "url": "https://kloshletter.substack.com/p/anticorrupcion-frena-la-imputacion"
-        },
-        {
-          "source_name": "El Mundo",
-          "bias": "derecha",
-          "headline": "El Tribunal de Cuentas certifica el \"deficiente control interno\" en los gastos del PSOE",
-          "angle": "Prioriza las irregularidades contables y de supervisión orgánica de la etapa de Ábalos y Cerdán sobre las resoluciones judiciales favorables.",
-          "url": "https://www.elmundo.es/espana/2026/12/04/6b12d54afc6c8317278b459e.html"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "category": "Elecciones",
-      "editorial_title": "El escrutinio del voto exterior altera un escaño en A Coruña en favor del PSOE en detrimento del BNG",
-      "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/05/6b1419d87d7414-42899031.r_d.1476-1224-13455.jpeg",
-      "image_caption": "Ana Alvite, nueva diputada electa por A Coruña tras el recuento del CERA.",
-      "executive_summary": "La finalización del recuento del voto CERA (Censo Electoral de Residentes Ausentes) ha deparado variaciones de última hora en el hemiciclo. En Galicia, el PSOE ha arrebatado al Bloque Nacionalista Galego el último diputado en liza por la provincia de A Coruña, que será ocupado por la enfermera Ana Alvite. Aunque el resultado global consolida la mayoría absoluta de la derecha parlamentaria, el vuelco gallego matiza las relaciones de fuerza en el espacio progresista autonómico y evidencia la alta movilización del sufragio exterior en circunscripciones históricamente disputadas.",
+      "category": "Cultura y Derechos",
+      "editorial_title": "Inés Fernández-Ordóñez es elegida primera directora de la RAE en 313 años de historia tras imponerse a Juan Luis Cebrián",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/THGRANCQ6NH7NL77UYIY2RUNYI.png?auth=04651c39cf2717106f0e5f6ba4e54ae86049699e54fbed6cb90190b97e32bb0a",
+      "image_caption": "La filóloga y catedrática Inés Fernández-Ordóñez, elegida por el pleno de la RAE. / El País",
+      "executive_summary": "La elección de la filóloga Inés Fernández-Ordóñez para presidir la Real Academia Española pone fin a más de tres siglos de exclusión femenina en la cúspide institucional. Su victoria frente al perfil gestor y mediático encarnado por Juan Luis Cebrián supone una apuesta explícita de los académicos por el rigor científico, la dialectología viva y el estudio de las variedades del español frente a las inercias corporativas.",
       "coverage": {
         "left": 40,
         "center": 35,
@@ -147,66 +24,203 @@
       },
       "perspectives": [
         {
+          "source_name": "El País",
+          "bias": "izquierda",
+          "headline": "Inés Fernández-Ordóñez hace historia y se convierte en la primera directora de la RAE",
+          "angle": "Destaca el simbolismo histórico de la designación y su trayectoria volcada en escuchar la lengua del mundo rural.",
+          "url": "https://elpais.com/cultura/2026-12-10/ines-fernandez-ordonez-hace-historia-y-se-convierte-en-la-primera-directora-de-la-rae.html"
+        },
+        {
           "source_name": "elDiario.es",
           "bias": "izquierda",
-          "headline": "El PSOE le arrebata al BNG el último diputado por A Coruña con el recuento del voto CERA",
-          "angle": "Destaca la victoria numérica socialista en el exterior y el desgaste relativo del nacionalismo gallego en el tramo final.",
-          "url": "https://www.eldiario.es/galicia/psoe-arrebata-bng-ultimo-diputado-coruna-recuento-voto-cera_1_13718572.html"
+          "headline": "Inés Fernández-Ordóñez gana a Cebrián y se convierte en la primera mujer en dirigir la RAE",
+          "angle": "Enmarca el cónclave como una disputa de modelos entre la primacía de la ciencia lingüística y los intereses empresariales.",
+          "url": "https://www.eldiario.es/cultura/ines-fernandez-ordonez-gana-cebrian-convierte-primera-mujer-dirigir-rae_1_13727871.html"
         },
         {
           "source_name": "20minutos",
           "bias": "centro",
-          "headline": "Quién es Ana Alvite, la enfermera de 25 años que se convierte en nueva diputada del PSOE gracias al CERA",
-          "angle": "Pone el foco en el perfil sociolaboral y generacional de la nueva parlamentaria socialista.",
-          "url": "https://www.20minutos.es/galicia/coruna/quien-es-ana-alvite-enfermera-25-anos-que-se-convierte-nueva-diputada-psoe-gracias-voto-cera_7070193_0.html"
+          "headline": "Inés Fernández-Ordóñez será la primera directora de la RAE: 'La institución no ha sido sensible a los méritos de las mujeres'",
+          "angle": "Recoge las valoraciones de la filóloga sobre el retraso histórico de la institución en reconocer el trabajo femenino.",
+          "url": "https://www.20minutos.es/cultura/ines-fernandez-ordonez-rompe-con-tradicion-sera-primera-mujer-que-dirigira-rae-313-anos-historia_7071859_0.html"
         },
         {
           "source_name": "El Mundo",
           "bias": "derecha",
-          "headline": "Ana Pontón minimiza la pérdida de un escaño del BNG en favor del PSOE tras el voto exterior",
-          "angle": "Subraya la lectura defensiva del Bloque y contextualiza el movimiento dentro del marco general de retroceso de la izquierda.",
-          "url": "https://www.elmundo.es/galicia/2026/12/05/6b1403c8fc6c830a0c8b459f.html"
+          "headline": "Inés Fernández-Ordóñez, primera directora de la RAE en tres siglos de historia: 'La Academia está haciendo bien sus deberes'",
+          "angle": "Subraya la continuidad institucional y la normalidad académica tras su triunfo en la votación final.",
+          "url": "https://www.elmundo.es/papel/2026/12/10/6b1a9cc1fdddff68678b459d.html"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "category": "Instituciones y UE",
+      "editorial_title": "El Consejo Europeo aplaza a enero el debate del presupuesto comunitario a petición de España para coordinar el relevo institucional",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/KCXH2BDK5NMV7B7BEWMIEX2WXI.jpg?auth=5c8002081b6cdea4bc5b40760164e22a6425ed542bea79fe9c75eebeb37bfabe",
+      "image_caption": "Pedro Sánchez y António Costa en una cumbre europea previa. / El País",
+      "executive_summary": "António Costa ha aceptado posponer a la segunda quincena de enero la cumbre sobre el marco financiero plurianual de la Unión Europea tras la carta del Gobierno español en funciones. La decisión busca evitar que un Ejecutivo saliente comprometa la posición de España en partidas comunitarias estratégicas, aunque abre fricciones diplomáticas con socios europeos como Francia y tensiona el relato del traspaso de poderes interno.",
+      "coverage": {
+        "left": 30,
+        "center": 35,
+        "right": 35
+      },
+      "blindspot": {
+        "has_blindspot": true,
+        "ignored_by": "izquierda",
+        "explanation": "La prensa progresista presenta el aplazamiento como un ejercicio de lealtad institucional y pulcritud técnica, mientras la prensa conservadora pone el foco en el malestar diplomático en Bruselas y acusa a Sánchez de incoherencia respecto a citas pasadas."
+      },
+      "perspectives": [
+        {
+          "source_name": "El País",
+          "bias": "izquierda",
+          "headline": "Sánchez logra aplazar a enero la negociación del presupuesto europeo",
+          "angle": "Presenta el movimiento como un traspaso de poderes ordenado para que sea el nuevo presidente quien decida los fondos.",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html"
+        },
+        {
+          "source_name": "La Vanguardia",
+          "bias": "centro",
+          "headline": "Costa aplaza la cumbre europea del presupuesto a petición de Sánchez hasta enero",
+          "angle": "Señala la sorpresa generada en varias cancillerías aliadas y el argumento de salvaguardar un relevo gubernamental limpio.",
+          "url": "https://www.lavanguardia.com/politica/20261210/11705030/costa-cancela-cumbre-dedicada-presupuesto-europeo-peticion-sanchez.html"
+        },
+        {
+          "source_name": "ABC",
+          "bias": "derecha",
+          "headline": "Estupor y críticas en Bruselas por la maniobra de Sánchez",
+          "angle": "Focaliza en el descontento diplomático en la UE y califica la solicitud de maniobra partidista sin precedentes.",
+          "url": "https://www.abc.es/espana/estupor-criticas-bruselas-maniobra-sanchez-20261210183517-nt.html"
+        },
+        {
+          "source_name": "El Mundo",
+          "bias": "derecha",
+          "headline": "La excusa de Sánchez para no votar el reparto presupuestario europeo",
+          "angle": "Cuestiona las justificaciones legales de Moncloa recordando que en legislaturas anteriores se participó en cumbres en funciones.",
+          "url": "https://www.elmundo.es/espana/2026/12/10/6b1afe9421efa067168b456d.html"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "category": "Gobernabilidad y Derechos",
+      "editorial_title": "PP y Vox aceleran sus pactos de investidura con la derogación de la memoria democrática como eje y roces por las exigencias ultras en sanidad",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/CIRGJLYTAVDV3DLLETP5FJA2CE.jpg?auth=eca48f1834188351435820a94fb8df07b029e63e2df0963b72f94ca802ccd82c",
+      "image_caption": "Ester Muñoz en rueda de prensa en la sede de Génova. / El País",
+      "executive_summary": "Los equipos negociadores de Alberto Núñez Feijóo y Santiago Abascal han intensificado sus contactos con la meta de sellar un acuerdo programático antes de Navidad, confirmando la derogación de las leyes de amnistía y de memoria democrática. No obstante, las pretensiones de Vox de imponer la 'prioridad nacional' en el acceso a la sanidad pública han comenzado a levantar críticas tanto en baronías del PP como en comunidades autónomas socialistas.",
+      "coverage": {
+        "left": 40,
+        "center": 30,
+        "right": 30
+      },
+      "blindspot": {
+        "has_blindspot": false,
+        "ignored_by": "ninguno",
+        "explanation": ""
+      },
+      "perspectives": [
+        {
+          "source_name": "El País",
+          "bias": "izquierda",
+          "headline": "El PP confirma que derogará la ley de memoria democrática y la de amnistía",
+          "angle": "Pone el foco en el desmantelamiento de los avances en derechos humanos y memoria histórica pactados con la ultraderecha.",
+          "url": "https://elpais.com/espana/2026-12-10/el-pp-apuesta-a-que-el-23-de-diciembre-ya-habra-acuerdo-con-vox.html"
+        },
+        {
+          "source_name": "elDiario.es",
+          "bias": "izquierda",
+          "headline": "Page critica a Vox por la prioridad nacional en Sanidad: 'Lo único prioritario son los enfermos'",
+          "angle": "Advierte del impacto discriminatorio sobre la salud universal de las condiciones exigidas por el partido de Abascal.",
+          "url": "https://www.eldiario.es/castilla-la-mancha/politica/page-critica-vox-prioridad-nacional-sanidad-unico-prioritario-son-enfermos_1_13726983.html"
+        },
+        {
+          "source_name": "20minutos",
+          "bias": "centro",
+          "headline": "PP y Vox avanzan en un programa conjunto durante sus primeros encuentros presenciales",
+          "angle": "Destaca la sintonía en el ámbito de las medidas socioeconómicas y la cautela compartida sobre el reparto de carteras.",
+          "url": "https://www.20minutos.es/nacional/pp-vox-avanzan-un-programa-conjunto-sus-primeras-reuniones-presenciales-aplazan-debate-sobre-formar-coalicion_7071924_0.html"
+        },
+        {
+          "source_name": "El Mundo",
+          "bias": "derecha",
+          "headline": "PP y Vox confirman las primeras reuniones presenciales: 'El ánimo de entendimiento es total'",
+          "angle": "Enfatiza el pragmatismo de las conversaciones y el avance fluido hacia la formación del nuevo ejecutivo conservador.",
+          "url": "https://www.elmundo.es/espana/2026/12/10/6b1addfffc6c8379328b45a9.html"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category": "Justicia e Integridad",
+      "editorial_title": "El juez Pedraz toma declaración a la excúpula de Ferraz en el 'caso Leire' antes de determinar el alcance penal sobre la presidencia",
+      "image_url": "https://static.infolibre.es/clip/7da08f46-2cb8-4753-a38a-af9641800515_16-9-aspect-ratio_default_0.jpg",
+      "image_caption": "Sede de la Audiencia Nacional en Madrid. / infoLibre",
+      "executive_summary": "El magistrado de la Audiencia Nacional Santiago Pedraz ha fijado las comparecencias como investigados de Santos Cerdán, Leire Díez y Javier Pérez Dolset para mediados de enero. La Fiscalía Anticorrupción ha pedido posponer cualquier pronunciamiento formal sobre el presidente del Gobierno en funciones hasta evaluar estas declaraciones y ponderar el informe de la Guardia Civil.",
+      "coverage": {
+        "left": 30,
+        "center": 35,
+        "right": 35
+      },
+      "blindspot": {
+        "has_blindspot": false,
+        "ignored_by": "ninguno",
+        "explanation": ""
+      },
+      "perspectives": [
+        {
+          "source_name": "infoLibre",
+          "bias": "izquierda",
+          "headline": "Pedraz cita a Cerdán, Leire Díez y Dolset antes de decidir si pide investigar a Sánchez",
+          "angle": "Subraya las cautelas del juez y el freno de la Fiscalía ante los informes preliminares de los investigadores.",
+          "url": "https://www.infolibre.es/justicia/pedraz-cita-cerdan-leire-diez-dolset-decidir-si-pide-investigar-sanchez_1_2242279.html"
+        },
+        {
+          "source_name": "20minutos",
+          "bias": "centro",
+          "headline": "El juez allana el camino ante una posible imputación de Sánchez",
+          "angle": "Analiza las vías procesales por las que el Tribunal Supremo podría asumir la pieza relativa a las responsabilidades políticas.",
+          "url": "https://www.20minutos.es/nacional/juez-allana-camino-ante-una-posible-imputacion-sanchez-supremo-podria-investigar-las-cloacas-sin-asumir-caso-sepi_7071312_0.html"
+        },
+        {
+          "source_name": "Kloshletter",
+          "bias": "centro",
+          "headline": "Anticorrupción frena la imputación de Sánchez hasta que se interrogue a los investigados del caso Leire",
+          "angle": "Resume sintéticamente el pulso entre los informes policiales de la UCO y el criterio garantista del fiscal.",
+          "url": "https://kloshletter.substack.com/p/anticorrupcion-frena-la-imputacion"
         }
       ]
     },
     {
       "id": 5,
       "category": "Servicios Públicos",
-      "editorial_title": "El conflicto educativo en Madrid se enquista tras el respaldo mayoritario del profesorado a los sindicatos en huelga",
-      "image_url": "https://static.infolibre.es/clip/a7046ccb-faf2-4cdc-8358-be7feb39fb41_16-9-aspect-ratio_default_0.jpg",
-      "image_caption": "Movilización de docentes en defensa de la escuela pública en Madrid.",
-      "executive_summary": "Dos meses después del inicio de los paros en la enseñanza pública de la Comunidad de Madrid, los comicios sindicales del sector han arrojado un amplio respaldo a las organizaciones convocantes, desbaratando la estrategia de desgaste de la Consejería de Educación. El profesorado reclama la reducción de las horas lectivas, una bajada efectiva de ratios en las aulas y un plan de choque contra la burocratización. Este conflicto laboral pone de manifiesto la creciente tensión social en torno al deterioro de los servicios públicos autonómicos, mientras los sindicatos amenazan con intensificar las protestas tras las vacaciones escolares.",
+      "editorial_title": "La brecha en la educación madrileña: cada plaza concertada recibe un 30% más de fondos autonómicos que la pública ordinaria",
+      "image_url": "https://static.infolibre.es/clip/27d9c172-2d15-45fb-b897-07dd6efc544b_16-9-aspect-ratio_default_0.jpg",
+      "image_caption": "Aulas y centros educativos en la Comunidad de Madrid. / infoLibre",
+      "executive_summary": "El análisis de los presupuestos de la Comunidad de Madrid revela que las partidas destinadas a los conciertos educativos privados experimentan un incremento superior al de los centros públicos, consolidando una diferencia media del 30% en determinados módulos de gasto por centro. Los sindicatos y colectivos de familias denuncian la transferencia sistemática de recursos comunes hacia redes privadas sostenidas con fondos públicos.",
       "coverage": {
-        "left": 65,
-        "center": 25,
-        "right": 10
+        "left": 75,
+        "center": 20,
+        "right": 5
       },
       "blindspot": {
         "has_blindspot": true,
         "ignored_by": "derecha",
-        "explanation": "Los grandes diarios de derechas evitan dar cobertura a los reclamos laborales de la enseñanza pública madrileña y el apoyo del colectivo docente a la huelga."
+        "explanation": "La prensa conservadora elude detallar la diferencia de coste y transferencia hacia el modelo concertado, centrando su cobertura económica exclusivamente en anuncios de rebajas fiscales y deflactaciones del IRPF."
       },
       "perspectives": [
         {
           "source_name": "infoLibre",
           "bias": "izquierda",
-          "headline": "El voto mayoritario a los sindicatos educativos en huelga acorrala a Zarzalejo y su estrategia de desgaste",
-          "angle": "Explica la victoria sindical como una enmienda a la política de confrontación y recortes de la Comunidad de Madrid.",
-          "url": "https://www.infolibre.es/economia-y-sociedad/educacion/voto-mayoritario-sindicatos-educativos-huelga-acorrala-zarzalejo-estrategia-desgaste_1_2242049.html"
-        },
-        {
-          "source_name": "El Salto",
-          "bias": "izquierda",
-          "headline": "Sostener lo que nos sostiene: la defensa de los cuidados y la función pública",
-          "angle": "Enmarca el conflicto en la necesidad de blindar la infraestructura material y social frente a las privatizaciones.",
-          "url": "https://www.elsaltodiario.com/mecambio/sostener-lo-nos-sostiene?utm_source=feed"
+          "headline": "Cada centro de educación concertada cuesta a la Comunidad de Madrid un 30% más que uno público",
+          "angle": "Detalla la letra pequeña de los presupuestos regionales y el récord histórico en subvenciones a la enseñanza concertada.",
+          "url": "https://www.infolibre.es/economia-y-sociedad/educacion/comunidad-madrid-paga-media-30-centro-educacion-concertada-publica_1_2242208.html"
         },
         {
           "source_name": "ABC",
           "bias": "derecha",
-          "headline": "Ayuso reivindica desde Urda la España que se une ante la adversidad",
-          "angle": "Omite la crisis educativa y sitúa el foco informativo en actos institucionales y discursos de cohesión territorial del gobierno regional.",
-          "url": "https://www.abc.es/espana/castilla-la-mancha/toledo/pueblos/ayuso-reivindica-urda-espana-une-ante-adversidad-20261205142258-nt.html"
+          "headline": "Esperanza Aguirre: 'Feijóo debe deflactar el IRPF el primer día, y bajar Patrimonio, Donaciones y Sucesiones'",
+          "angle": "Prioriza la exigencia de recortes impositivos generalizados y reducción del gasto público sin fiscalizar la asignación sectorial.",
+          "url": "https://www.abc.es/economia/esperanza-aguirre-feijoo-debe-deflactar-irpf-primer-20261210165320-nt.html"
         }
       ]
     }
@@ -215,10 +229,167 @@
     {
       "id": 1,
       "category": "Geopolítica",
-      "editorial_title": "Ataque insurgente a un complejo minero multinacional en Baluchistán deja cinco muertos y rehenes internacionales",
-      "image_url": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-pakistan-zwth/06int-pakistan-zwth-mediumSquareAt3X.jpg",
-      "image_caption": "Instalaciones del proyecto minero Reko Diq en la provincia de Baluchistán.",
-      "executive_summary": "Un comando insurgente ha asaltado las instalaciones del megaproyecto minero de cobre y oro de Reko Diq, operado por la multinacional canadiense Barrick Gold en el suroeste de Pakistán. El ataque se ha saldado con al menos cinco muertos, catorce heridos y la captura de una veintena de rehenes, entre ellos varios técnicos extranjeros de nacionalidad australiana y sudafricana. La acción violenta pone en jaque la estrategia de Islamabad para atraer inversión extranjera a una región castigada por el subdesarrollo crónico y atravesada por un histórico conflicto separatista.",
+      "editorial_title": "El exgeneral Gadi Eisenkot desbanca a Benjamin Netanyahu y asume como primer ministro de un Israel polarizado y en guerra",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/27MQ3267GFCDBAAE3RQHAK7WIQ.jpg?auth=9777e84604d0835f2412005560ee48ed7cecc235a3a679fe9bf0797000620a4f",
+      "image_caption": "Gadi Eisenkot tras superar la votación de investidura en la Knesset. / El País",
+      "executive_summary": "La Knesset ha aprobado por una ajustada mayoría simple (58 votos frente a 50) la investidura de Gadi Eisenkot, poniendo punto final a casi dos décadas de primacía política de Benjamin Netanyahu. Aunque la salida del líder del Likud supone un alivio para amplios sectores internos y diplomáticos, el gabinete echa a andar en minoría, condicionado por una fuerte impronta castrense y sin un replanteamiento estructural del conflicto ni de la ocupación en los territorios palestinos.",
+      "coverage": {
+        "left": 35,
+        "center": 35,
+        "right": 30
+      },
+      "blindspot": {
+        "has_blindspot": false,
+        "ignored_by": "ninguno",
+        "explanation": ""
+      },
+      "perspectives": [
+        {
+          "source_name": "elDiario.es",
+          "bias": "izquierda",
+          "headline": "Eisenkot es investido primer ministro de Israel y desaloja a Netanyahu del poder tras tres años de genocidio",
+          "angle": "Enmarca el relevo en el balance de la ofensiva sobre Gaza y los crímenes de guerra cometidos bajo el mandato previo.",
+          "url": "https://www.eldiario.es/internacional/eisenkot-investido-primer-ministro-israel-desaloja-netanyahu-tres-anos-genocidio_1_13727915.html"
+        },
+        {
+          "source_name": "The New York Times",
+          "bias": "centro",
+          "headline": "Eisenkot derroca a Netanyahu en una histórica votación israelí",
+          "angle": "Pone el acento en la fragilidad aritmética del gobierno de minoría y la transición institucional del veterano exmilitar.",
+          "url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government"
+        },
+        {
+          "source_name": "Le Monde",
+          "bias": "izquierda",
+          "headline": "Gadi Eisenkot oficialmente investido jefe del gobierno israelí tras una tensa votación en la Knesset",
+          "angle": "Subraya el desafío del nuevo dirigente para contener la violencia de los colonos en Cisjordania y recomponer la cohesión social.",
+          "url": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-israel-le-president-palestinien-pret-a-cooperer-avec-le-nouveau-gouvernement-israelien-s-il-endigue-les-violences-des-colons_6820328_3210.html"
+        },
+        {
+          "source_name": "ABC",
+          "bias": "derecha",
+          "headline": "Eisenkot pone fin a la era Netanyahu con el apoyo de los partidos árabes",
+          "angle": "Resalta el papel táctico de la abstención de las formaciones árabes y el perfil de seguridad del nuevo gobernante.",
+          "url": "https://www.abc.es/internacional/gadi-eisenkot-desbanca-netanyahu-nuevo-primer-ministro-20261210211826-nt.html"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "category": "Seguridad y Diplomacia",
+      "editorial_title": "Canadá crea su primera agencia de inteligencia exterior para reducir su histórica dependencia estratégica de Estados Unidos",
+      "image_url": "https://i.guim.co.uk/img/media/d61f22e00f5eff25540aa5df96f091acb3e0cf69/682_0_6818_5455/master/6818.jpg?width=140&quality=85&auto=format&fit=max&s=ae6fe9f3482bf56465bfa57514ef8e52",
+      "image_caption": "El primer ministro canadiense Mark Carney durante su comparecencia oficial. / The Guardian",
+      "executive_summary": "El primer ministro Mark Carney ha formalizado el nacimiento del primer servicio de espionaje exterior canadiense, un paso insólito que equipara a Ottawa con homólogos como el MI6 o la DGSE. La medida evidencia la creciente desconfianza geopolítica hacia los bandazos de la política de seguridad estadounidense y el deseo de consolidar una autonomía informativa propia frente a nuevas injerencias cibernéticas e industriales.",
+      "coverage": {
+        "left": 40,
+        "center": 40,
+        "right": 20
+      },
+      "blindspot": {
+        "has_blindspot": false,
+        "ignored_by": "ninguno",
+        "explanation": ""
+      },
+      "perspectives": [
+        {
+          "source_name": "The Guardian",
+          "bias": "izquierda",
+          "headline": "Canadá lanza su primera agencia de espionaje exterior 'para decidir su propio destino'",
+          "angle": "Analiza la decisión como una ruptura de la dependencia ciega de Washington en un escenario global desestabilizado.",
+          "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency"
+        },
+        {
+          "source_name": "The New York Times",
+          "bias": "centro",
+          "headline": "Canadá creará su primera agencia de inteligencia exterior según anuncia Carney",
+          "angle": "Destaca la modernización de los aparatos de defensa canadienses en un contexto de fricción bilateral con Washington.",
+          "url": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html"
+        },
+        {
+          "source_name": "BBC World",
+          "bias": "centro",
+          "headline": "Canadá ha estado construyendo en silencio su primer servicio de espionaje extranjero",
+          "angle": "Señala la anomalía que suponía para el G7 que Canadá dependiera en exclusiva de la red de inteligencia aliada Five Eyes.",
+          "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "category": "Derechos Humanos",
+      "editorial_title": "El Gobierno británico suspende de forma colectiva los visados para nacionales de Eritrea por un litigio de repatriaciones",
+      "image_url": "https://i.guim.co.uk/img/media/4539fbb71ff0bd07bf1567a9d63230ae255c17ae/573_0_4667_3734/master/4667.jpg?width=140&quality=85&auto=format&fit=max&s=97eb576fbf01203e19c1f796450ce560",
+      "image_caption": "Sede del Ministerio del Interior británico (Home Office) en Londres. / The Guardian",
+      "executive_summary": "El Ministerio del Interior británico ha decretado el veto migratorio generalizado a todos los ciudadanos eritreos tras la negativa del régimen del Cuerno de África a aceptar vuelos de expulsión. Organizaciones de derechos humanos han calificado la medida de castigo colectivo desproporcionado contra civiles y perseguidos políticos, que quedan desamparados ante una de las dictaduras más herméticas del planeta.",
+      "coverage": {
+        "left": 55,
+        "center": 35,
+        "right": 10
+      },
+      "blindspot": {
+        "has_blindspot": true,
+        "ignored_by": "derecha",
+        "explanation": "El endurecimiento migratorio y la desprotección de asilados eritreos ha sido ampliamente analizado por medios anglosajones de referencia, pero resulta prácticamente ignorado en la agenda mediática conservadora española."
+      },
+      "perspectives": [
+        {
+          "source_name": "The Guardian",
+          "bias": "izquierda",
+          "headline": "El Home Office prohíbe la entrada a todos los eritreos en una medida sin precedentes",
+          "angle": "Denuncia el impacto sobre refugiados y familias que huyen del reclutamiento indefinido y la persecución política en Eritrea.",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
+        },
+        {
+          "source_name": "The New York Times",
+          "bias": "centro",
+          "headline": "Reino Unido veta los visados a ciudadanos de Eritrea por un litigio de deportaciones",
+          "angle": "Expone las razones jurídicas y diplomáticas esgrimidas por el gabinete laborista para forzar acuerdos bilaterales de retorno.",
+          "url": "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category": "Democracia y Medios",
+      "editorial_title": "La ultraderechista AfD inicia su ofensiva contra el servicio audiovisual público tras asumir el gobierno en Sajonia-Anhalt",
+      "image_url": "https://img.lemde.fr/2026/12/10/196/0/7856/3928/644/322/60/0/e4be986_ftp-1-u5bpd7krtwzl-dec0a3b516334089abeef6d0691d3d4c-0-63afa2b38b1e4e588b7c9ae07dad28ff.jpg",
+      "image_caption": "Sede del parlamento regional de Sajonia-Anhalt en Magdeburgo. / Le Monde",
+      "executive_summary": "Apenas cuarenta y ocho horas después de llegar a la presidencia regional de Sajonia-Anhalt, la formación ultraderechista Alternativa para Alemania (AfD) ha registrado una iniciativa parlamentaria para denunciar los tratados que sostienen a las cadenas públicas ARD y ZDF. El movimiento representa un ataque directo a los pilares de la información veraz e independiente y sienta un peligroso precedente de asedio institucional a los medios públicos en Europa.",
+      "coverage": {
+        "left": 50,
+        "center": 40,
+        "right": 10
+      },
+      "blindspot": {
+        "has_blindspot": true,
+        "ignored_by": "derecha",
+        "explanation": "La prensa de la derecha española presta escasa atención a las medidas de demolición institucional emprendidas por la ultraderecha alemana en los länder del este, evitando paralelismos sobre control mediático."
+      },
+      "perspectives": [
+        {
+          "source_name": "Le Monde",
+          "bias": "izquierda",
+          "headline": "Alemania: la AfD ataca el audiovisual público nada más alcanzar el poder en Sajonia-Anhalt",
+          "angle": "Alerta sobre el cumplimiento sistemático de la agenda iliberal de la extrema derecha contra el pluralismo informativo.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/10/allemagne-l-afd-a-peine-au-pouvoir-en-saxe-anhalt-attaque-l-audiovisuel-public_6820378_3210.html"
+        },
+        {
+          "source_name": "Kloshletter",
+          "bias": "centro",
+          "headline": "La ultraderecha logra gobernar por primera vez un estado alemán desde la Segunda Guerra Mundial",
+          "angle": "Recuerda el impacto simbólico de la ruptura del cordón sanitario y la llegada de Ulrich Siegmund a la presidencia regional.",
+          "url": "https://kloshletter.substack.com/p/la-ultraderecha-logra-gobernar-por"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "category": "Emergencia Bélica",
+      "editorial_title": "Putin agita la amenaza nuclear en su balance anual mientras arrecia la ofensiva con misiles sobre las infraestructuras de Kiev",
+      "image_url": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-putin-news-conference-gqht/10int-putin-news-conference-gqht-mediumSquareAt3X.jpg",
+      "image_caption": "Vladimir Putin durante su conferencia de prensa anual en Moscú. / The New York Times",
+      "executive_summary": "En su maratón anual de comparecencia ante los medios, Vladimir Putin ha insistido en que el control total del Donbás es innegociable y ha advertido a las capitales europeas sobre los riesgos de escalada estratégica si intensifican el suministro balístico a Ucrania. Sobre el terreno, bombardeos rusos han dañado infraestructuras viarias neurálgicas en Kiev, al tiempo que ataques ucranianos golpearon instalaciones en la localidad fronteriza de Taganrog.",
       "coverage": {
         "left": 30,
         "center": 40,
@@ -233,331 +404,167 @@
         {
           "source_name": "The New York Times",
           "bias": "centro",
-          "headline": "Insurgentes en Pakistán atacan un gran proyecto minero y toman rehenes",
-          "angle": "Destaca la brecha de seguridad y el impacto en las inversiones energéticas y extractivas en regiones inestables.",
-          "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
+          "headline": "Ostentando poderío nuclear, Putin advierte a Europa de los riesgos de una guerra ampliada",
+          "angle": "Analiza la retórica de disuasión de Moscú dirigida a fracturar el consenso de seguridad entre los aliados europeos.",
+          "url": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html"
         },
         {
           "source_name": "BBC World",
           "bias": "centro",
-          "headline": "Cinco muertos y rehenes extranjeros capturados en un ataque armado contra una mina en Pakistán",
-          "angle": "Pone el acento en la situación de los secuestrados occidentales y la respuesta de las fuerzas de seguridad paquistaníes.",
-          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+          "headline": "Putin asegura que la conquista del este de Ucrania es 'inevitable'",
+          "angle": "Refleja el tono inflexible del Kremlin ante las inquietudes de la población rusa por la duración indefinida del conflicto.",
+          "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
         },
         {
           "source_name": "Le Monde",
           "bias": "izquierda",
-          "headline": "En Pakistán, una toma de rehenes en un vasto proyecto minero amenaza las ambiciones del país en Baluchistán",
-          "angle": "Analiza las raíces del conflicto socioeconómico en Baluchistán y el choque entre las corporaciones mineras foráneas y la población local.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/05/au-pakistan-une-prise-d-otage-sur-un-vaste-projet-minier-menace-les-ambitions-du-pays-au-balouchistan_6818558_3210.html"
-        }
-      ]
-    },
-    {
-      "id": 2,
-      "category": "Defensa",
-      "editorial_title": "El derribo no aclarado de un caza estadounidense en el estrecho de Ormuz eleva la tensión en el Golfo Pérsico",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
-      "image_caption": "Zona marítima del estrecho de Ormuz patrullada por fuerzas aéreas y navales.",
-      "executive_summary": "Un avión de combate F-16 de las fuerzas armadas estadounidenses se ha estrellado en aguas estratégicas del estrecho de Ormuz en circunstancias que Washington aún no ha precisado formalmente. El piloto fue rescatado con vida ileso mediante una embarcación no tripulada. Mientras Donald Trump ha evitado señalar culpables directos afirmando que se investigan las causas del siniestro, los servicios de inteligencia de la OTAN alertan sobre la progresiva interconexión de las zonas de conflicto y el riesgo constante de una escalada militar accidental frente a las costas de Irán.",
-      "coverage": {
-        "left": 25,
-        "center": 40,
-        "right": 35
-      },
-      "blindspot": {
-        "has_blindspot": false,
-        "ignored_by": "ninguno",
-        "explanation": ""
-      },
-      "perspectives": [
-        {
-          "source_name": "BBC World",
-          "bias": "centro",
-          "headline": "Rescatan a un piloto tras caer un caza militar estadounidense en el estrecho de Ormuz",
-          "angle": "Recoge las declaraciones oficiales de la Casa Blanca y la incertidumbre técnica sobre si se trató de fuego amigo o un fallo mecánico.",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source_name": "The New York Times",
-          "bias": "centro",
-          "headline": "La jefa de los espías británicos advierte de que los conflictos globales se están fusionando",
-          "angle": "Enmarca el incidente del Golfo en la advertencia del MI6 sobre la creciente cooperación operativa entre Rusia e Irán.",
-          "url": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html"
-        },
-        {
-          "source_name": "El Mundo",
-          "bias": "derecha",
-          "headline": "El misterio del F-16 de EEUU caído en Ormuz: ¿derribo, accidente, o 'fuego amigo'?",
-          "angle": "Explora las hipótesis militares y las vulnerabilidades de la tecnología autónoma desplegada en el Golfo.",
-          "url": "https://www.elmundo.es/internacional/2026/12/05/6b13dac1e9cf4a91088b458b.html"
-        }
-      ]
-    },
-    {
-      "id": 3,
-      "category": "Diplomacia",
-      "editorial_title": "La guerra de Sudán condiciona la carrera por liderar la ONU ante el veto británico a Emiratos Árabes",
-      "image_url": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-Sudan-UN-SWAP-mfwb/05int-Sudan-UN-SWAP-mfwb-mediumSquareAt3X-v2.jpg",
-      "image_caption": "Sede de la Organización de las Naciones Unidas en Nueva York.",
-      "executive_summary": "La sucesión al frente de la Secretaría General de Naciones Unidas se ha convertido en un campo de batalla diplomático marcado por el drama humanitario en Sudán. El Reino Unido mantiene bloqueada la candidatura de la diplomática emiratí Lana Nusseibeh debido a las pruebas del respaldo financiero y logístico de Abu Dabi a las milicias paramilitares de las Fuerzas de Apoyo Rápido (RSF). En un intento de desatascar su posición, Emiratos Árabes Unidos ha anunciado su salida de una alianza multilateral para la zona, evidenciando cómo las rivalidades geopolíticas obstaculizan la resolución de uno de los mayores éxodos de desplazados del planeta.",
-      "coverage": {
-        "left": 45,
-        "center": 40,
-        "right": 15
-      },
-      "blindspot": {
-        "has_blindspot": true,
-        "ignored_by": "derecha",
-        "explanation": "La prensa de derechas en España apenas aborda la crisis diplomática por la secretaría general de la ONU ni las conexiones occidentales con el conflicto sudanés."
-      },
-      "perspectives": [
-        {
-          "source_name": "The Guardian",
-          "bias": "izquierda",
-          "headline": "Emiratos Árabes sale de la alianza de Sudán en un intento de que Reino Unido levante el veto a su candidata a la ONU",
-          "angle": "Destaca la maniobra diplomática de Abu Dabi para lavar su imagen humanitaria a cambio de cuotas de poder multilateral.",
-          "url": "https://www.theguardian.com/world/2026/dec/02/uae-exits-sudan-quad-alliance-uk-veto-lana-nusseibeh-un-secretary-general"
-        },
-        {
-          "source_name": "The New York Times",
-          "bias": "centro",
-          "headline": "La guerra de Sudán ensombrece la carrera por liderar las Naciones Unidas",
-          "angle": "Describe las tensiones en el Consejo de Seguridad y el choque entre la diplomacia británica y sus socios del Golfo.",
-          "url": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html"
-        },
-        {
-          "source_name": "El Salto",
-          "bias": "izquierda",
-          "headline": "¿De qué va el nuevo acuerdo nuclear EEUU-Arabia Saudí?",
-          "angle": "Aborda el trasfondo de los intereses corporativos occidentales y petromonárquicos en el tablero de Oriente Medio y África.",
-          "url": "https://www.elsaltodiario.com/desconexion-nuclear/va-nuevo-acuerdo-nuclear-eeuu-arabia-saudi?utm_source=feed"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "category": "Tecnología",
-      "editorial_title": "La comparecencia del director de Nvidia en el Congreso de EE.UU. consolida la guerra tecnológica contra China",
-      "image_url": "https://media.newyorker.com/photos/6b11e50766925cc16405edc8/master/pass/Hitchens-Jensen.jpg",
-      "image_caption": "Jensen Huang, director ejecutivo del gigante tecnológico Nvidia.",
-      "executive_summary": "La desclasificación de los testimonios de Jensen Huang ante el Congreso estadounidense ha desnudado el choque frontal entre las grandes corporaciones de Silicon Valley y los halcones de Washington. Los legisladores norteamericanos presionan para endurecer el embargo de semiconductores avanzados hacia Pekín, mientras el máximo responsable de Nvidia intentó esquivar compromisos explícitos sobre el destino final de sus microprocesadores de inteligencia artificial. Esta batalla regulatoria anticipa un desacoplamiento tecnológico irreversible con severos costes para la economía global.",
-      "coverage": {
-        "left": 30,
-        "center": 45,
-        "right": 25
-      },
-      "blindspot": {
-        "has_blindspot": false,
-        "ignored_by": "ninguno",
-        "explanation": ""
-      },
-      "perspectives": [
-        {
-          "source_name": "The New Yorker",
-          "bias": "izquierda",
-          "headline": "La semana de Jensen Huang en el Capitolio",
-          "angle": "Analiza las contradicciones morales de la élite tecnocapitalista frente a las demandas de seguridad nacional e imperialismo comercial.",
-          "url": "https://www.newyorker.com/news/the-lede/jensen-huangs-week-on-capitol-hill"
-        },
-        {
-          "source_name": "The New York Times",
-          "bias": "centro",
-          "headline": "Simpatía e indignación en China tras el duro interrogatorio a Huang en el Congreso",
-          "angle": "Recoge el malestar en Pekín y el consenso bipartidista en EE.UU. a favor del proteccionismo tecnológico.",
-          "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html"
-        },
-        {
-          "source_name": "BBC World",
-          "bias": "centro",
-          "headline": "El inversor de Anthropic advierte: mantengan la IA bajo control humano o afronten la extinción",
-          "angle": "Complementa la disputa económica con las advertencias éticas y existenciales sobre la falta de regulación de los modelos avanzados.",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "category": "Derechos",
-      "editorial_title": "La justicia de EE.UU. condena a prisión a John Bolton por la filtración de notas clasificadas",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg",
-      "image_caption": "John Bolton, exasesor de Seguridad Nacional de Estados Unidos.",
-      "executive_summary": "John Bolton, figura histórica del neoconservadurismo estadounidense y exasesor de Seguridad Nacional, ha sido condenado a seis meses de prisión por la divulgación indebida de material clasificado tras compartir anotaciones reservadas con su entorno familiar. La sentencia refleja el endurecimiento del aparato penal federal sobre el manejo de secretos de Estado y se produce en un clima de profunda polarización institucional en Washington, donde las purgas y disputas burocráticas siguen condicionando la política exterior norteamericana.",
-      "coverage": {
-        "left": 35,
-        "center": 40,
-        "right": 25
-      },
-      "blindspot": {
-        "has_blindspot": false,
-        "ignored_by": "ninguno",
-        "explanation": ""
-      },
-      "perspectives": [
-        {
-          "source_name": "BBC World",
-          "bias": "centro",
-          "headline": "El exasesor de Trump John Bolton es encarcelado por manejo indebido de información clasificada",
-          "angle": "Detalla los fundamentos del fallo judicial y los diarios que documentaban reuniones de alto nivel reservadas.",
-          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "source_name": "The New Yorker",
-          "bias": "izquierda",
-          "headline": "Los especuladores de Mar-a-Lago",
-          "angle": "Retrata la degradación de las normas éticas en Washington y el tráfico de influencias entre exfuncionarios y lobistas.",
-          "url": "https://www.newyorker.com/magazine/2026/12/14/the-mar-a-lago-profiteers"
-        },
-        {
-          "source_name": "The Guardian",
-          "bias": "izquierda",
-          "headline": "Detención de periodistas nigerianos bajo la ley de ciberacoso causa indignación internacional",
-          "angle": "Enmarca el uso punitivo del secreto y la seguridad estatal dentro de una tendencia global de retroceso en libertades civiles.",
-          "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo"
+          "headline": "Guerra en Ucrania: un puente alcanzado en Kiev durante una ola de bombardeos rusos",
+          "angle": "Registra el daño sobre la población civil y la vulnerabilidad de las conexiones logísticas urbanas de la capital ucraniana.",
+          "url": "https://www.lemonde.fr/international/live/2026/12/10/en-direct-guerre-en-ukraine-un-pont-touche-a-kiev-lors-d-une-attaque-russe_6818765_3210.html"
         }
       ]
     }
   ],
   "precampana": {
-    "overview": "Concluida la fase electoral del 29-N con la victoria del bloque de derechas y la renuncia de Pedro Sánchez, el tablero político español ingresa en una fase de transición institucional caracterizada por la negociación del programa de investidura de Alberto Núñez Feijóo con Vox y la reorganización urgente de las fuerzas progresistas. Mientras el PSOE posterga su congreso extraordinario para blindar un perfil de oposición defensiva sin fisuras, la ultraderecha aprieta para trasladar sus exigencias de deportación masiva y desmantelamiento regulatorio al acuerdo programático de Gobierno, obligando al PP a equilibrar las promesas de moderación económica con la aritmética de sus socios parlamentarios.",
+    "overview": "Tras el escrutinio de las generales del 29 de noviembre, el escenario estatal se encuentra dominado por la articulación del acuerdo programático entre el Partido Popular y Vox para alcanzar la mayoría de investidura. Mientras la derecha busca blindar una hoja de ruta con desregulaciones fiscales y reversión legislativa, el bloque progresista asiste a la recomposición del PSOE bajo una comisión gestora tras la dimisión de Pedro Sánchez y la redefinición estratégica de la izquierda alternativa frente al futuro gobierno conservador.",
     "parties_tracker": [
-      {
-        "party_name": "PSOE",
-        "bloc": "izquierda",
-        "program_status": "Programa en revisión tras el 29-N; comité gestor operativo",
-        "what_they_said": "Francina Armengol prometió 'hacer pie en pared' y construir un muro de contención en el Congreso frente al recorte de derechos sociales.",
-        "what_they_did": "Aprobó por unanimidad la comisión gestora de 22 miembros en Ferraz y coordinó con los barones el aplazamiento de las primarias hasta 2027.",
-        "flagship_proposal": "Blindaje constitucional de los fondos de pensiones y defensa cerrada de la reforma laboral frente a posibles contrarreformas."
-      },
-      {
-        "party_name": "Sumar / Frente Amplio",
-        "bloc": "izquierda",
-        "program_status": "Documento marco en proceso de redefinición estratégica",
-        "what_they_said": "Denunciaron la inviabilidad de las rebajas impositivas prometidas por la derecha sin destruir la sanidad pública y los servicios esenciales.",
-        "what_they_did": "Iniciaron conversaciones parlamentarias con formaciones territoriales para intentar conformar un grupo plurinacional cohesionado en el Congreso.",
-        "flagship_proposal": "Reducción de la jornada laboral a 37,5 horas semanales por ley y congelación obligatoria de las cuotas hipotecarias variables."
-      },
       {
         "party_name": "Partido Popular",
         "bloc": "derecha",
-        "program_status": "Borrador de investidura y paquete de 100 primeros días en redacción",
-        "what_they_said": "Feijóo exigió 'neutralidad institucional inmediata' y prometió una auditoría integral de las cuentas públicas en cuanto asuma el Ejecutivo.",
-        "what_they_did": "Remitió al Gobierno en funciones un memorando de diez folios para vetar compromisos presupuestarios y nombramientos en carteras clave.",
-        "flagship_proposal": "Rebaja generalizada del IRPF para rentas medias y bajas y derogación de la Ley de Vivienda para reactivar el mercado de compraventa."
+        "program_status": "Documento marco de investidura en negociación bilateral",
+        "what_they_said": "Subrayan que las conversaciones con Vox 'avanzan en la línea correcta' y aseguran que derogarán la amnistía y la memoria democrática en los primeros compases de legislatura.",
+        "what_they_did": "Suscribieron comunicados conjuntos con Vox y coordinaron con Bruselas el aplazamiento presupuestario para asumir la representación en enero.",
+        "flagship_proposal": "Rebaja generalizada del IRPF con deflactación en todos los tramos autonómicos y estatales, y derogación de la Ley de Memoria Democrática."
       },
       {
         "party_name": "Vox",
         "bloc": "derecha",
-        "program_status": "Pliego de condiciones de investidura presentado al PP",
-        "what_they_said": "Santiago Abascal situó la 'prioridad nacional', la desregulación verde y un plan de repatriación forzosa como líneas rojas inapelables.",
-        "what_they_did": "Registró querellas en los tribunales contra miembros del Ejecutivo en funciones y tensó la mesa de negociación en comunidades autónomas.",
-        "flagship_proposal": "Plan de 'remigración' con expulsión de migrantes en situación irregular y derogación de todas las normativas sobre transición climática."
+        "program_status": "Condicionario programático para el apoyo parlamentario",
+        "what_they_said": "Exigen introducir la 'prioridad nacional' en el acceso a las prestaciones sociales y centros sanitarios como condición sine qua non de su apoyo.",
+        "what_they_did": "Presentaron iniciativas en la Asamblea de Madrid y Cortes regionales para condicionar los servicios a extranjeros no comunitarios.",
+        "flagship_proposal": "Exclusión inmediata de personas en situación irregular de la sanidad no urgente y supresión de partidas autonómicas para acogida."
+      },
+      {
+        "party_name": "PSOE",
+        "bloc": "izquierda",
+        "program_status": "Programa legislativo saliente / Ponencia congresual extraordinaria en preparación",
+        "what_they_said": "La gestora socialista llama a defender las conquistas laborales y las pensiones ante lo que consideran un inminente retroceso social.",
+        "what_they_did": "El Gobierno en funciones formalizó la petición ante el Consejo Europeo para pausar debates estratégicos y facilitó el relevo institucional.",
+        "flagship_proposal": "Defensa del incremento vinculado al IPC de las pensiones contributivas y blindaje constitucional del ingreso mínimo vital."
+      },
+      {
+        "party_name": "Sumar / Izquierda Alternativa",
+        "bloc": "izquierda",
+        "program_status": "Revisión programática para la labor de oposición",
+        "what_they_said": "Denuncian que el programa PP-Vox provocará la degradación deliberada de los servicios esenciales y una precarización del alquiler.",
+        "what_they_did": "Registraron denuncias ante la Junta Electoral contra dirigentes populares por vulneraciones de la ley electoral durante la votación.",
+        "flagship_proposal": "Intervención de emergencia del mercado del alquiler con tope a los precios en todo el territorio y jornada laboral de 35 horas sin merma salarial."
       }
     ],
     "program_comparisons": [
       {
-        "axis_title": "Vivienda y Regulación del Alquiler",
+        "axis_title": "Vivienda y Alquiler",
         "positions": [
-          {
-            "party_name": "PSOE",
-            "bloc": "izquierda",
-            "proposal": "Mantenimiento del control de precios en zonas tensionadas y ampliación del parque público de vivienda mediante fondos europeos."
-          },
-          {
-            "party_name": "Sumar",
-            "bloc": "izquierda",
-            "proposal": "Intervención drástica de los precios de alquiler, prohibición de desahucios sin alternativa y tipificación del rentismo especulativo."
-          },
           {
             "party_name": "PP",
             "bloc": "derecha",
-            "proposal": "Derogación del tope de precios del alquiler, avales públicos a jóvenes para hipotecas y desgravaciones fiscales a grandes tenedores."
+            "proposal": "Derogación inmediata de los topes de precios de la Ley de Vivienda, incentivos fiscales a propietarios y aceleración de desahucios exprés en 24 horas."
           },
           {
             "party_name": "Vox",
             "bloc": "derecha",
-            "proposal": "Liberalización total del suelo urbanizable, desalojo de okupaciones en un plazo de 24 horas y supresión de normativas medioambientales de edificación."
+            "proposal": "Liberación masiva de suelo urbanizable, supresión de gravámenes de compraventa y desalojo fulminante sin amparo social ante ocupaciones."
+          },
+          {
+            "party_name": "PSOE",
+            "bloc": "izquierda",
+            "proposal": "Mantenimiento del parque público de alquiler asequible y bonificaciones tributarias a quienes arrienden por debajo del índice de referencia."
+          },
+          {
+            "party_name": "Sumar / Izquierda",
+            "bloc": "izquierda",
+            "proposal": "Prohibición de compras especulativas por fondos buitre, regulación vinculante del alquiler de temporada e imposición de cuota mínima del 30% para VPO."
           }
         ]
       },
       {
-        "axis_title": "Fiscalidad, Trabajo y Financiación Pública",
+        "axis_title": "Fiscalidad y Servicios Públicos",
         "positions": [
-          {
-            "party_name": "PSOE",
-            "bloc": "izquierda",
-            "proposal": "Mantenimiento de los gravámenes temporales a la banca y corporaciones energéticas, junto a la subida gradual del Salario Mínimo Interprofesional."
-          },
-          {
-            "party_name": "Sumar",
-            "bloc": "izquierda",
-            "proposal": "Impuesto permanente a las grandes fortunas, jornada de 32 horas y reforma fiscal con tipos más altos al capital financiero."
-          },
           {
             "party_name": "PP",
             "bloc": "derecha",
-            "proposal": "Supresión del impuesto a las grandes fortunas, deflactación del IRPF y reducción de cotizaciones para fomentar la contratación indefinida."
+            "proposal": "Deflactación de la escala estatal del IRPF para compensar la inflación y eliminación de las cuotas del Impuesto sobre el Patrimonio y Sucesiones."
           },
           {
             "party_name": "Vox",
             "bloc": "derecha",
-            "proposal": "Implantación de un tipo único de IRPF reducido, eliminación total de los impuestos de Sucesiones y Patrimonio y recorte del gasto ministerial."
+            "proposal": "Tipo único lineal reducido en el IRPF, eliminación del impuesto a grandes patrimonios y drástica reducción de las cotizaciones empresariales."
+          },
+          {
+            "party_name": "PSOE",
+            "bloc": "izquierda",
+            "proposal": "Consolidación de los gravámenes extraordinarios sobre el sector financiero y las empresas energéticas para financiar la sanidad pública."
+          },
+          {
+            "party_name": "Sumar / Izquierda",
+            "bloc": "izquierda",
+            "proposal": "Reforma fiscal redistributiva con tipos efectivos reales al gran capital, penalización tributaria a rentistas y supresión de conciertos educativos."
           }
         ]
       },
       {
-        "axis_title": "Transición Energética y Emergencia Climática",
+        "axis_title": "Memoria Democrática y Derechos Civiles",
         "positions": [
-          {
-            "party_name": "PSOE",
-            "bloc": "izquierda",
-            "proposal": "Despliegue ordenado de energías renovables, cumplimiento estricto del calendario de cierre nuclear y descarbonización industrial apoyada en el PERTE."
-          },
-          {
-            "party_name": "Sumar",
-            "bloc": "izquierda",
-            "proposal": "Creación de una energética pública estatal, veto total al fracking y priorización estricta de la protección hídrica sobre el regadío intensivo."
-          },
           {
             "party_name": "PP",
             "bloc": "derecha",
-            "proposal": "Prolongación de la vida útil de las centrales nucleares, agilización de licencias ambientales y fomento de biocombustibles."
+            "proposal": "Sustitución de la Ley de Memoria Democrática por una 'ley de concordia' y anulación política de la amnistía procesal."
           },
           {
             "party_name": "Vox",
             "bloc": "derecha",
-            "proposal": "Abandono unilateral del Pacto Verde Europeo, reapertura del carbón y demolición de trabas climáticas a la agricultura intensiva."
+            "proposal": "Derogación total y sin sustitución de las leyes memorialistas, ilegalización de entidades que ensalcen el independentismo y cierre de institutos de género."
+          },
+          {
+            "party_name": "PSOE",
+            "bloc": "izquierda",
+            "proposal": "Defensa del catálogo de fosas comunes, continuación de exhumaciones con presupuesto estatal y reparación legal a las víctimas del franquismo."
+          },
+          {
+            "party_name": "Sumar / Izquierda",
+            "bloc": "izquierda",
+            "proposal": "Sanción penal del negacionismo del franquismo, desclasificación de secretos oficiales y blindaje de las asociaciones memorialistas."
           }
         ]
       }
     ]
   },
   "habla_con_un_hetero": {
-    "intro_joke": "Tu manual de urgencia para saber de qué demonios hablan en el bar y no quedar como un ermitaño cuando salga el tema de la Champions.",
+    "intro_joke": "Manual de auxilio para no quedarte en blanco si en la cola del café empiezan a hablar con vehemencia del doble pivote o de la Europa League.",
     "matches_and_news": [
       {
-        "competition": "Selección Española",
-        "headline": "España despide el año con goleada plácida a Venezuela (5-2) en Riazor",
-        "talking_point": "El equipo de Luis de la Fuente cerró 2026 a puro ritmo ofensivo con goles repartidos y protagonismo de la segunda unidad. Para la charla rápida: 'España ha perdido solo un partido en todo el año, la maquinaria funciona sola'.",
-        "url": "https://elpais.com/deportes/futbol/2026-12-04/espana-golea-como-acostumbra-para-despedir-el-2026.html"
+        "competition": "Europa League",
+        "headline": "Olympique de Marsella 1 - 1 Celta de Vigo: punto agónico en el Vélodrome",
+        "talking_point": "El Celta resistió el asedio marsellés y sacó un empate gracias a un tanto salvador a balón parado; siguen vivos, pero están obligados a ganar los dos partidos de enero para no caer eliminados.",
+        "url": "https://elpais.com/deportes/futbol/2026-12-10/el-celta-se-marcha-de-marsella-aun-con-vida-en-la-europa-league.html"
       },
       {
-        "competition": "LaLiga EA Sports",
-        "headline": "La comba imposible de Arda Güler deja helado a Remiro en Anoeta",
-        "talking_point": "El zurdazo de falta directa del turco desde 22 metros dibujó una parábola diabólica para superar la barrera de la Real Sociedad. Si te preguntan: 'Hizo el efecto Magnus perfecto a 106 por hora, Remiro ni la vio venir'.",
-        "url": "https://elpais.com/deportes/futbol/2026-12-05/anatomia-del-gol-de-falta-de-guler-a-la-real-efecto-magnus-y-un-desvio-de-un-metro-para-rodear-la-barrera.html"
+        "competition": "Champions League / Atlético de Madrid",
+        "headline": "Simeone aplaude la irrupción de Cardoso y el blindaje de Le Normand",
+        "talking_point": "Tras el triunfo ante el PSV, el Cholo elogió la solidez de su nueva pareja defensiva para asentar al equipo en la tabla europea tras un inicio dubitativo.",
+        "url": "https://www.marca.com/futbol/atletico/2026/12/10/paso-frente.html"
       },
       {
-        "competition": "Mercado / Real Madrid",
-        "headline": "Fede Valverde renueva con el Real Madrid hasta junio de 2031",
-        "talking_point": "Florentino ata al 'Halcón' uruguayo por otro lustro con una cláusula multimillonaria y el brazalete de capitán garantizado. La frase clave en el ascensor: 'Valverde es el pulmón del equipo; con este blindaje no se mueve de Chamartín'.",
-        "url": "https://www.marca.com/futbol/real-madrid/2026/12/04/valverde-2031-real-madrid-renueva-capitan-proximo-lustro.html"
+        "competition": "Ajedrez Internacional",
+        "headline": "El uzbeko Javojir Sindarov se proclama campeón mundial ante Gukesh",
+        "talking_point": "Con apenas 21 años, el prodigio de Uzbekistán se coronó rey del tablero tras sellar tablas en la partida definitiva y confesó con total naturalidad que celebrará el título jugando a la consola.",
+        "url": "https://www.abc.es/deportes/sindarov-proclama-nuevo-campeon-mundo-ajedrez-jugar-20261210205115-nt.html"
       },
       {
-        "competition": "Copa del Rey",
-        "headline": "Listos los bombos para el sorteo de dieciseisavos de la Copa",
-        "talking_point": "Real Madrid, Barcelona, Atlético y Real Sociedad entran ya en escena frente a los modestos de Segunda y Primera RFEF. Lo que debes soltar: 'Ahora viene la Copa de verdad, a ver a qué pueblo de barro le toca la lotería de recibir al Barça'.",
-        "url": "https://www.marca.com/futbol/copa-rey/2026/12/04/6b12994c5660fba9dd86cc65-directo.html"
+        "competition": "Instituciones del Fútbol",
+        "headline": "Revelan sobresueldos de más de 7.500 euros netos al mes para el presidente de la RFEF",
+        "talking_point": "Documentos internos destapan que Rafael Louzán cobraba ese dinero a través de una filial técnica de la que dimitió discretamente hace una semana, reactivando las sospechas sobre la gestión federativa.",
+        "url": "https://elpais.com/deportes/futbol/2026-12-11/la-nomina-de-louzan-como-presidente-de-la-empresa-novanet-751490-euros-netos-al-mes-de-sobresueldo.html"
       }
     ]
   }
