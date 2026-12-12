@@ -1,184 +1,20 @@
 {
-  "generated_at": "2026-12-11T22:34:38.326828+00:00",
-  "date_formatted": "11 de December de 2026",
+  "generated_at": "2026-12-12T21:11:13.719582+00:00",
+  "date_formatted": "12 de December de 2026",
   "sources_count": 18,
-  "edition_title": "Tensión diplomática en el traspaso de poderes y tregua navideña en Ucrania",
-  "daily_briefing": "Buenos días. La política exterior irrumpe como primer campo de batalla del traspaso de poderes en Madrid a cuenta de las sanciones comunitarias a Venezuela, mientras la Audiencia Nacional asesta un frenazo cautelar a la memoria democrática salvando temporalmente a la Fundación Franco. En el tablero global, Donald Trump orquesta un alto el fuego navideño para Ucrania con la anuencia de Putin y Zelenski, al tiempo que redobla su asfixia contra Cuba. Te resumimos las claves del día con rigor y sin estridencias.",
+  "edition_title": "El retorno de Puigdemont culmina la amnistía mientras la extrema derecha articula su ofensiva institucional",
+  "daily_briefing": "Buenos días. La jornada política queda marcada por el regreso de Carles Puigdemont tras nueve años en Bélgica, cerrando de facto el capítulo judicial penal del procés con la aplicación de la amnistía mientras Junts busca recomponer su espacio. Entretanto, en Europa y en España la derecha radical aprieta para acelerar su desembarco institucional, confrontando con los avances sociales y de memoria democrática que siguen bajo asedio judicial y político.",
   "spain_topics": [
     {
       "id": 1,
-      "category": "Geopolítica y Política exterior",
-      "editorial_title": "El Gobierno en funciones y el PP chocan en la UE por el régimen de sanciones a dirigentes venezolanos",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/CWHP776B7NGPVLAE6J5PUEOJ3M.jpeg?auth=0cde5f5b78bb08e95a5fdb040b9c67e7f3946b9f78723758e85693ca274b6b3b",
-      "image_caption": "Sede del Consejo Europeo en Bruselas. / El País",
-      "executive_summary": "La política exterior se ha convertido en el primer frente de fricción formal del traspaso institucional entre Pedro Sánchez y Alberto Núñez Feijóo. Tras la exigencia del líder popular de vetar el levantamiento de las sanciones individuales de la Unión Europea contra Delcy Rodríguez, el Ejecutivo en funciones ha optado por solicitar formalmente a Bruselas que aplace la votación en el Consejo de Asuntos Exteriores. Moncloa argumenta que un gabinete provisional no debe condicionar el mandato del futuro Gobierno, una maniobra que ha generado malestar diplomático en los Veintisiete por la exportación de disputas partidistas domésticas a las mesas multilaterales.",
+      "category": "Política",
+      "editorial_title": "Carles Puigdemont regresa a Cataluña tras nueve años en el exterior al aplicársele la ley de amnistía",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/BHXZEGLUDNATPCOJSVVN343Q4M.JPG?auth=f5c587afde67adc1d49ba185bd515bd4eff6e415f17b53cf9862abebc8f5636c",
+      "image_caption": "El País",
+      "executive_summary": "La vuelta de Carles Puigdemont a Barcelona y a su localidad natal tras casi una década en Bélgica consuma la desjudicialización impulsada por la ley de amnistía. Sin embargo, el expresident aterriza en un ecosistema político catalán sensiblemente transformado, marcado por el desgaste electoral de las formaciones independentistas tradicionales, la emergencia de formaciones ultraidentitarias y un cambio en las prioridades materiales de la ciudadanía, que hoy sitúa los colapsos ferroviarios y la asfixia del acceso a la vivienda por delante de la pulsión soberanista.",
       "coverage": {
         "left": 35,
-        "center": 35,
-        "right": 30
-      },
-      "blindspot": {
-        "has_blindspot": true,
-        "ignored_by": "derecha",
-        "explanation": "La prensa conservadora elude detallar que la doctrina legal limita la capacidad de un Gobierno en funciones para fijar posiciones bilaterales de ruptura en la Unión Europea, centrando su relato en acusar a Sánchez de deslealtad."
-      },
-      "perspectives": [
-        {
-          "source_name": "El País",
-          "bias": "izquierda",
-          "headline": "El Gobierno pide que se posponga la votación europea sobre las sanciones a dirigentes venezolanos tras el choque con el PP",
-          "angle": "Enfatiza el conflicto institucional originado por la petición de Feijóo y la cautela jurídica de un Ejecutivo en funciones para no atar manos al sucesor.",
-          "url": "https://elpais.com/espana/2026-12-11/feijoo-pide-a-sanchez-que-el-gobierno-en-funciones-se-oponga-al-levantamiento-de-sanciones-a-delcy-rodriguez.html"
-        },
-        {
-          "source_name": "La Vanguardia",
-          "bias": "centro",
-          "headline": "Malestar en Bruselas por la interferencia de la pugna política española en su mayor negociación",
-          "angle": "Pone el foco en el descontento de los socios comunitarios y la presidencia del Consejo ante la interferencia del calendario español en la agenda de la UE.",
-          "url": "https://www.lavanguardia.com/politica/20261211/11705876/malestar-bruselas-bronca-politica-espanola-interfiera-mayor-negociacion.html"
-        },
-        {
-          "source_name": "El Mundo",
-          "bias": "derecha",
-          "headline": "Feijóo exige a Sánchez rechazar que se levanten las sanciones a Delcy Rodríguez y Moncloa se niega a cambiar su posición y pide aplazar la votación en la UE",
-          "angle": "Presenta el movimiento como un órdago de Feijóo que pone en evidencia la condescendencia del Gobierno socialista con el régimen venezolano.",
-          "url": "https://www.elmundo.es/espana/2026/12/11/6b1be19ee85ece7e1f8b45a8.html"
-        }
-      ]
-    },
-    {
-      "id": 2,
-      "category": "Memoria y Justicia",
-      "editorial_title": "La Audiencia Nacional paraliza de forma cautelar la extinción de la Fundación Francisco Franco",
-      "image_url": "https://static.eldiario.es/clip/2b7d82fb-b231-4903-9b26-2df069edc7ed_16-9-discover-aspect-ratio_default_0_x486y786.jpg",
-      "image_caption": "Sede de la Audiencia Nacional en Madrid. / elDiario.es",
-      "executive_summary": "La Sala de lo Contencioso-Administrativo de la Audiencia Nacional ha decretado la suspensión cautelar de la orden del Ministerio de Cultura que promovía la extinción legal de la Fundación Nacional Francisco Franco al amparo de la Ley de Memoria Democrática. Los magistrados sostienen que continuar el proceso por vía administrativa causaría perjuicios de imposible reparación antes de que se juzgue el fondo del asunto. La resolución supone un balón de oxígeno procesal para los herederos y defensores del régimen dictatorial en vísperas del cambio de ciclo político, provocando la indignación de los colectivos memorialistas.",
-      "coverage": {
-        "left": 45,
-        "center": 35,
-        "right": 20
-      },
-      "blindspot": {
-        "has_blindspot": true,
-        "ignored_by": "derecha",
-        "explanation": "Los grandes diarios conservadores relegan la noticia a breves de sección o la omiten en portada, minimizando el impacto de paralizar la disolución de una entidad que ensalza la dictadura militar."
-      },
-      "perspectives": [
-        {
-          "source_name": "elDiario.es",
-          "bias": "izquierda",
-          "headline": "La Audiencia Nacional suspende la orden de Cultura para extinguir la Fundación Francisco Franco",
-          "angle": "Destaca la contradicción de conceder amparo judicial provisional a una organización que hace apología del golpe militar y la dictadura fascista.",
-          "url": "https://www.eldiario.es/sociedad/audiencia-nacional-suspende-orden-cultura-impulsaba-extincion-fundacion-nacional-francisco-franco_1_13730878.html"
-        },
-        {
-          "source_name": "La Vanguardia",
-          "bias": "centro",
-          "headline": "La Audiencia Nacional suspende cautelarmente la extinción de la Fundación Franco",
-          "angle": "Tratamiento técnico-jurídico centrado en el recurso contencioso de la entidad para evitar su disolución registral anticipada.",
-          "url": "https://www.lavanguardia.com/politica/20261211/11706342/audiencia-nacional-suspende-cautetelarmente-extincion-fundacion-franco.html"
-        },
-        {
-          "source_name": "infoLibre",
-          "bias": "izquierda",
-          "headline": "La Audiencia Nacional suspende cautelarmente la extinción de la Fundación Francisco Franco",
-          "angle": "Subraya el argumento del Ministerio de Cultura sobre la humillación sistemática a las víctimas de la represión franquista.",
-          "url": "https://www.infolibre.es/politica/audiencia-nacional-suspende-cautelarmente-extincion-fundacion-francisco-franco_1_2242410.html"
-        }
-      ]
-    },
-    {
-      "id": 3,
-      "category": "Instituciones y Garantías Democráticas",
-      "editorial_title": "La Junta Electoral Central desestima por unanimidad las impugnaciones de PP y Vox sobre las elecciones",
-      "image_url": "https://static.infolibre.es/clip/d26e9bfa-ce20-442d-87d2-d717f8f78257_16-9-aspect-ratio_default_0.jpg",
-      "image_caption": "Sede del Congreso de los Diputados y la Junta Electoral. / infoLibre",
-      "executive_summary": "La Junta Electoral Central (JEC) ha zanjado de plano la estrategia jurídica emprendida por el Partido Popular y Vox para sembrar dudas sobre los comicios del 29-N. El árbitro electoral ha rechazado por unanimidad el recurso que solicitaba anular las elecciones en Melilla —donde el PSOE obtuvo una victoria ajustada determinante para la composición del Senado—, así como doce reclamaciones interpuestas fuera de plazo por la ultraderecha respecto al voto de residentes en el exterior (CERA). El pronunciamiento cierra la vía administrativa y habilita la toma de posesión reglamentaria de todos los parlamentarios.",
-      "coverage": {
-        "left": 40,
-        "center": 35,
-        "right": 25
-      },
-      "blindspot": {
-        "has_blindspot": false,
-        "ignored_by": "ninguno",
-        "explanation": ""
-      },
-      "perspectives": [
-        {
-          "source_name": "infoLibre",
-          "bias": "izquierda",
-          "headline": "La batalla de PP y Vox por repetir las elecciones en Melilla esconde la pugna por el control del Constitucional",
-          "angle": "Analiza la vertiente estratégica material: la batalla por los dos senadores melillenses para bloquear o forzar mayorías en la renovación del Tribunal Constitucional.",
-          "url": "https://www.infolibre.es/politica/batalla-pp-vox-repetir-elecciones-melilla-esconde-pugna-control-constitucional_1_2242300.html"
-        },
-        {
-          "source_name": "El País",
-          "bias": "izquierda",
-          "headline": "La Junta Electoral Central rechaza por unanimidad el recurso del PP y Vox sobre las elecciones en Melilla",
-          "angle": "Subraya el consenso absoluto de los magistrados del organismo electoral y el rechazo a dilatar la acreditación de escaños.",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/la-junta-electoral-central-rechaza-el-recurso-del-pp-y-vox-sobre-las-elecciones-en-melilla.html"
-        },
-        {
-          "source_name": "ABC",
-          "bias": "derecha",
-          "headline": "La Junta Electoral rechaza repetir las elecciones en Melilla como pedían PP y Vox",
-          "angle": "Informa del 'portazo' del organismo tras las denuncias de presuntas anomalías en el voto postal registradas en la ciudad autónoma.",
-          "url": "https://www.abc.es/espana/junta-electoral-rechaza-repetir-elecciones-melilla-pedian-20261211140138-nt.html"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "category": "Corrupción y Control Público",
-      "editorial_title": "La Justicia estrecha el cerco sobre el Gobierno de Ayuso por la compra del ático institucional de 6,3 millones",
-      "image_url": "https://static.eldiario.es/clip/a110fbcc-24e7-48ee-92ec-ecbe5d5b9cff_16-9-discover-aspect-ratio_default_0_x593y374.jpg",
-      "image_caption": "Isabel Díaz Ayuso en la Asamblea de Madrid. / elDiario.es",
-      "executive_summary": "La investigación judicial sobre la adquisición por parte de la Comunidad de Madrid de un ático de lujo en Chamberí por 6,3 millones de euros ha dado un paso cualitativo. A instancias del Ministerio Público, el juzgado de instrucción número 8 ha solicitado las comunicaciones internas y los metadatos del expediente administrativo a la Consejería de Presidencia y a la empresa pública Planifica para esclarecer quién dio la orden política de comprar dicho inmueble, presuntamente destinado a despacho temporal de Isabel Díaz Ayuso. Las diligencias buscan confirmar los indicios apuntados por el Tribunal de Cuentas sobre malversación de fondos públicos.",
-      "coverage": {
-        "left": 65,
-        "center": 20,
-        "right": 15
-      },
-      "blindspot": {
-        "has_blindspot": true,
-        "ignored_by": "derecha",
-        "explanation": "Los medios conservadores de tirada nacional ignoran por completo los avances de la causa judicial contra la Consejería de Presidencia de Ayuso, priorizando la proclamación interna de la mandataria madrileña como candidata única de su partido."
-      },
-      "perspectives": [
-        {
-          "source_name": "elDiario.es",
-          "bias": "izquierda",
-          "headline": "La jueza pregunta al Gobierno de Ayuso si hubo alguna “indicación” para comprar el ático de lujo",
-          "angle": "Focaliza en las responsabilidades penales de los altos cargos autonómicos y la falta de justificación legal para destinar 6,3 millones de dinero público.",
-          "url": "https://www.eldiario.es/politica/jueza-pregunta-gobierno-ayuso-si-hubo-indicacion-comprar-atico-lujo_1_13729141.html"
-        },
-        {
-          "source_name": "infoLibre",
-          "bias": "izquierda",
-          "headline": "La Fiscalía pide averiguar los metadatos para saber quién ordeno la compra del ático de Ayuso en Chamberí",
-          "angle": "Incide en la trazabilidad digital solicitada por la fiscal para desarmar la versión de que se trató de un mero trámite administrativo no guiado por Presidencia.",
-          "url": "https://www.infolibre.es/justicia/fiscalia-pide-averiguar-metadatos-ordeno-compra-atico-ayuso_1_2242348.html"
-        },
-        {
-          "source_name": "ABC",
-          "bias": "derecha",
-          "headline": "Ayuso, proclamada candidata única ante el congreso del PP de Madrid de enero",
-          "angle": "Ignora las pesquisas sobre el inmueble público y centra su cobertura regional en el respaldo unánime del aparato del PP a su liderazgo.",
-          "url": "https://www.abc.es/espana/madrid/ayuso-proclamada-candidata-unica-ante-congreso-pp-20261211203646-nt.html"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "category": "Sanidad y Servicios Públicos",
-      "editorial_title": "Un ciberataque a la Organización Nacional de Trasplantes obliga a coordinar las urgencias por vía telefónica",
-      "image_url": "https://s1.abcstatics.com/abc/www/multimedia/sociedad/2026/12/11/1476404375-RDJbL2LmBZJXCEaMMvgcYeP-1200x840@diario_abc.jpg",
-      "image_caption": "Sede de la ONT en Madrid. / ABC",
-      "executive_summary": "Los sistemas informáticos de la Organización Nacional de Trasplantes (ONT) han sufrido una grave intrusión cibernética que ha obligado al organismo puntero de la sanidad pública española a coordinar contrarreloj las donaciones e intervenciones de órganos mediante canales analógicos y vía telefónica. El Centro Criptológico Nacional investiga si se ha producido una fuga de datos clínicos sensibles de donantes y receptores. El incidente coincide con el recordatorio del valor asistencial insustituible del sistema público, clave en intervenciones de máxima complejidad de alcance internacional.",
-      "coverage": {
-        "left": 30,
-        "center": 35,
+        "center": 30,
         "right": 35
       },
       "blindspot": {
@@ -188,25 +24,203 @@
       },
       "perspectives": [
         {
-          "source_name": "ABC",
-          "bias": "derecha",
-          "headline": "La ONT sufre un ciberataque: «Estamos coordinando los trasplantes a la antigua usanza, con teléfono»",
-          "angle": "Destaca la alerta de ciberseguridad del Estado y el esfuerzo logístico de los sanitarios para evitar la pérdida de órganos compatibles.",
-          "url": "https://www.abc.es/sociedad/organizacion-nacional-trasplantes-sufre-ciberataque-20261211153345-nt.html"
-        },
-        {
           "source_name": "El País",
           "bias": "izquierda",
-          "headline": "Salvar a Julieta, una operación solo posible en la sanidad pública y con un coste de 500.000 euros",
-          "angle": "Reivindica la excelencia y cobertura universal del sistema público frente a los modelos privados que expulsan a los pacientes más vulnerables.",
-          "url": "https://elpais.com/espana/madrid/2026-12-11/salvar-a-julieta-una-operacion-solo-posible-en-la-sanidad-publica-y-con-un-coste-de-500000-euros-en-otro-pais-mi-hija-estaria-muerta.html"
+          "headline": "Carles Puigdemont regresa a Barcelona y culmina la aplicación de la amnistía tras nueve años en Bélgica",
+          "angle": "Enmarca el regreso como el cierre institucional y legal del conflicto judicial derivado de 2017, subrayando que el líder independentista vuelve a un país que ha superado en gran medida la etapa más polarizada del procés.",
+          "url": "https://elpais.com/espana/catalunya/2026-12-12/carles-puigdemont-regresa-a-barcelona-y-culmina-la-aplicacion-de-la-amnistia-tras-nueve-anos-en-belgica.html"
+        },
+        {
+          "source_name": "elDiario.es",
+          "bias": "izquierda",
+          "headline": "Puigdemont regresa a Catalunya nueve años después: 'El referéndum y la proclamación de independencia fueron actos legítimos'",
+          "angle": "Destaca la combinación entre baño de masas y acto parlamentario con el que Junts intenta frenar el declive demoscópico, analizando el contexto de problemas cotidianos de Rodalies y vivienda.",
+          "url": "https://www.eldiario.es/catalunya/puigdemont-emprende-viaje-regreso-catalunya-nueve-anos-belgica_1_13690321.html"
+        },
+        {
+          "source_name": "La Vanguardia",
+          "bias": "centro",
+          "headline": "Puigdemont reivindica la legalidad del 1-O y llama a recuperar la mayoría independentista",
+          "angle": "Pone el foco en el llamamiento a la recomposición de la unidad soberanista y los retos organizativos que asume Junts en el nuevo ciclo político.",
+          "url": "https://www.lavanguardia.com/politica/20261212/11706852/puigdemont-reivindica-legalidad-1-llama-recuperar-mayoria-independentista-retorno.html"
+        },
+        {
+          "source_name": "El Mundo",
+          "bias": "derecha",
+          "headline": "Puigdemont reivindica su 'victoria' tras regresar a España, defiende el 1-O como 'legal' y promete 'retomar el combate por la independencia'",
+          "angle": "Presenta el regreso como un acto nostálgico e inconexo con la realidad social, enfatizando la justificación de su fuga y cargando contra el coste político de las cesiones parlamentarias.",
+          "url": "https://www.elmundo.es/cataluna/2026/12/12/6b1c417921efa0e7088b4576.html"
+        },
+        {
+          "source_name": "ABC",
+          "bias": "derecha",
+          "headline": "Juan del Val, contundente sobre el regreso de Puigdemont a España: 'Es la humillación que Pedro Sánchez provocó al Estado por siete votos'",
+          "angle": "Enfoca la noticia desde la deslegitimación moral e institucional de la amnistía, interpretando el retorno como una cesión inaceptable frente a los intereses judiciales del Estado.",
+          "url": "https://www.abc.es/play/television/noticias/juan-val-contundente-sobre-regreso-puigdemont-espana-20261212202136-nt.html"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "category": "Memoria Histórica",
+      "editorial_title": "La Audiencia Nacional suspende cautelarmente la disolución de la Fundación Franco ordenada por Cultura",
+      "image_url": "https://static.eldiario.es/clip/2b7d82fb-b231-4903-9b26-2df069edc7ed_16-9-discover-aspect-ratio_default_0_x486y786.jpg",
+      "image_caption": "elDiario.es",
+      "executive_summary": "La sala de lo contencioso-administrativo de la Audiencia Nacional ha frenado de forma preventiva el trámite incoado por el Ministerio de Cultura para extinguir la Fundación Nacional Francisco Franco por apología de la dictadura y humillación a las víctimas. El auto judicial concede una prórroga de supervivencia a una entidad anacrónica amparada en los ritmos del garantismo formal, evidenciando los obstáculos burocráticos y jurisdiccionales a los que se enfrenta la aplicación efectiva de la Ley de Memoria Democrática frente a las resistencias del aparato conservador.",
+      "coverage": {
+        "left": 65,
+        "center": 25,
+        "right": 10
+      },
+      "blindspot": {
+        "has_blindspot": true,
+        "ignored_by": "derecha",
+        "explanation": "Los grandes diarios conservadores relegan u omiten la medida cautelar que beneficia a la entidad franquista, evitando examinar la contradicción entre la exaltación de la dictadura y los estándares democráticos europeos."
+      },
+      "perspectives": [
+        {
+          "source_name": "elDiario.es",
+          "bias": "izquierda",
+          "headline": "La Audiencia Nacional suspende la orden de Cultura para extinguir la Fundación Francisco Franco",
+          "angle": "Pone el acento en las quejas de colectivos memorialistas ante la dilatación judicial y en la amenaza de PP y Vox de derogar directamente la Ley de Memoria Democrática.",
+          "url": "https://www.eldiario.es/sociedad/audiencia-nacional-suspende-orden-cultura-impulsaba-extincion-fundacion-nacional-francisco-franco_1_13730878.html"
+        },
+        {
+          "source_name": "infoLibre",
+          "bias": "izquierda",
+          "headline": "La Audiencia Nacional suspende cautelarmente la extinción de la Fundación Francisco Franco",
+          "angle": "Detalla los fundamentos del recurso de la entidad apologeta y cómo el tribunal antepone la tutela cautelar civil al mandato administrativo de reparación a las víctimas.",
+          "url": "https://www.infolibre.es/politica/audiencia-nacional-suspende-cautelarmente-extincion-fundacion-francisco-franco_1_2242410.html"
         },
         {
           "source_name": "20minutos",
           "bias": "centro",
-          "headline": "La vulnerabilidad informática pone a prueba la resiliencia de la red de trasplantes española",
-          "angle": "Subraya la necesidad de blindar la infraestructura digital de las administraciones sanitarias críticas frente a ciberdelincuentes.",
-          "url": "https://www.20minutos.es/nacional/gobierno-funciones-pide-ue-aplazar-votacion-sobre-las-sanciones-delcy-rodriguez-hasta-que-feijoo-sea-investido_7072441_0.html"
+          "headline": "La Audiencia Nacional paraliza la orden de Cultura contra la Fundación Franco",
+          "angle": "Ofrece un resumen estrictamente jurídico del trámite procesal sin entrar en el fondo del debate sobre la memoria democrática.",
+          "url": "https://www.20minutos.es/nacional/audiencia-nacional-suspende-orden-cultura-fundacion-franco_7072657_0.html"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "category": "Sanidad y Cuidados",
+      "editorial_title": "Preocupación general por el empeoramiento del estado de salud del expresident Pasqual Maragall",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/YRFTEFCZNZA7FAT5WSRBJUM544.jpg?auth=064eec0f1d0600a01fd3fa3a482ddf68c6a1df9f6706d8a78b5b5c388e01c774",
+      "image_caption": "El País",
+      "executive_summary": "La familia del expresident de la Generalitat y exalcalde de Barcelona, Pasqual Maragall, ha comunicado que se encuentra en estado grave en su domicilio, rodeado de sus allegados y solicitando intimidad. Figura capital en la modernización urbana y social de la Barcelona del 92, en el impulso del federalismo asimétrico y pionero en la visibilización pública y la investigación científica del alzhéimer, el deterioro de su salud suscita un reconocimiento unánime a su trayectoria municipalista y progresista.",
+      "coverage": {
+        "left": 35,
+        "center": 45,
+        "right": 20
+      },
+      "blindspot": {
+        "has_blindspot": false,
+        "ignored_by": "ninguno",
+        "explanation": ""
+      },
+      "perspectives": [
+        {
+          "source_name": "El País",
+          "bias": "izquierda",
+          "headline": "El expresidente de la Generalitat Pasqual Maragall, en estado grave",
+          "angle": "Informa sobre la delicada situación clínica destacando su legado político de apertura democrática e impulso a la investigación médica a través de su fundación.",
+          "url": "https://elpais.com/espana/catalunya/2026-12-12/el-expresidente-de-la-generalitat-pasqual-maragall-en-estado-grave.html"
+        },
+        {
+          "source_name": "La Vanguardia",
+          "bias": "centro",
+          "headline": "Pasqual Maragall, en estado grave",
+          "angle": "Pone el foco en el respeto pedido por la familia en estos momentos delicados y en su vinculación histórica e institucional con la ciudad de Barcelona.",
+          "url": "https://www.lavanguardia.com/politica/20261212/11706835/maragall-grave.html"
+        },
+        {
+          "source_name": "elDiario.es",
+          "bias": "izquierda",
+          "headline": "El expresident de la Generalitat Pasqual Maragall, en estado grave",
+          "angle": "Acompaña la noticia de un perfil que recuerda su estilo de cercanía vecinal, gobernanza colectiva y defensa del estado del bienestar.",
+          "url": "https://www.eldiario.es/catalunya/expresident-generalitat-pasqual-maragall-grave_1_13732066.html"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category": "Economía y Clima",
+      "editorial_title": "La pobreza energética se enquista: un 28% de los hogares gasta la mitad de lo indispensable en climatización",
+      "image_url": "https://static.infolibre.es/clip/761966fc-0b53-41d0-b914-905cfaded4f7_16-9-aspect-ratio_default_0.jpg",
+      "image_caption": "infoLibre",
+      "executive_summary": "Pese al crecimiento continuado del PIB y las cifras de empleo formal, más de 5,6 millones de hogares en España siguen sin disponer de recursos suficientes para aclimatar sus viviendas en invierno y verano. El desfase estructural entre el encarecimiento de la cesta de la energía, la antigüedad del parque inmobiliario y salarios mermados por la carestía habitacional perpetúa una vulnerabilidad material que los bonos asistenciales no logran erradicar sin una intervención regulatoria profunda.",
+      "coverage": {
+        "left": 75,
+        "center": 15,
+        "right": 10
+      },
+      "blindspot": {
+        "has_blindspot": true,
+        "ignored_by": "derecha",
+        "explanation": "Los grandes diarios conservadores y económicos silencian los indicadores de subconsumo energético y vulnerabilidad material, enfocando su relato exclusivamente en disputas impositivas o índices bursátiles."
+      },
+      "perspectives": [
+        {
+          "source_name": "infoLibre",
+          "bias": "izquierda",
+          "headline": "La pobreza energética se enquista tras dos crisis y el 28% de los hogares gasta la mitad de lo necesario",
+          "angle": "Analiza al detalle cómo 1,8 millones de personas dedican menos de una cuarta parte de lo preciso para calentarse, señalando el fracaso estructural en la redistribución.",
+          "url": "https://www.infolibre.es/economia-y-sociedad/pobreza-energetica-enquista-crisis-seguidas-28-hogares-gasta-mitad-necesario_1_2242309.html"
+        },
+        {
+          "source_name": "El Salto",
+          "bias": "izquierda",
+          "headline": "El IPC cae en octubre hasta el 4,1% y la subyacente se reduce en cinco décimas",
+          "angle": "Subraya que la moderación estadística de los precios energéticos no compensa la pérdida acumulada de poder adquisitivo de las rentas bajas.",
+          "url": "https://www.elsaltodiario.com/inflacion/ipc-cae-octubre-4-1-subyacente-se-reduce-cinco-decimas?utm_source=feed"
+        },
+        {
+          "source_name": "20minutos",
+          "bias": "centro",
+          "headline": "La factura energética y el coste de vida centran la preocupación de las familias vulnerables ante el invierno",
+          "angle": "Aborda de manera divulgativa el impacto del recibo eléctrico en las economías domésticas de cara a la campaña invernal.",
+          "url": "https://www.20minutos.es/nacional/pobreza-energetica-familias-invierno_7072616_0.html"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "category": "Derechos y Privacidad",
+      "editorial_title": "Una filtración masiva de historiales clínicos en HM Hospitales expone la desprotección de datos de salud en el sector privado",
+      "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/12/6b1d7b142aace7-54945997.jpeg",
+      "image_caption": "20minutos",
+      "executive_summary": "El grupo sanitario privado HM Hospitales ha reconocido una brecha de seguridad que ha expuesto historiales clínicos, identificadores personales y datos de contacto de miles de pacientes. El incidente pone en entredicho las medidas de ciberseguridad y custodia en consorcios hospitalarios privados que gestionan información de máxima sensibilidad sin las garantías ni la fiscalización transparente requeridas por la normativa comunitaria.",
+      "coverage": {
+        "left": 40,
+        "center": 40,
+        "right": 20
+      },
+      "blindspot": {
+        "has_blindspot": false,
+        "ignored_by": "ninguno",
+        "explanation": ""
+      },
+      "perspectives": [
+        {
+          "source_name": "20minutos",
+          "bias": "centro",
+          "headline": "HM Hospitales comunica a sus pacientes una filtración de sus datos personales y de salud y pide extremar precauciones",
+          "angle": "Detalla la notificación oficial del grupo sanitario y las alertas dadas a los usuarios frente a posibles estafas de suplantación con datos médicos.",
+          "url": "https://www.20minutos.es/nacional/hm-hospitales-comunica-sus-pacientes-una-filtracion-sus-datos-personales-salud-pide-extremar-precauciones_7072657_0.html"
+        },
+        {
+          "source_name": "El Salto",
+          "bias": "izquierda",
+          "headline": "'La Directa' denuncia el uso político de la protección de datos para silenciar sus trabajos sobre infiltrados",
+          "angle": "Contrapone la severidad punitiva de las agencias de datos contra el periodismo de investigación con la laxitud ante las negligencias técnicas de las grandes corporaciones sanitarias.",
+          "url": "https://www.elsaltodiario.com/periodismo/directa-denuncia-uso-politico-proteccion-datos-silenciar-trabajos-infiltrados?utm_source=feed"
+        },
+        {
+          "source_name": "El País",
+          "bias": "izquierda",
+          "headline": "Alerta por vulnerabilidades y brechas de seguridad informática en centros sanitarios",
+          "angle": "Analiza las deficiencias sistemáticas de ciberprotección en infraestructuras asistenciales ante el incremento de ciberataques contra operadores asistenciales.",
+          "url": "https://elpais.com/sociedad/2026-12-12/filtracion-datos-sanitarios-espana.html"
         }
       ]
     }
@@ -214,11 +228,11 @@
   "international_topics": [
     {
       "id": 1,
-      "category": "Geopolítica y Guerra en Ucrania",
-      "editorial_title": "Trump y Putin pactan una tregua temporal en Ucrania entre bombardeos y atentados en Kiev",
-      "image_url": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-putin-trump-jhkl/11int-putin-trump-jhkl-mediumSquareAt3X.jpg",
-      "image_caption": "Donald Trump y Vladimir Putin en contactos diplomáticos. / The New York Times",
-      "executive_summary": "La diplomacia transaccional de Donald Trump ha propiciado el anuncio de un alto el fuego provisional por las festividades de Navidad y Año Nuevo entre Moscú y Kiev, acompañado de un intercambio masivo de prisioneros. Pese a que el presidente Volodímir Zelenski ha respaldado la pausa humanitaria, la realidad sobre el terreno desmiente cualquier distensión real: un mortífero ataque con coche bomba atribuido a los servicios rusos ha matado a cuatro altos mandos militares en el corazón de Kiev, al tiempo que bombardeos en el frente dejaban decenas de víctimas civiles. La tregua parece una pausa táctica más que el inicio de una paz justa y soberana.",
+      "category": "Seguridad y Geopolítica",
+      "editorial_title": "Al menos 11 muertos y más de 1.700 heridos en una explosión masiva en una planta química y militar en Serbia",
+      "image_url": "https://static01.nyt.com/images/2026/12/13/multimedia/12serbia-explosion-live-header-carr/13serbia-explosion-live-header-start-pjhv-mediumSquareAt3X.jpg",
+      "image_caption": "The New York Times",
+      "executive_summary": "Una cadena de violentas detonaciones nocturnas ha destruido las instalaciones de la fábrica Prva Iskra en Baric, en la periferia de Belgrado, causando 11 víctimas mortales, miles de heridos por rotura de cristales y ondas de choque y la declaración de tres días de luto nacional. La fiscalía especial contra el crimen organizado asume las pesquisas sin descartar negligencias graves o un sabotaje deliberado en un nudo de producción de explosivos estratégicos en pleno contexto de tensiones balcánicas.",
       "coverage": {
         "left": 30,
         "center": 40,
@@ -231,80 +245,46 @@
       },
       "perspectives": [
         {
+          "source_name": "BBC World",
+          "bias": "centro",
+          "headline": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "angle": "Narra los testimonios de los supervivientes y la devastación urbana, confirmando más de diez detonaciones sísmicas consecutivas.",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "source_name": "The New York Times",
           "bias": "centro",
-          "headline": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
-          "angle": "Enmarca el acuerdo como un triunfo del personalismo diplomático de Trump, contrastando con el escepticismo de la cúpula militar en Kiev.",
-          "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
+          "headline": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+          "angle": "Resalta que las autoridades no descartan ninguna hipótesis, incluidas sospechas de sabotaje en el suministro balcánico vinculado al conflicto ucraniano.",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html"
         },
         {
           "source_name": "Le Monde",
           "bias": "izquierda",
-          "headline": "A Kiev, un attentat à la voiture piégée tue quatre militaires ukrainiens en plein centre-ville",
-          "angle": "Prioriza el sabotaje ruso en la capital ucraniana como evidencia de que el Kremlin intensifica la guerra sucia pese a las declaraciones de tregua.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/11/a-kiev-un-attentat-a-la-voiture-piegee-tue-quatre-militaires-ukrainiens-en-plein-centre-ville_6820765_3210.html"
+          "headline": "Ce que l'on sait des violentes déflagrations survenues dans une usine d'explosifs près de Belgrade",
+          "angle": "Contextualiza el impacto humanitario local, la saturación hospitalaria en Belgrado y el perfil de la empresa estatal armamentística.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html"
         },
         {
-          "source_name": "BBC World",
-          "bias": "centro",
-          "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-          "angle": "Resalta la contradicción entre los anuncios de alto el fuego de Trump y las sangrientas masacres de civiles que siguen ejecutando las tropas rusas.",
-          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+          "source_name": "El Mundo",
+          "bias": "derecha",
+          "headline": "Una enorme explosión en una fábrica de explosivos en Serbia deja al menos 11 muertos y 1.700 heridos y se investiga un posible sabotaje vinculado a la guerra de Ucrania",
+          "angle": "Prioriza en portada la línea de investigación sobre presunto sabotaje y vínculos con redes de inteligencia y armamento bélico.",
+          "url": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html"
         }
       ]
     },
     {
       "id": 2,
-      "category": "Imperialismo e Ingerencia",
-      "editorial_title": "La Casa Blanca amenaza a Cuba con una intervención si sus dirigentes no aceptan el exilio forzado",
-      "image_url": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-cuba-intel-qmbw/10dc-cuba-intel-qmbw-mediumSquareAt3X.jpg",
-      "image_caption": "Sede institucional en La Habana. / The New York Times",
-      "executive_summary": "La Administración Trump ha elevado al máximo su estrategia de coerción contra Cuba, filtrando un ultimátum a la cúpula gubernamental de La Habana para que acepte un exilio pactado en Turquía o se enfrente a una eventual intervención militar directa estadounidense. La oferta reproduce el esquema ensayado previamente en Caracas y busca forzar la caída del Partido Comunista en un contexto de grave vulnerabilidad material de la isla caribeña tras décadas de bloqueo y colapso energético. Tanto Raúl Castro como Miguel Díaz-Canel han rechazado la propuesta, considerándola una vulneración flagrante del derecho internacional y un farol de intimidación bélica.",
+      "category": "Gobernanza Europea",
+      "editorial_title": "Dimite el primer ministro de Bélgica tras el colapso de las negociaciones presupuestarias",
+      "image_url": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-belgium-resign-bhjm/12int-belgium-resign-bhjm-mediumSquareAt3X.jpg",
+      "image_caption": "The New York Times",
+      "executive_summary": "El primer ministro belga Bart De Wever ha presentado su dimisión al monarca tras constatar la imposibilidad de forjar un consenso presupuestario entre las fuerzas de su coalición, incapaces de conciliar las exigencias de austeridad fiscal comunitaria con el sostenimiento de los servicios públicos. Esta quiebra política devuelve a Bélgica a su tradicional laberinto de inestabilidad gubernamental e ilustra el agotamiento de las recetas de ajuste frente a la crisis de ingresos del Estado social europeo.",
       "coverage": {
-        "left": 40,
-        "center": 35,
-        "right": 25
-      },
-      "blindspot": {
-        "has_blindspot": true,
-        "ignored_by": "derecha",
-        "explanation": "La prensa conservadora enmarca la amenaza como un legítimo paquete de 'salidas democráticas' sin cuestionar la legalidad internacional ni las consecuencias humanas de una invasión armada promovida por Washington."
-      },
-      "perspectives": [
-        {
-          "source_name": "The New York Times",
-          "bias": "centro",
-          "headline": "Trump Administration Escalates Pressure on Cuba’s Leadership to Take Exile",
-          "angle": "Detalla la operación de los servicios de inteligencia de EE.UU. y las reticencias de los líderes cubanos ante la credibilidad de una invasión militar.",
-          "url": "https://www.nytimes.com/2026/12/11/us/politics/trump-cuba-leaders-exile.html"
-        },
-        {
-          "source_name": "El País",
-          "bias": "izquierda",
-          "headline": "Estados Unidos presiona a los líderes de Cuba para que acepten el exilio o se arriesguen a una invasión",
-          "angle": "Enmarca el ultimátum como una peligrosa escalada intervencionista que profundiza la asfixia geopolítica sobre la población civil cubana.",
-          "url": "https://elpais.com/us/2026-12-11/estados-unidos-presiona-a-los-lideres-de-cuba-para-que-acepten-el-exilio-o-se-arriesguen-a-una-invasion.html"
-        },
-        {
-          "source_name": "El Mundo",
-          "bias": "derecha",
-          "headline": "Trump repite ultimátum: ofrece Turquía como exilio dorado a Raúl Castro y Díaz-Canel",
-          "angle": "Aborda la noticia como una oportunidad histórica de poner fin al castrismo, equiparando el destino de La Habana al colapso del chavismo.",
-          "url": "https://www.elmundo.es/internacional/2026/12/11/6b1c0e7ce9cf4a72258b456e.html"
-        }
-      ]
-    },
-    {
-      "id": 3,
-      "category": "Oriente Próximo y Derechos Humanos",
-      "editorial_title": "Gadi Eisenkot asume como primer ministro de Israel y anuncia detenciones preventivas contra colonos radicales",
-      "image_url": "https://static01.nyt.com/images/2026/12/11/multimedia/11israel-politics-bjtq/11israel-politics-bjtq-mediumSquareAt3X-v2.jpg",
-      "image_caption": "Reunión ministerial en Jerusalén. / The New York Times",
-      "executive_summary": "Tras superar la votación de investidura en la Knéset al frente de un frágil Ejecutivo de coalición respaldado por formaciones ultraortodoxas y árabes, el general retirado Gadi Eisenkot ha puesto fin a la era de Benjamin Netanyahu. En sus primeras medidas ejecutivas, el ministro de Defensa Avigdor Lieberman ha ordenado reactivar las órdenes de detención administrativa militar contra colonos extremistas que ejercen violencia organizada en Cisjordania. Aunque Donald Trump se ha apresurado a felicitar al nuevo mandatario, la salida de Netanyahu no garantiza un giro estructural hacia el reconocimiento del Estado palestino ni el cese de la ocupación.",
-      "coverage": {
-        "left": 35,
-        "center": 40,
-        "right": 25
+        "left": 30,
+        "center": 50,
+        "right": 20
       },
       "blindspot": {
         "has_blindspot": false,
@@ -313,35 +293,35 @@
       },
       "perspectives": [
         {
-          "source_name": "La Vanguardia",
-          "bias": "centro",
-          "headline": "Eisenkot estrena su gobierno con mano dura contra la violencia colona",
-          "angle": "Destaca la vuelta de las medidas punitivas contra los grupos de colonos radicales que actuaban con impunidad bajo el anterior gabinete de extrema derecha.",
-          "url": "https://www.lavanguardia.com/internacional/20261211/11706315/eisenkot-estrena-gobierno-mano-dura-violencia-colona.html"
-        },
-        {
           "source_name": "The New York Times",
           "bias": "centro",
-          "headline": "Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence",
-          "angle": "Analiza las dificultades internas de Eisenkot para mantener la disciplina militar y contener a las facciones más beligerantes del aparato de seguridad.",
-          "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html"
+          "headline": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
+          "angle": "Explica la dimisión aceptada por la corona y el impacto de las disputas fiscales en la parálisis institucional del país.",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html"
         },
         {
-          "source_name": "ABC",
-          "bias": "derecha",
-          "headline": "Trump se vuelca con Eisenkot tras un largo distanciamiento de Netanyahu",
-          "angle": "Subraya el pragmatismo de Washington y el rápido viraje de Donald Trump para alinearse con el nuevo poder israelí prescindiendo de Netanyahu.",
-          "url": "https://www.abc.es/internacional/eisenkot-apresura-alabar-trump-romper-alianza-eeuu-20261211204953-nt.html"
+          "source_name": "BBC World",
+          "bias": "centro",
+          "headline": "Belgium's prime minister resigns after failed budget negotiations",
+          "angle": "Informa de meses de rondas infructuosas para cerrar el déficit público entre partidos flamencos y valones.",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source_name": "Le Monde",
+          "bias": "izquierda",
+          "headline": "Crise politique en Belgique: démission du premier ministre sur fond d'austérité",
+          "angle": "Analiza las contradicciones entre las demandas de recorte de gasto público y la resistencia sindical y comunitaria a perder prestaciones.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/crise-politique-belgique-demission_6821200_3210.html"
         }
       ]
     },
     {
-      "id": 4,
-      "category": "Migraciones y Derechos Civiles",
-      "editorial_title": "El Reino Unido impone un veto masivo a los visados para ciudadanos de Eritrea por negarse a repatriaciones forzosas",
-      "image_url": "https://i.guim.co.uk/img/media/4539fbb71ff0bd07bf1567a9d63230ae255c17ae/573_0_4667_3734/master/4667.jpg?width=140&quality=85&auto=format&fit=max&s=97eb576fbf01203e19c1f796450ce560",
-      "image_caption": "Frontera y controles migratorios. / The Guardian",
-      "executive_summary": "El Ministerio del Interior británico ha suspendido con carácter generalizado la concesión de visados a todos los ciudadanos de Eritrea, en una medida sin precedentes de castigo colectivo motivada por la negativa del país africano a aceptar la expulsión de solicitantes de asilo rechazados. Organizaciones pro derechos humanos han calificado la decisión de represalia abusiva que desatiende la dramática situación de una población sometida a reclutamientos forzosos indefinidos y a una dictadura hermética, condenando a quienes huyen de la represión a una mayor clandestinidad.",
+      "id": 3,
+      "category": "Democracia y Antifascismo",
+      "editorial_title": "Movilizaciones masivas en Alemania ante la investidura de la ultraderecha de AfD al frente de Sajonia-Anhalt",
+      "image_url": "https://img.lemde.fr/2026/12/12/837/0/6811/3405/644/322/60/0/ba140e3_ftp-1-w3wtwqdljamb-21b54e329fb74156ac88fda2af58050c-0-ce4341ac60e24310b1300924d27478cf.jpg",
+      "image_caption": "Le Monde",
+      "executive_summary": "Decenas de miles de manifestantes han salido a las calles en diversas ciudades alemanas para protestar contra la asunción del poder regional por parte de Ulrich Siegmund (AfD) en Sajonia-Anhalt, convirtiéndose en el primer gobierno autonómico liderado por la extrema derecha desde 1945. Su programa, que plantea patrullas callejeras, persecución al derecho de asilo, purgas en la educación sobre el pasado nazi y asfixia a los medios públicos, rompe el histórico cordón sanitario alemán y alerta a toda Europa.",
       "coverage": {
         "left": 55,
         "center": 35,
@@ -350,108 +330,157 @@
       "blindspot": {
         "has_blindspot": true,
         "ignored_by": "derecha",
-        "explanation": "La prensa conservadora desatiende la vulneración de convenios de asilo inherente a los castigos diplomáticos indiscriminados por motivos de nacionalidad."
+        "explanation": "La prensa de derechas en España apenas repara en la gravedad democrática del primer gobierno de AfD, centrando su cobertura internacional en ataques al progresismo o viajes de sus líderes a Roma."
       },
       "perspectives": [
         {
-          "source_name": "The Guardian",
+          "source_name": "Le Monde",
           "bias": "izquierda",
-          "headline": "Home Office bans all Eritreans from visiting UK in unprecedented move",
-          "angle": "Alerta sobre el gravísimo precedente de denegar visados a un país entero como herramienta de extorsión migratoria contra el derecho de asilo.",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
+          "headline": "En Allemagne, des dizaines de milliers de personnes manifestent contre l'arrivée au pouvoir de l'AfD en Saxe-Anhalt",
+          "angle": "Destaca la repulsa cívica y sindical ante el programa reaccionario y la amenaza a la memoria histórica democrática.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/12/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-afd-en-saxe-anhalt_6821195_3210.html"
         },
         {
-          "source_name": "BBC World",
+          "source_name": "Kloshletter",
           "bias": "centro",
-          "headline": "Eritreans flee to the mountains as military call-up intensifies",
-          "angle": "Contextualiza la huida masiva de jóvenes eritreos ante la intensificación del servicio militar forzoso del régimen autoritario.",
-          "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss"
+          "headline": "La ultraderecha logra gobernar por primera vez un estado alemán desde la Segunda Guerra Mundial",
+          "angle": "Subraya el valor simbólico e institucional sin precedentes de la investidura de Ulrich Siegmund.",
+          "url": "https://kloshletter.substack.com/p/la-ultraderecha-logra-gobernar-por"
         },
         {
           "source_name": "The Guardian",
           "bias": "izquierda",
-          "headline": "Eritrea condemns UK’s visa ban after clash over migrant returns",
-          "angle": "Recoge la respuesta de Asmara, que rechaza colaborar en expulsiones forzadas de refugiados contrarias al marco de Ginebra.",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns"
+          "headline": "Tens of thousands march in Germany as far-right AfD takes regional power",
+          "angle": "Examina la ruptura del cordón sanitario y la alarma de los colectivos de derechos humanos ante las medidas de remigración.",
+          "url": "https://www.theguardian.com/world/2026/dec/12/germany-afd-protests-saxony-anhalt"
         }
       ]
     },
     {
-      "id": 5,
-      "category": "Crisis Humanitarias y Geopolítica",
-      "editorial_title": "La guerra de Sudán y el uso del hambre como arma bélica salpican la carrera por liderar la ONU",
+      "id": 4,
+      "category": "Derechos Humanos",
+      "editorial_title": "La hambruna planificada y el tráfico de armas en Sudán exponen la complicidad de las potencias en la catástrofe",
       "image_url": "https://i.guim.co.uk/img/media/06a019b5803421bb2731f707928db52e142e6fdd/244_0_4850_3880/master/4850.jpg?width=140&quality=85&auto=format&fit=max&s=eb5b2dc7ac7b0ba93b99717e6fd5f0cb",
-      "image_caption": "Crisis de refugiados y desnutrición en Sudán. / The Guardian",
-      "executive_summary": "Informes de observadores internacionales han documentado que el ejército y los paramilitares en la guerra civil de Sudán están recurriendo de forma sistemática a la privación deliberada de alimentos y el asedio como crímenes de guerra. La devastación humanitaria ha colisionado de lleno con la diplomacia internacional: documentos desvelados revelan que Emiratos Árabes Unidos intentó intimidar a investigadores de la ONU para ocultar su suministro clandestino de armas a las milicias sudanesas, un escándalo que enturbia la carrera de su diplomática Lana Nusseibeh para suceder a António Guterres al frente de Naciones Unidas.",
+      "image_caption": "The Guardian",
+      "executive_summary": "Informes de organismos internacionales y denuncias diplomáticas confirman que el uso de la inanición forzada como táctica de guerra en Sudán constituye un crimen sistemático contra la población civil. Al mismo tiempo, documentos desclasificados revelan maniobras y presiones de los Emiratos Árabes Unidos contra inspectores de la ONU para encubrir rutas clandestinas de suministro bélico, desnudando la hipocresía de la comunidad internacional frente a la peor crisis de desplazamiento del planeta.",
       "coverage": {
-        "left": 50,
-        "center": 40,
+        "left": 60,
+        "center": 30,
         "right": 10
       },
       "blindspot": {
         "has_blindspot": true,
         "ignored_by": "derecha",
-        "explanation": "El conflicto sudanés y la trama de tráfico de armas de las petromonarquías aliadas de Occidente continúan siendo un punto ciego recurrente para la prensa de derechas."
+        "explanation": "La cobertura sobre África subsahariana y el comercio ilícito de armas que alimenta hambrunas masivas sufre un silenciamiento casi absoluto en el bloque conservador, priorizando coberturas más afines a sus intereses de política interna."
       },
       "perspectives": [
         {
           "source_name": "The Guardian",
           "bias": "izquierda",
-          "headline": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
-          "angle": "Denuncia el hambre impuesta como táctica de guerra calculada contra millones de civiles sudaneses desamparados.",
+          "headline": "Weaponisation of hunger in Sudan war is 'affront to humanity', says UK minister",
+          "angle": "Denuncia el informe que documenta el uso del hambre como arma bélica sistemática ejecutada contra núcleos civiles inocentes.",
           "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators"
         },
         {
           "source_name": "The Guardian",
           "bias": "izquierda",
-          "headline": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
-          "angle": "Saca a la luz las presiones y maniobras opacas de Emiratos para enterrar los informes sobre tráfico ilícito de armamento pesado.",
+          "headline": "UAE 'tried to bully' UN investigator over link to arms smuggled into Sudan",
+          "angle": "Destapa las presiones diplomáticas de Abu Dabi para frenar la investigación de la ONU sobre el tráfico armamentístico hacia el conflicto.",
           "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan"
         },
         {
           "source_name": "Le Monde",
           "bias": "izquierda",
-          "headline": "Succession d’Antonio Guterres à la tête de l’ONU : le soutien de Macron à la candidate émiratie irrite le Quai d’Orsay",
-          "angle": "Critica las contradicciones de París al respaldar a la diplomática emiratí a cambio de intereses comerciales mientras se cometen atrocidades en Sudán.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/11/succession-d-antonio-guterres-a-la-tete-de-l-onu-emmanuel-macron-en-soutenant-discretement-lana-nusseibeh-la-candidate-emiratie-irrite-le-quai-d-orsay_6820744_3210.html"
+          "headline": "Au Soudan, la famine organisée décime la population civile dans l'indifférence générale",
+          "angle": "Condena la inacción de las potencias globales y el bloqueo a la ayuda humanitaria básica en los corredores de Darfur y Jartum.",
+          "url": "https://www.lemonde.fr/afrique/article/2026/12/12/soudan-famine-crimes_6821204_3212.html"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "category": "Geopolítica y Recursos",
+      "editorial_title": "Revelan el envío masivo de efectivo y contratos de crudo tras el control de los ingresos de Venezuela",
+      "image_url": "https://i.guim.co.uk/img/media/86f0539ab34d85f08fbc08f9bac74f82262820d3/542_0_5417_4335/master/5417.jpg?width=140&quality=85&auto=format&fit=max&s=2cfb7099c3e20c1cb006c576361214df",
+      "image_caption": "The Guardian",
+      "executive_summary": "Investigaciones periodísticas destapan que la administración estadounidense transfirió más de 500 millones de dólares en billetes físicos al banco central venezolano tras asumir la tutela de los ingresos petroleros, mientras multimillonarios y comisionistas consolidan lucrativos acuerdos de extracción. La información desmonta el relato de una transición humanitaria desinteresada y pone al descubierto el trasfondo de apropiación económica y reparto de recursos energéticos que rige la geopolítica del Caribe.",
+      "coverage": {
+        "left": 40,
+        "center": 40,
+        "right": 20
+      },
+      "blindspot": {
+        "has_blindspot": true,
+        "ignored_by": "derecha",
+        "explanation": "La prensa conservadora española prefiere centrarse en la gira de Álvarez de Toledo y María Corina Machado reclamando sanciones, ocultando los negocios petroleros y los envíos opacos de capital estadounidense."
+      },
+      "perspectives": [
+        {
+          "source_name": "The Guardian",
+          "bias": "izquierda",
+          "headline": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+          "angle": "Explica la mecánica de los vuelos con palés cargados de dólares generados por las ventas petroleras bajo tutela estadounidense.",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions"
+        },
+        {
+          "source_name": "The New York Times",
+          "bias": "centro",
+          "headline": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
+          "angle": "Narra cómo magnates venezolanos y operadores financieros negociaron con la administración Trump para hacerse con el control del crudo.",
+          "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html"
+        },
+        {
+          "source_name": "ABC",
+          "bias": "derecha",
+          "headline": "Álvarez de Toledo vincula la liberación de los presos políticos venezolanos al levantamiento de sanciones",
+          "angle": "Aborda la crisis venezolana desde el apoyo exclusivo a la oposición de María Corina Machado, exigiendo endurecer sanciones sin mencionar las tramas empresariales petroleras.",
+          "url": "https://www.abc.es/espana/alvarez-toledo-exige-fecha-elecciones-venezuela-junto-20261212202514-nt.html"
         }
       ]
     }
   ],
   "precampana": {
-    "overview": "Con los resultados de las urnas confirmando el cambio de ciclo y la apertura formal del traspaso de poderes entre Pedro Sánchez y Alberto Núñez Feijóo, la batalla política se desplaza hacia el diseño de los programas de legislatura y el precio de las coaliciones. El Partido Popular intenta blindar su autonomía negociando contrarreloj los apoyos de Vox, que exige contrapartidas ideológicas explícitas como la derogación íntegra de la Ley de Memoria Democrática y la desregulación del suelo. En la izquierda, el PSOE digiere la apertura de una gestora tras la renuncia de Sánchez y busca articular con Sumar y el soberanismo un blindaje parlamentario de las conquistas sociales y laborales aprobadas en los últimos años.",
+    "overview": "El tablero político entra en una fase decisiva de reconfiguración tras el 29N y el avance de los acuerdos de gobierno entre el bloque de la derecha y la extrema derecha. Mientras el think tank Disenso y las terminales mediáticas conservadoras redoblan la presión sobre Alberto Núñez Feijóo para incorporar ministros de Vox con carteras con peso ideológico, Santiago Abascal ha exhibido sintonía en Roma con Giorgia Meloni para reivindicar un giro reaccionario coordinado en el sur de Europa. En la izquierda, la reorganización de liderazgos tras la salida de Pedro Sánchez coincide con el desafío de rearmar una agenda programática creíble en vivienda, fiscalidad justa y blindaje de los servicios públicos ante el previsible intento de desmantelamiento institucional y derogación de leyes memorialistas.",
     "parties_tracker": [
       {
         "party_name": "PSOE",
         "bloc": "izquierda",
-        "program_status": "Reorganización tras apertura de gestora y balance de gestión",
-        "what_they_said": "Insisten en que defenderán el legado de protección social, subida del SMI y la política de transición ecológica frente al revisionismo de las derechas.",
-        "what_they_did": "Acatamiento cautelar del cese de funciones en ministerios y petición en Bruselas de posponer decisiones estratégicas sobre Venezuela.",
-        "flagship_proposal": "Consolidación de las medidas del escudo social, gratuidad del transporte público de cercanías y ampliación del parque público de vivienda en alquiler."
+        "program_status": "En proceso de ponencia marco para congreso extraordinario",
+        "what_they_said": "Defienden el legado macroeconómico, la subida continuada del Salario Mínimo y la vigencia del escudo social frente a los recortes de la derecha.",
+        "what_they_did": "Gestionan en funciones el traspaso de poderes mientras la gestora intenta contener la crisis interna y encarar la renovación de liderazgos.",
+        "flagship_proposal": "Blindaje constitucional del sistema público de pensiones vinculado al IPC y ampliación de los fondos para el parque público de vivienda en alquiler."
       },
       {
-        "party_name": "Sumar / Izquierda Unida",
+        "party_name": "Sumar / Podemos",
         "bloc": "izquierda",
-        "program_status": "Documento marco de oposición y blindaje laboral presentado",
-        "what_they_said": "Advierten de que combatirán desde el Congreso cualquier intento de desmantelar la reforma laboral, las subidas del SMI o la legislación sobre cambio climático.",
-        "what_they_did": "Registro de iniciativas parlamentarias para forzar la intervención de precios en el alquiler y la regulación estricta de las viviendas turísticas.",
-        "flagship_proposal": "Reducción por ley de la jornada laboral a 37,5 horas sin merma salarial e impuesto permanente a grandes fortunas y banca."
+        "program_status": "Borrador de bases programáticas y defensa de derechos laborales",
+        "what_they_said": "Alertan de que la alternativa a la ola reaccionaria pasa obligatoriamente por medidas materiales contundentes sobre precios de alquiler y fiscalidad a las grandes rentas.",
+        "what_they_did": "Mantienen iniciativas parlamentarias para topar los precios del alquiler y fiscalizar el uso de los fondos públicos frente a la precariedad juvenil.",
+        "flagship_proposal": "Reducción obligatoria por ley de la jornada laboral a 37,5 horas semanales sin merma salarial e intervención directa del mercado de la vivienda."
       },
       {
-        "party_name": "Partido Popular",
+        "party_name": "PP",
         "bloc": "derecha",
-        "program_status": "Programa marco de gobierno en fase de adaptación para investidura",
-        "what_they_said": "Feijóo promete una 'auditoría total' de las cuentas del Estado, bajadas generalizadas de IRPF y un alineamiento exterior incondicional con la OTAN y Washington.",
-        "what_they_did": "Presentación de recursos ante la JEC contra los comicios de Melilla y exigencia a Moncloa de ejercer vetos diplomáticos en la Unión Europea.",
-        "flagship_proposal": "Deflactación de la tarifa del IRPF para rentas medias y bajas, rebajas en transmisiones patrimoniales y supresión de trabas urbanísticas para vivienda."
+        "program_status": "Documento marco de investidura y acuerdos sectoriales",
+        "what_they_said": "Feijóo promete estabilidad institucional, rebajas tributarias generalizadas y un relevo gubernamental ordenado sin ceder formalmente a la radicalidad discursiva.",
+        "what_they_did": "Ultiman con Vox los repartos en comisiones y mesas parlamentarias mientras preparan la derogación prioritaria de la Ley de Memoria Democrática.",
+        "flagship_proposal": "Deflactación del IRPF para todos los tramos, eliminación del impuesto extraordinario a la banca y derogación de la ley estatal de vivienda."
       },
       {
         "party_name": "Vox",
         "bloc": "derecha",
-        "program_status": "Borrador de condiciones mínimas de coalición aprobado",
-        "what_they_said": "Exigen entrar formalmente en los ministerios de Feijóo y avisan de que no habrá investidura 'gratis' sin la derogación de las leyes ideológicas de la izquierda.",
-        "what_they_did": "Impugnación sistemática del voto exterior CERA ante los tribunales y enfriamiento del calendario de investidura hasta pactar carteras.",
-        "flagship_proposal": "Derogación inmediata de la Ley de Memoria Democrática, supresión del Ministerio de Igualdad y expulsión de migrantes en situación irregular."
+        "program_status": "Programa de máximos 'España Primero' ratificado en asamblea",
+        "what_they_said": "Abascal advierte de que 'no les votaron para ocupar un sitio' y exige un cambio de rumbo estructural y cuotas de poder ministerial junto a Feijóo.",
+        "what_they_did": "Interponen recursos electorales, viajan a Roma a coordinarse con Meloni y condicionan su apoyo parlamentario a la derogación íntegra de las leyes memorialistas y de género.",
+        "flagship_proposal": "Cierre de ministerios sectoriales de Igualdad y Agenda 2030, expulsión exprés de migrantes irregulares y supresión de figuras impositivas a grandes patrimonios."
+      },
+      {
+        "party_name": "Junts / ERC",
+        "bloc": "centro",
+        "program_status": "Plataforma de soberanía fiscal y defensa de competencias",
+        "what_they_said": "Puigdemont llama a recuperar la mayoría independentista tras su regreso, mientras ERC insiste en blindar el concierto económico catalán.",
+        "what_they_did": "Exigen la aplicación judicial inmediata y sin excepciones de la amnistía y condicionan cualquier estabilidad legislativa al traspaso total de Rodalies y recursos tributarios.",
+        "flagship_proposal": "Soberanía fiscal plena con recaudación y gestión del 100% de los impuestos en Cataluña."
       }
     ],
     "program_comparisons": [
@@ -461,98 +490,103 @@
           {
             "party_name": "PSOE",
             "bloc": "izquierda",
-            "proposal": "Aplicación estricta del índice de contención de precios del alquiler en zonas tensionadas y movilización de suelo público para vivienda social."
+            "proposal": "Despliegue de las zonas tensionadas de la ley de vivienda, bonificaciones fiscales a propietarios que reduzcan precios y ampliación de vivienda pública."
           },
           {
-            "party_name": "Sumar / Izquierda Unida",
+            "party_name": "Sumar / Podemos",
             "bloc": "izquierda",
-            "proposal": "Intervención drástica del mercado de alquiler mediante topes obligatorios, prohibición de compras especulativas y moratoria total a pisos turísticos."
+            "proposal": "Tope vinculante obligatorio al alquiler en todo el territorio, prohibición de compras especulativas a fondos buitre e incautación de pisos vacíos de grandes tenedores."
           },
           {
-            "party_name": "Partido Popular",
+            "party_name": "PP",
             "bloc": "derecha",
-            "proposal": "Derogación de la Ley de Vivienda, incentivos fiscales a propietarios para poner pisos en alquiler, liberalización del suelo y avales hipotecarios a jóvenes."
+            "proposal": "Derogación de la Ley de Vivienda, liberación masiva de suelo urbano, incentivos fiscales a promotores y endurecimiento penal inmediato contra la okupación."
           },
           {
             "party_name": "Vox",
             "bloc": "derecha",
-            "proposal": "Liberalización de todo el suelo que no sea especialmente protegido, desalojo exprés de ocupas en 24 horas y exenciones tributarias completas por compra de vivienda."
+            "proposal": "Supresión de licencias y desregulación urbanística total, desalojos policiales de ocupantes en menos de 24 horas y eliminación de subvenciones al alquiler."
           }
         ]
       },
       {
-        "axis_title": "Fiscalidad, Trabajo y Salarios",
+        "axis_title": "Fiscalidad y Salarios",
         "positions": [
           {
             "party_name": "PSOE",
             "bloc": "izquierda",
-            "proposal": "Mantener los gravámenes extraordinarios al sector bancario y energético para financiar servicios públicos y sostener la senda de revalorización de pensiones."
+            "proposal": "Consolidación de los gravámenes extraordinarios a beneficios energéticos y bancarios, y subidas del SMI por encima de la tasa de inflación media."
           },
           {
-            "party_name": "Sumar / Izquierda Unida",
+            "party_name": "Sumar / Podemos",
             "bloc": "izquierda",
-            "proposal": "Reforma fiscal de máxima progresividad con tributación mínima real sobre beneficios de multinacionales y reducción legal de la jornada laboral a 37,5 horas semanales."
+            "proposal": "Impuesto permanente a las grandes fortunas a partir de 2 millones de euros, reforma de tramos altos del IRPF y aumento del SMI hasta el 65% del salario medio."
           },
           {
-            "party_name": "Partido Popular",
+            "party_name": "PP",
             "bloc": "derecha",
-            "proposal": "Eliminación del impuesto sobre el patrimonio y sucesiones, deflactación urgente del IRPF para amortiguar la inflación y supresión de tasas a la banca."
+            "proposal": "Supresión del impuesto a las grandes fortunas, rebaja del IRPF a rentas medias y altas, supresión de los impuestos extraordinarios y congelación de cotizaciones."
           },
           {
             "party_name": "Vox",
             "bloc": "derecha",
-            "proposal": "Implantación de un tipo único de IRPF lineal reducido, supresión inmediata de cotizaciones a nuevos autónomos y desmantelamiento de sindicatos de clase."
+            "proposal": "Tipo único lineal del IRPF (flat tax) del 15% para rentas bajas y 20% para el resto, bonificación del 100% en Sucesiones y supresión del impuesto de Sociedades a pymes."
           }
         ]
       },
       {
-        "axis_title": "Memoria Histórica y Libertades Civiles",
+        "axis_title": "Memoria Democrática y Derechos Civiles",
         "positions": [
           {
             "party_name": "PSOE",
             "bloc": "izquierda",
-            "proposal": "Culminar la exhumación de fosas comunes de la dictadura, retirar símbolos franquistas y defender la legalidad de la Ley de Memoria Democrática ante los tribunales."
+            "proposal": "Culminación de las exhumaciones públicas de fosas comunes, extinción judicial definitiva de entidades de apología de la dictadura y memoriales pedagógicos."
           },
           {
-            "party_name": "Sumar / Izquierda Unida",
+            "party_name": "Sumar / Podemos",
             "bloc": "izquierda",
-            "proposal": "Juicio a los crímenes del franquismo mediante la anulación de la Ley de Amnistía de 1977 en sede civil y dotación de fondo estatal de reparación efectiva a las víctimas."
+            "proposal": "Anulación jurídica de sentencias franquistas con indemnización económica, incautación de patrimonios expoliados por la dictadura y desclasificación de secretos de Estado."
           },
           {
-            "party_name": "PP / Vox",
+            "party_name": "PP",
             "bloc": "derecha",
-            "proposal": "Sustitución de la Ley de Memoria Democrática por una 'Ley de Concordia' que suprima las subvenciones a colectivos memorialistas y preserve fundaciones históricas afines."
+            "proposal": "Derogación de la Ley de Memoria Democrática por considerarla divisiva y sustitución por una ley de concordia sin financiación a revisiones del periodo de la Transición."
+          },
+          {
+            "party_name": "Vox",
+            "bloc": "derecha",
+            "proposal": "Derogación inmediata de toda normativa memorialista, ilegalización de organizaciones que reciban subvenciones por memoria y clausura de archivos de la represión."
           }
         ]
       }
     ]
   },
   "habla_con_un_hetero": {
-    "intro_joke": "Tu dosis diaria de datos rápidos para sobrevivir sin pestañear a la conversación futbolera de la máquina de café.",
+    "intro_joke": "Tu dosis de información deportiva indispensable para salvar la charla de ascensor o el café de media mañana sin fingir que viste el partido.",
     "matches_and_news": [
       {
-        "competition": "Mundial Femenino 2027",
-        "headline": "España ya tiene grupo para defender la corona: Australia, Argentina y Malawi",
-        "talking_point": "El sorteo de Brasil 2027 ha sido benévolo: las campeonas del mundo evitan a Estados Unidos e Inglaterra hasta una hipotética final y debutarán con la etiqueta de claras favoritas.",
-        "url": "https://elpais.com/deportes/futbol/2026-12-11/espana-comenzara-en-brasil-2027-la-defensa-de-su-titulo-mundial-ante-australia-argentina-y-malawi.html"
+        "competition": "LaLiga",
+        "headline": "Málaga 0 - 6 Barcelona: paseo triunfal del líder a ritmo de goleada",
+        "talking_point": "El Barça de Hansi Flick no acusó las ausencias de Pedri ni Lamine Yamal y aplastó al colista en La Rosaleda con sendos dobletes de Fermín López y Gabriel Jesus, dejando el campeonato liguero prácticamente encarrilado.",
+        "url": "https://elpais.com/deportes/futbol/2026-12-12/el-barcelona-lider-no-tiene-piedad-del-colista-malaga.html"
       },
       {
-        "competition": "Baloncesto / Euroliga",
-        "headline": "El Partizan ahonda la crisis del Barça de basket: quinta derrota seguida (84-78)",
-        "talking_point": "Los de Sekulic colapsaron en el último cuarto en Belgrado y suman su peor racha europea en 16 años, dejando el proyecto azulgrana en una situación crítica.",
-        "url": "https://elpais.com/deportes/baloncesto/2026-12-11/el-partizan-ahoga-al-barcelona-y-acaba-con-16-anos-de-derrotas.html"
+        "competition": "NBA Cup",
+        "headline": "Boston Celtics 94 - 84 San Antonio Spurs: Tatum reina y Hugo González hace historia",
+        "talking_point": "Los Celtics sumaron la Copa NBA a su palmarés superando a los Spurs de Wembanyama con un soberbio Jayson Tatum (MVP), permitiendo al canterano español Hugo González convertirse en el primer jugador nacional en levantar este título.",
+        "url": "https://elpais.com/deportes/baloncesto/2026-12-12/los-celtics-doman-a-los-spurs-de-wembanyama-para-levantar-la-copa-nba.html"
       },
       {
-        "competition": "Tenis / Next Gen",
-        "headline": "Martín Landaluce arrasa en Jeddah y vuela a semifinales sin ceder un set",
-        "talking_point": "El tenista madrileño superó a Federico Cina en tres mangas (4-3, 4-0, 4-3) en poco más de una hora y se consolida como la gran promesa del tenis español de cara al curso 2027.",
-        "url": "https://www.abc.es/deportes/tenis/landaluce-certifica-liderazgo-ante-cina-20261211211251-nt.html"
+        "competition": "Tenis",
+        "headline": "Martín Landaluce tumba a Rei Sakamoto y disputará la final mundial",
+        "talking_point": "El madrileño Landaluce superó en cuatro sets al japonés Sakamoto exhibiendo madurez en los puntos calientes y emulando la hazaña de Carlos Alcaraz en 2021 para optar al trono júnior del circuito.",
+        "url": "https://www.abc.es/deportes/tenis/landaluce-derriba-sakamoto-tiro-mejor-junior-mundo-20261212205437-nt.html"
       },
       {
-        "competition": "Mundial 2030 / Negocio",
-        "headline": "Netflix revienta el mercado del fútbol: compra los derechos del Mundial por 4.000 millones",
-        "talking_point": "La plataforma de 'streaming' transmitirá en Estados Unidos las Copas del Mundo masculinas de 2026 y de España-Portugal-Marruecos 2030, arrebatando el trono a las cadenas tradicionales.",
-        "url": "https://www.abc.es/play/netflix-compra-4000-millones-derechos-emision-mundial-20261211202028-nt.html"
+        "competition": "LaLiga",
+        "headline": "Julián Álvarez y Simeone buscan calmar las aguas en el Metropolitano",
+        "talking_point": "El Atlético de Madrid afronta un clima tenso tras tropezar ante el Betis y empatar con el PSV en Champions, con la grada pendiente del rendimiento de Julián Álvarez para reengancharse a la pelea por los puestos nobles.",
+        "url": "https://www.abc.es/deportes/atletico-madrid/julian-alvarez-esquiva-pitos-metropolitano-20261212175700-nt.html"
       }
     ]
   }
