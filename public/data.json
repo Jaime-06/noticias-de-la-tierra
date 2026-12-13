@@ -1,154 +1,17 @@
 {
-  "generated_at": "2026-12-12T21:11:13.719582+00:00",
-  "date_formatted": "12 de December de 2026",
+  "generated_at": "2026-12-13T20:31:29.573368+00:00",
+  "date_formatted": "13 de December de 2026",
   "sources_count": 18,
-  "edition_title": "El retorno de Puigdemont culmina la amnistía mientras la extrema derecha articula su ofensiva institucional",
-  "daily_briefing": "Buenos días. La jornada política queda marcada por el regreso de Carles Puigdemont tras nueve años en Bélgica, cerrando de facto el capítulo judicial penal del procés con la aplicación de la amnistía mientras Junts busca recomponer su espacio. Entretanto, en Europa y en España la derecha radical aprieta para acelerar su desembarco institucional, confrontando con los avances sociales y de memoria democrática que siguen bajo asedio judicial y político.",
+  "edition_title": "Memoria de Estado, crisis de los servicios públicos y reconfiguración diplomática",
+  "daily_briefing": "Buenos días. La desclasificación en Francia de los papeles de Mitterrand sobre los GAL reactiva el debate ineludible sobre las cloacas de Estado y la memoria democrática en España, mientras la comunidad educativa vuelve a tomar las calles de Madrid en defensa de la escuela pública. En el exterior, la salida de Netanyahu y la investidura de Eisenkot en Israel abren una cautelosa transición diplomática marcada por el retorno de embajadores y la devastación acumulada en Gaza.",
   "spain_topics": [
     {
       "id": 1,
-      "category": "Política",
-      "editorial_title": "Carles Puigdemont regresa a Cataluña tras nueve años en el exterior al aplicársele la ley de amnistía",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/BHXZEGLUDNATPCOJSVVN343Q4M.JPG?auth=f5c587afde67adc1d49ba185bd515bd4eff6e415f17b53cf9862abebc8f5636c",
-      "image_caption": "El País",
-      "executive_summary": "La vuelta de Carles Puigdemont a Barcelona y a su localidad natal tras casi una década en Bélgica consuma la desjudicialización impulsada por la ley de amnistía. Sin embargo, el expresident aterriza en un ecosistema político catalán sensiblemente transformado, marcado por el desgaste electoral de las formaciones independentistas tradicionales, la emergencia de formaciones ultraidentitarias y un cambio en las prioridades materiales de la ciudadanía, que hoy sitúa los colapsos ferroviarios y la asfixia del acceso a la vivienda por delante de la pulsión soberanista.",
-      "coverage": {
-        "left": 35,
-        "center": 30,
-        "right": 35
-      },
-      "blindspot": {
-        "has_blindspot": false,
-        "ignored_by": "ninguno",
-        "explanation": ""
-      },
-      "perspectives": [
-        {
-          "source_name": "El País",
-          "bias": "izquierda",
-          "headline": "Carles Puigdemont regresa a Barcelona y culmina la aplicación de la amnistía tras nueve años en Bélgica",
-          "angle": "Enmarca el regreso como el cierre institucional y legal del conflicto judicial derivado de 2017, subrayando que el líder independentista vuelve a un país que ha superado en gran medida la etapa más polarizada del procés.",
-          "url": "https://elpais.com/espana/catalunya/2026-12-12/carles-puigdemont-regresa-a-barcelona-y-culmina-la-aplicacion-de-la-amnistia-tras-nueve-anos-en-belgica.html"
-        },
-        {
-          "source_name": "elDiario.es",
-          "bias": "izquierda",
-          "headline": "Puigdemont regresa a Catalunya nueve años después: 'El referéndum y la proclamación de independencia fueron actos legítimos'",
-          "angle": "Destaca la combinación entre baño de masas y acto parlamentario con el que Junts intenta frenar el declive demoscópico, analizando el contexto de problemas cotidianos de Rodalies y vivienda.",
-          "url": "https://www.eldiario.es/catalunya/puigdemont-emprende-viaje-regreso-catalunya-nueve-anos-belgica_1_13690321.html"
-        },
-        {
-          "source_name": "La Vanguardia",
-          "bias": "centro",
-          "headline": "Puigdemont reivindica la legalidad del 1-O y llama a recuperar la mayoría independentista",
-          "angle": "Pone el foco en el llamamiento a la recomposición de la unidad soberanista y los retos organizativos que asume Junts en el nuevo ciclo político.",
-          "url": "https://www.lavanguardia.com/politica/20261212/11706852/puigdemont-reivindica-legalidad-1-llama-recuperar-mayoria-independentista-retorno.html"
-        },
-        {
-          "source_name": "El Mundo",
-          "bias": "derecha",
-          "headline": "Puigdemont reivindica su 'victoria' tras regresar a España, defiende el 1-O como 'legal' y promete 'retomar el combate por la independencia'",
-          "angle": "Presenta el regreso como un acto nostálgico e inconexo con la realidad social, enfatizando la justificación de su fuga y cargando contra el coste político de las cesiones parlamentarias.",
-          "url": "https://www.elmundo.es/cataluna/2026/12/12/6b1c417921efa0e7088b4576.html"
-        },
-        {
-          "source_name": "ABC",
-          "bias": "derecha",
-          "headline": "Juan del Val, contundente sobre el regreso de Puigdemont a España: 'Es la humillación que Pedro Sánchez provocó al Estado por siete votos'",
-          "angle": "Enfoca la noticia desde la deslegitimación moral e institucional de la amnistía, interpretando el retorno como una cesión inaceptable frente a los intereses judiciales del Estado.",
-          "url": "https://www.abc.es/play/television/noticias/juan-val-contundente-sobre-regreso-puigdemont-espana-20261212202136-nt.html"
-        }
-      ]
-    },
-    {
-      "id": 2,
-      "category": "Memoria Histórica",
-      "editorial_title": "La Audiencia Nacional suspende cautelarmente la disolución de la Fundación Franco ordenada por Cultura",
-      "image_url": "https://static.eldiario.es/clip/2b7d82fb-b231-4903-9b26-2df069edc7ed_16-9-discover-aspect-ratio_default_0_x486y786.jpg",
-      "image_caption": "elDiario.es",
-      "executive_summary": "La sala de lo contencioso-administrativo de la Audiencia Nacional ha frenado de forma preventiva el trámite incoado por el Ministerio de Cultura para extinguir la Fundación Nacional Francisco Franco por apología de la dictadura y humillación a las víctimas. El auto judicial concede una prórroga de supervivencia a una entidad anacrónica amparada en los ritmos del garantismo formal, evidenciando los obstáculos burocráticos y jurisdiccionales a los que se enfrenta la aplicación efectiva de la Ley de Memoria Democrática frente a las resistencias del aparato conservador.",
-      "coverage": {
-        "left": 65,
-        "center": 25,
-        "right": 10
-      },
-      "blindspot": {
-        "has_blindspot": true,
-        "ignored_by": "derecha",
-        "explanation": "Los grandes diarios conservadores relegan u omiten la medida cautelar que beneficia a la entidad franquista, evitando examinar la contradicción entre la exaltación de la dictadura y los estándares democráticos europeos."
-      },
-      "perspectives": [
-        {
-          "source_name": "elDiario.es",
-          "bias": "izquierda",
-          "headline": "La Audiencia Nacional suspende la orden de Cultura para extinguir la Fundación Francisco Franco",
-          "angle": "Pone el acento en las quejas de colectivos memorialistas ante la dilatación judicial y en la amenaza de PP y Vox de derogar directamente la Ley de Memoria Democrática.",
-          "url": "https://www.eldiario.es/sociedad/audiencia-nacional-suspende-orden-cultura-impulsaba-extincion-fundacion-nacional-francisco-franco_1_13730878.html"
-        },
-        {
-          "source_name": "infoLibre",
-          "bias": "izquierda",
-          "headline": "La Audiencia Nacional suspende cautelarmente la extinción de la Fundación Francisco Franco",
-          "angle": "Detalla los fundamentos del recurso de la entidad apologeta y cómo el tribunal antepone la tutela cautelar civil al mandato administrativo de reparación a las víctimas.",
-          "url": "https://www.infolibre.es/politica/audiencia-nacional-suspende-cautelarmente-extincion-fundacion-francisco-franco_1_2242410.html"
-        },
-        {
-          "source_name": "20minutos",
-          "bias": "centro",
-          "headline": "La Audiencia Nacional paraliza la orden de Cultura contra la Fundación Franco",
-          "angle": "Ofrece un resumen estrictamente jurídico del trámite procesal sin entrar en el fondo del debate sobre la memoria democrática.",
-          "url": "https://www.20minutos.es/nacional/audiencia-nacional-suspende-orden-cultura-fundacion-franco_7072657_0.html"
-        }
-      ]
-    },
-    {
-      "id": 3,
-      "category": "Sanidad y Cuidados",
-      "editorial_title": "Preocupación general por el empeoramiento del estado de salud del expresident Pasqual Maragall",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/YRFTEFCZNZA7FAT5WSRBJUM544.jpg?auth=064eec0f1d0600a01fd3fa3a482ddf68c6a1df9f6706d8a78b5b5c388e01c774",
-      "image_caption": "El País",
-      "executive_summary": "La familia del expresident de la Generalitat y exalcalde de Barcelona, Pasqual Maragall, ha comunicado que se encuentra en estado grave en su domicilio, rodeado de sus allegados y solicitando intimidad. Figura capital en la modernización urbana y social de la Barcelona del 92, en el impulso del federalismo asimétrico y pionero en la visibilización pública y la investigación científica del alzhéimer, el deterioro de su salud suscita un reconocimiento unánime a su trayectoria municipalista y progresista.",
-      "coverage": {
-        "left": 35,
-        "center": 45,
-        "right": 20
-      },
-      "blindspot": {
-        "has_blindspot": false,
-        "ignored_by": "ninguno",
-        "explanation": ""
-      },
-      "perspectives": [
-        {
-          "source_name": "El País",
-          "bias": "izquierda",
-          "headline": "El expresidente de la Generalitat Pasqual Maragall, en estado grave",
-          "angle": "Informa sobre la delicada situación clínica destacando su legado político de apertura democrática e impulso a la investigación médica a través de su fundación.",
-          "url": "https://elpais.com/espana/catalunya/2026-12-12/el-expresidente-de-la-generalitat-pasqual-maragall-en-estado-grave.html"
-        },
-        {
-          "source_name": "La Vanguardia",
-          "bias": "centro",
-          "headline": "Pasqual Maragall, en estado grave",
-          "angle": "Pone el foco en el respeto pedido por la familia en estos momentos delicados y en su vinculación histórica e institucional con la ciudad de Barcelona.",
-          "url": "https://www.lavanguardia.com/politica/20261212/11706835/maragall-grave.html"
-        },
-        {
-          "source_name": "elDiario.es",
-          "bias": "izquierda",
-          "headline": "El expresident de la Generalitat Pasqual Maragall, en estado grave",
-          "angle": "Acompaña la noticia de un perfil que recuerda su estilo de cercanía vecinal, gobernanza colectiva y defensa del estado del bienestar.",
-          "url": "https://www.eldiario.es/catalunya/expresident-generalitat-pasqual-maragall-grave_1_13732066.html"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "category": "Economía y Clima",
-      "editorial_title": "La pobreza energética se enquista: un 28% de los hogares gasta la mitad de lo indispensable en climatización",
-      "image_url": "https://static.infolibre.es/clip/761966fc-0b53-41d0-b914-905cfaded4f7_16-9-aspect-ratio_default_0.jpg",
-      "image_caption": "infoLibre",
-      "executive_summary": "Pese al crecimiento continuado del PIB y las cifras de empleo formal, más de 5,6 millones de hogares en España siguen sin disponer de recursos suficientes para aclimatar sus viviendas en invierno y verano. El desfase estructural entre el encarecimiento de la cesta de la energía, la antigüedad del parque inmobiliario y salarios mermados por la carestía habitacional perpetúa una vulnerabilidad material que los bonos asistenciales no logran erradicar sin una intervención regulatoria profunda.",
+      "category": "Memoria y Calidad Democrática",
+      "editorial_title": "Los archivos franceses confirman que el Gobierno de Felipe González conocía la actividad de los GAL",
+      "image_url": "https://static.eldiario.es/clip/42470460-35f2-4fe0-8692-7289556ce224_16-9-discover-aspect-ratio_default_0_x1054y221.jpg",
+      "image_caption": "Documentos del Elíseo bajo la presidencia de François Mitterrand / Mediapart - elDiario.es",
+      "executive_summary": "La investigación conjunta de elDiario.es, Mediapart e infoLibre sobre las notas del Elíseo durante el mandato de François Mitterrand aporta pruebas documentales que vinculan al expresidente Felipe González con el control de las actividades del terrorismo de Estado de los GAL. Más allá del debate judicial prescrito, la revelación reactiva la exigencia de desclasificación integral de secretos oficiales y sitúa el compromiso con los derechos humanos por encima de las razones de Estado que marcaron los primeros años de la democracia.",
       "coverage": {
         "left": 75,
         "center": 15,
@@ -157,39 +20,205 @@
       "blindspot": {
         "has_blindspot": true,
         "ignored_by": "derecha",
-        "explanation": "Los grandes diarios conservadores y económicos silencian los indicadores de subconsumo energético y vulnerabilidad material, enfocando su relato exclusivamente en disputas impositivas o índices bursátiles."
+        "explanation": "La prensa conservadora elude abrir portadas con los crímenes de Estado de los años ochenta para centrar su ofensiva contra el PSOE en la debilidad orgánica actual y las causas judiciales recientes."
       },
       "perspectives": [
         {
+          "source_name": "elDiario.es",
+          "bias": "izquierda",
+          "headline": "Los archivos de Mitterrand revelan que Felipe González conocía las acciones de los GAL",
+          "angle": "Investigación documental rigurosa que evidencia que el Elíseo dio por confirmado el conocimiento y control de la cúpula gubernamental española sobre la guerra sucia.",
+          "url": "https://www.eldiario.es/politica/archivos-mitterrand-revelan-felipe-gonzalez-conocia-acciones-gal_1_13727345.html"
+        },
+        {
           "source_name": "infoLibre",
           "bias": "izquierda",
-          "headline": "La pobreza energética se enquista tras dos crisis y el 28% de los hogares gasta la mitad de lo necesario",
-          "angle": "Analiza al detalle cómo 1,8 millones de personas dedican menos de una cuarta parte de lo preciso para calentarse, señalando el fracaso estructural en la redistribución.",
-          "url": "https://www.infolibre.es/economia-y-sociedad/pobreza-energetica-enquista-crisis-seguidas-28-hogares-gasta-mitad-necesario_1_2242309.html"
+          "headline": "Archivos inéditos del Elíseo desvelan que Felipe González estaba al tanto de la actividad de los GAL",
+          "angle": "Destaca la trascendencia diplomática y la constatación documental francesa frente a décadas de negativas oficiales.",
+          "url": "https://www.infolibre.es/mediapart/archivos-ineditos-eliseo-desvelan-felipe-gonzalez-actividad-gal_1_2242441.html"
+        },
+        {
+          "source_name": "La Vanguardia",
+          "bias": "centro",
+          "headline": "EH Bildu exige a los Gobiernos español y francés la desclasificación de documentos sobre los GAL",
+          "angle": "Aborda la derivada parlamentaria e institucional de la información situando la presión en las peticiones de los grupos soberanistas.",
+          "url": "https://www.lavanguardia.com/politica/20261213/11707021/miedo-perder-control.html"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "category": "Educación",
+      "editorial_title": "La marea verde desborda el centro de Madrid tras dos meses de huelga por la escuela pública",
+      "image_url": "https://static.eldiario.es/clip/0b8d46e4-f64f-4b51-8759-a4140fc33812_16-9-discover-aspect-ratio_default_0.jpg",
+      "image_caption": "Manifestación en defensa de la educación pública en las calles de Madrid / elDiario.es",
+      "executive_summary": "Decenas de miles de docentes, familias y estudiantes salieron a las calles de Madrid para protestar contra la precarización del sistema educativo regional, el endurecimiento de los servicios mínimos y el desvío sistemático de recursos hacia la enseñanza concertada. El conflicto, enquistado tras sesenta días de huelga indefinida del profesorado, refleja la batalla material entre el modelo de desmantelamiento de servicios esenciales impulsado por los ejecutivos conservadores y la defensa de la igualdad de oportunidades.",
+      "coverage": {
+        "left": 70,
+        "center": 20,
+        "right": 10
+      },
+      "blindspot": {
+        "has_blindspot": true,
+        "ignored_by": "derecha",
+        "explanation": "Los grandes diarios conservadores silencian la magnitud de la movilización ciudadana y los efectos del deterioro laboral en las aulas públicas madrileñas."
+      },
+      "perspectives": [
+        {
+          "source_name": "elDiario.es",
+          "bias": "izquierda",
+          "headline": "Una marea verde llena Madrid en defensa de la educación pública tras dos meses de huelga indefinida",
+          "angle": "Focaliza en el apoyo social a los docentes frente a las trabas administrativas y los recortes presupuestarios en la Comunidad de Madrid.",
+          "url": "https://www.eldiario.es/sociedad/marea-verde-llena-madrid-defensa-educacion-publica-meses-huelga-indefinida_1_13733269.html"
+        },
+        {
+          "source_name": "20minutos",
+          "bias": "centro",
+          "headline": "Mónica García acusa al PP de tratar de \"infundir sospechas\" sobre el traspaso de poderes y defiende los servicios públicos",
+          "angle": "Sitúa el debate en el choque institucional entre administraciones y la necesidad de blindar la gestión social.",
+          "url": "https://www.20minutos.es/nacional/monica-garcia-acusa-pp-tratar-infundir-sospechas-sobre-traspaso-poderes-dice-sera-modelico_7072809_0.html"
+        },
+        {
+          "source_name": "El Mundo",
+          "bias": "derecha",
+          "headline": "Los ministros candidatos de Sánchez se recolocan en el Senado para no perder visibilidad",
+          "angle": "Desplaza la atención de las movilizaciones sectoriales hacia las maniobras de supervivencia orgánica de los cargos socialistas.",
+          "url": "https://www.elmundo.es/espana/2026/12/13/6b1d25c9e85ece00208b45a7.html"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "category": "Trabajo y Condiciones Materiales",
+      "editorial_title": "El empleo no frena la precariedad: el fenómeno del trabajador pobre se enquista en España",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/HERQYP7ZQRCRDJQEZDZJGKJ2NY.jpg?auth=4280703d440fbdf5fdbbb07a0b5972bb45014e8418480638b1ca3d8ff2fe3b5d",
+      "image_caption": "Trabajadores precarios afrontan el encarecimiento de la cesta básica y el alquiler / El País",
+      "executive_summary": "A pesar de las cifras macroeconómicas de crecimiento y del tirón del empleo, los salarios reales continúan absorbidos por el coste prohibitivo de la vivienda y la energía. El aumento de hogares que no logran cubrir las necesidades más elementicas con una nómina completa confirma la brecha estructural de desigualdad y la necesidad de una intervención distributiva en rentas y precios de bienes básicos.",
+      "coverage": {
+        "left": 65,
+        "center": 25,
+        "right": 10
+      },
+      "blindspot": {
+        "has_blindspot": true,
+        "ignored_by": "derecha",
+        "explanation": "El bloque conservador atribuye las dificultades económicas exclusivamente al gasto público y la presión fiscal, obviando los márgenes empresariales y la crisis de salarios reales."
+      },
+      "perspectives": [
+        {
+          "source_name": "El País",
+          "bias": "izquierda",
+          "headline": "Trabajadores y pobres: “Estamos pendientes de cada céntimo”",
+          "angle": "Reportaje humano y sociológico que desgrana cómo la subida del coste de la vida impide salir de la vulnerabilidad a familias con empleo.",
+          "url": "https://elpais.com/sociedad/2026-12-13/trabajadores-y-pobres-estamos-pendientes-de-cada-centimo.html"
         },
         {
           "source_name": "El Salto",
           "bias": "izquierda",
           "headline": "El IPC cae en octubre hasta el 4,1% y la subyacente se reduce en cinco décimas",
-          "angle": "Subraya que la moderación estadística de los precios energéticos no compensa la pérdida acumulada de poder adquisitivo de las rentas bajas.",
+          "angle": "Analiza las dinámicas inflacionarias y la pérdida acumulada de poder adquisitivo de las clases populares.",
           "url": "https://www.elsaltodiario.com/inflacion/ipc-cae-octubre-4-1-subyacente-se-reduce-cinco-decimas?utm_source=feed"
         },
         {
           "source_name": "20minutos",
           "bias": "centro",
-          "headline": "La factura energética y el coste de vida centran la preocupación de las familias vulnerables ante el invierno",
-          "angle": "Aborda de manera divulgativa el impacto del recibo eléctrico en las economías domésticas de cara a la campaña invernal.",
-          "url": "https://www.20minutos.es/nacional/pobreza-energetica-familias-invierno_7072616_0.html"
+          "headline": "Dos semanas con la luz por encima de los 200 euros pero el sol en España evita los precios desbocados de Alemania",
+          "angle": "Equilibra el impacto del encarecimiento de la energía con la ventaja comparativa de las fuentes renovables en el mix peninsular.",
+          "url": "https://www.20minutos.es/nacional/dos-semanas-con-luz-por-encima-los-200-euros-pero-sol-espana-evita-los-precios-desbocados-dunkelflauten-alemania_7071762_0.html"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category": "Geopolítica y Diplomacia",
+      "editorial_title": "Israel anuncia el retorno de su embajadora a Madrid tras la salida de Netanyahu",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/TEOWGGGHRNM25NQVHV54G2QBQM.jpg?auth=02134f8c8543a6e59bda482780c8e0c360eccef11903d914efe6eca7d36088a2",
+      "image_caption": "Sede del Ministerio de Asuntos Exteriores de Israel / El País",
+      "executive_summary": "El recién formado Ejecutivo israelí presidido por Gadi Eisenkot ha comunicado el restablecimiento de su misión diplomática en Madrid e Irlanda tras meses de congelación unilateral provocada por el reconocimiento español del Estado de Palestina. Aunque la diplomacia exterior israelí intenta presentar un perfil más institucional, la comunidad internacional vigila si este deshielo viene acompañado de un cese efectivo del asedio militar sobre Gaza y Cisjordania.",
+      "coverage": {
+        "left": 35,
+        "center": 40,
+        "right": 25
+      },
+      "blindspot": {
+        "has_blindspot": false,
+        "ignored_by": "ninguno",
+        "explanation": ""
+      },
+      "perspectives": [
+        {
+          "source_name": "El País",
+          "bias": "izquierda",
+          "headline": "El nuevo Gobierno de Israel anuncia que volverá a tener embajador en Madrid",
+          "angle": "Subraya el cambio de tono del nuevo gabinete israelí, aunque recuerda las tensiones previas derivadas del reconocimiento español a Palestina.",
+          "url": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html"
+        },
+        {
+          "source_name": "La Vanguardia",
+          "bias": "centro",
+          "headline": "Israel normaliza la relación con España con el regreso de su embajador",
+          "angle": "Enfoca la decisión como una desescalada protocolaria tras la ruptura ocasionada en 2024.",
+          "url": "https://www.lavanguardia.com/internacional/20261213/11707367/israel-anuncia-devolvera-embajadora-espana-reabrira-embajada-irlanda.html"
+        },
+        {
+          "source_name": "20minutos",
+          "bias": "centro",
+          "headline": "Israel anuncia que devolverá a su embajadora a España: \"El país que recuerdan ha vuelto al poder\"",
+          "angle": "Recoge las declaraciones literales del nuevo ministro de Exteriores distanciándose de la retórica agresiva del periodo de Netanyahu.",
+          "url": "https://www.20minutos.es/internacional/israel-anuncia-que-devolvera-su-embajadora-espana-pais-que-recuerdan-ha-vuelto-poder_7072789_0.html"
         }
       ]
     },
     {
       "id": 5,
-      "category": "Derechos y Privacidad",
-      "editorial_title": "Una filtración masiva de historiales clínicos en HM Hospitales expone la desprotección de datos de salud en el sector privado",
-      "image_url": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/12/6b1d7b142aace7-54945997.jpeg",
-      "image_caption": "20minutos",
-      "executive_summary": "El grupo sanitario privado HM Hospitales ha reconocido una brecha de seguridad que ha expuesto historiales clínicos, identificadores personales y datos de contacto de miles de pacientes. El incidente pone en entredicho las medidas de ciberseguridad y custodia en consorcios hospitalarios privados que gestionan información de máxima sensibilidad sin las garantías ni la fiscalización transparente requeridas por la normativa comunitaria.",
+      "category": "Infraestructuras y Seguridad Pública",
+      "editorial_title": "Las pruebas de seguridad en la línea de alta velocidad Madrid-Andalucía detectan anomalías adicionales tras el siniestro de Urda",
+      "image_url": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/13/WhatsApp%20Image%202026-12-13%20at%2020.07.17_20261213203627-RImmrcNsWhTLWFcQMwZdxWJ-1200x840@diario_abc.jpeg",
+      "image_caption": "Operaciones técnicas en la vía férrea de alta velocidad / ABC",
+      "executive_summary": "Los informes técnicos encargados para evaluar la reapertura del corredor de alta velocidad entre Madrid y el sur peninsular señalan deficiencias técnicas fuera del punto exacto del grave accidente de Urda. La seguridad ferroviaria y la exigencia de inversión en mantenimiento preventivo se colocan en el centro del debate sobre la modernización de los bienes comunes de transporte frente a la lógica de reducción de costes.",
+      "coverage": {
+        "left": 25,
+        "center": 35,
+        "right": 40
+      },
+      "blindspot": {
+        "has_blindspot": false,
+        "ignored_by": "ninguno",
+        "explanation": ""
+      },
+      "perspectives": [
+        {
+          "source_name": "ABC",
+          "bias": "derecha",
+          "headline": "Los viajes de prueba para reabrir el AVE Madrid-Andalucía revelan más anomalías y fallos fuera del tramo del accidente de Urda",
+          "angle": "Señala la responsabilidad gestora de las autoridades de transporte y la acumulación de problemas en la infraestructura.",
+          "url": "https://www.abc.es/espana/andalucia/viajes-prueba-reabrir-ave-madridandalucia-revelan-anomalias-20261213204246-nts.html"
+        },
+        {
+          "source_name": "La Vanguardia",
+          "bias": "centro",
+          "headline": "Miedo a perder el control en las infraestructuras",
+          "angle": "Aborda la inquietud ciudadana y la necesidad de garantías independientes antes de reanudar el tráfico comercial.",
+          "url": "https://www.lavanguardia.com/politica/20261213/11707021/miedo-perder-control.html"
+        },
+        {
+          "source_name": "elDiario.es",
+          "bias": "izquierda",
+          "headline": "Los informes de seguridad examinan el estado del mantenimiento en la red ferroviaria",
+          "angle": "Insiste en la fiscalización de las contratas de conservación y las condiciones laborales de las plantillas técnicas.",
+          "url": "https://www.eldiario.es/sociedad/marea-verde-llena-madrid-defensa-educacion-publica-meses-huelga-indefinida_1_13733269.html"
+        }
+      ]
+    }
+  ],
+  "international_topics": [
+    {
+      "id": 1,
+      "category": "Geopolítica",
+      "editorial_title": "Eisenkot asume el Gobierno en Israel entre protestas masivas y una frágil mayoría parlamentaria",
+      "image_url": "https://static01.nyt.com/images/2026/12/13/multimedia/13int-Israel-Government-mgtp/13int-Israel-Government-mgtp-mediumSquareAt3X.jpg",
+      "image_caption": "Sesión de investidura del nuevo primer ministro israelí Gadi Eisenkot / The New York Times",
+      "executive_summary": "La investidura de Gadi Eisenkot como primer ministro sella el fin del prolongado mandato de Benjamin Netanyahu, pero no resuelve la crisis estructural del régimen israelí. El nuevo gabinete, configurado con un respaldo precario de 58 votos, afronta manifestaciones en las calles y la presión de la comunidad internacional para revertir la devastación en Gaza y poner freno a la impunidad de los asentamientos coloniales.",
       "coverage": {
         "left": 40,
         "center": 40,
@@ -202,85 +231,35 @@
       },
       "perspectives": [
         {
-          "source_name": "20minutos",
-          "bias": "centro",
-          "headline": "HM Hospitales comunica a sus pacientes una filtración de sus datos personales y de salud y pide extremar precauciones",
-          "angle": "Detalla la notificación oficial del grupo sanitario y las alertas dadas a los usuarios frente a posibles estafas de suplantación con datos médicos.",
-          "url": "https://www.20minutos.es/nacional/hm-hospitales-comunica-sus-pacientes-una-filtracion-sus-datos-personales-salud-pide-extremar-precauciones_7072657_0.html"
-        },
-        {
-          "source_name": "El Salto",
-          "bias": "izquierda",
-          "headline": "'La Directa' denuncia el uso político de la protección de datos para silenciar sus trabajos sobre infiltrados",
-          "angle": "Contrapone la severidad punitiva de las agencias de datos contra el periodismo de investigación con la laxitud ante las negligencias técnicas de las grandes corporaciones sanitarias.",
-          "url": "https://www.elsaltodiario.com/periodismo/directa-denuncia-uso-politico-proteccion-datos-silenciar-trabajos-infiltrados?utm_source=feed"
-        },
-        {
-          "source_name": "El País",
-          "bias": "izquierda",
-          "headline": "Alerta por vulnerabilidades y brechas de seguridad informática en centros sanitarios",
-          "angle": "Analiza las deficiencias sistemáticas de ciberprotección en infraestructuras asistenciales ante el incremento de ciberataques contra operadores asistenciales.",
-          "url": "https://elpais.com/sociedad/2026-12-12/filtracion-datos-sanitarios-espana.html"
-        }
-      ]
-    }
-  ],
-  "international_topics": [
-    {
-      "id": 1,
-      "category": "Seguridad y Geopolítica",
-      "editorial_title": "Al menos 11 muertos y más de 1.700 heridos en una explosión masiva en una planta química y militar en Serbia",
-      "image_url": "https://static01.nyt.com/images/2026/12/13/multimedia/12serbia-explosion-live-header-carr/13serbia-explosion-live-header-start-pjhv-mediumSquareAt3X.jpg",
-      "image_caption": "The New York Times",
-      "executive_summary": "Una cadena de violentas detonaciones nocturnas ha destruido las instalaciones de la fábrica Prva Iskra en Baric, en la periferia de Belgrado, causando 11 víctimas mortales, miles de heridos por rotura de cristales y ondas de choque y la declaración de tres días de luto nacional. La fiscalía especial contra el crimen organizado asume las pesquisas sin descartar negligencias graves o un sabotaje deliberado en un nudo de producción de explosivos estratégicos en pleno contexto de tensiones balcánicas.",
-      "coverage": {
-        "left": 30,
-        "center": 40,
-        "right": 30
-      },
-      "blindspot": {
-        "has_blindspot": false,
-        "ignored_by": "ninguno",
-        "explanation": ""
-      },
-      "perspectives": [
-        {
-          "source_name": "BBC World",
-          "bias": "centro",
-          "headline": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-          "angle": "Narra los testimonios de los supervivientes y la devastación urbana, confirmando más de diez detonaciones sísmicas consecutivas.",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "source_name": "The New York Times",
           "bias": "centro",
-          "headline": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
-          "angle": "Resalta que las autoridades no descartan ninguna hipótesis, incluidas sospechas de sabotaje en el suministro balcánico vinculado al conflicto ucraniano.",
-          "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html"
+          "headline": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
+          "angle": "Destaca la inmediata fractura civil en Tel Aviv y los retos de cohesión del nuevo Ejecutivo de concentración.",
+          "url": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html"
         },
         {
           "source_name": "Le Monde",
           "bias": "izquierda",
-          "headline": "Ce que l'on sait des violentes déflagrations survenues dans une usine d'explosifs près de Belgrade",
-          "angle": "Contextualiza el impacto humanitario local, la saturación hospitalaria en Belgrado y el perfil de la empresa estatal armamentística.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/12/ce-que-l-on-sait-des-violentes-deflagrations-survenues-dans-une-usine-d-explosifs-pres-de-belgrade-en-serbie_6821175_3210.html"
+          "headline": "« Les souffrances des habitants de Gaza constituent une tragédie humaine » : le virage diplomatique du gouvernement Eisenkot",
+          "angle": "Valora el giro retórico del nuevo ministro Yaïr Lapid mientras cuestiona la continuidad real de los aparatos de seguridad militar.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/13/les-souffrances-des-habitants-de-gaza-constituent-une-tragedie-humaine-le-virage-diplomatique-du-gouvernement-eisenkot_6821416_3210.html"
         },
         {
-          "source_name": "El Mundo",
-          "bias": "derecha",
-          "headline": "Una enorme explosión en una fábrica de explosivos en Serbia deja al menos 11 muertos y 1.700 heridos y se investiga un posible sabotaje vinculado a la guerra de Ucrania",
-          "angle": "Prioriza en portada la línea de investigación sobre presunto sabotaje y vínculos con redes de inteligencia y armamento bélico.",
-          "url": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html"
+          "source_name": "infoLibre",
+          "bias": "izquierda",
+          "headline": "Eisenkot abre una nueva etapa en Israel con un Gobierno frágil y Netanyahu al acecho",
+          "angle": "Advierte de la tutela fáctica que mantiene la derecha ultranacionalista y la herencia del conflicto bélico.",
+          "url": "https://www.infolibre.es/internacional/eisenkot-abre-nueva-etapa-israel-gobierno-fragil-netanyahu-acecho_1_2242408.html"
         }
       ]
     },
     {
       "id": 2,
-      "category": "Gobernanza Europea",
-      "editorial_title": "Dimite el primer ministro de Bélgica tras el colapso de las negociaciones presupuestarias",
-      "image_url": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-belgium-resign-bhjm/12int-belgium-resign-bhjm-mediumSquareAt3X.jpg",
-      "image_caption": "The New York Times",
-      "executive_summary": "El primer ministro belga Bart De Wever ha presentado su dimisión al monarca tras constatar la imposibilidad de forjar un consenso presupuestario entre las fuerzas de su coalición, incapaces de conciliar las exigencias de austeridad fiscal comunitaria con el sostenimiento de los servicios públicos. Esta quiebra política devuelve a Bélgica a su tradicional laberinto de inestabilidad gubernamental e ilustra el agotamiento de las recetas de ajuste frente a la crisis de ingresos del Estado social europeo.",
+      "category": "Seguridad Internacional",
+      "editorial_title": "Catorce muertos y más de 1.700 heridos en varias explosiones en una fábrica militar serbia",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg",
+      "image_caption": "Columnas de humo sobre las instalaciones industriales en Barič / BBC",
+      "executive_summary": "Una cadena de detonaciones en una planta de producción de explosivos en la localidad de Barič, cerca de Belgrado, ha causado catorce fallecidos y miles de evacuados. La catástrofe reaviva la inquietud sobre la vulnerabilidad de las infraestructuras de defensa europeas en un contexto de guerra en el continente, mientras la fiscalía serbia mantiene abiertas todas las hipótesis, incluida la del sabotaje exterior.",
       "coverage": {
         "left": 30,
         "center": 50,
@@ -293,76 +272,35 @@
       },
       "perspectives": [
         {
-          "source_name": "The New York Times",
-          "bias": "centro",
-          "headline": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
-          "angle": "Explica la dimisión aceptada por la corona y el impacto de las disputas fiscales en la parálisis institucional del país.",
-          "url": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html"
-        },
-        {
           "source_name": "BBC World",
           "bias": "centro",
-          "headline": "Belgium's prime minister resigns after failed budget negotiations",
-          "angle": "Informa de meses de rondas infructuosas para cerrar el déficit público entre partidos flamencos y valones.",
-          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+          "headline": "Serbia explosion death toll rises to 14 as thousands still displaced",
+          "angle": "Prioriza la magnitud del desastre humanitario, el colapso hospitalario y las advertencias oficiales contra las especulaciones.",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "source_name": "Le Monde",
+          "source_name": "The New York Times",
+          "bias": "centro",
+          "headline": "Serbian Factory Blasts Fit a Pattern of Mayhem",
+          "angle": "Inserta el suceso dentro de la serie de incendios e incidentes sospechosos en la industria armamentística europea vinculada a suministros para Ucrania.",
+          "url": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html"
+        },
+        {
+          "source_name": "The Guardian",
           "bias": "izquierda",
-          "headline": "Crise politique en Belgique: démission du premier ministre sur fond d'austérité",
-          "angle": "Analiza las contradicciones entre las demandas de recorte de gasto público y la resistencia sindical y comunitaria a perder prestaciones.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/12/crise-politique-belgique-demission_6821200_3210.html"
+          "headline": "Deadly Serbia explosions raise urgent concerns over munitions sites safety",
+          "angle": "Enfoca la precariedad laboral, la falta de controles estrictos de seguridad industrial y los riesgos para las poblaciones limítrofes.",
+          "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators"
         }
       ]
     },
     {
       "id": 3,
-      "category": "Democracia y Antifascismo",
-      "editorial_title": "Movilizaciones masivas en Alemania ante la investidura de la ultraderecha de AfD al frente de Sajonia-Anhalt",
-      "image_url": "https://img.lemde.fr/2026/12/12/837/0/6811/3405/644/322/60/0/ba140e3_ftp-1-w3wtwqdljamb-21b54e329fb74156ac88fda2af58050c-0-ce4341ac60e24310b1300924d27478cf.jpg",
-      "image_caption": "Le Monde",
-      "executive_summary": "Decenas de miles de manifestantes han salido a las calles en diversas ciudades alemanas para protestar contra la asunción del poder regional por parte de Ulrich Siegmund (AfD) en Sajonia-Anhalt, convirtiéndose en el primer gobierno autonómico liderado por la extrema derecha desde 1945. Su programa, que plantea patrullas callejeras, persecución al derecho de asilo, purgas en la educación sobre el pasado nazi y asfixia a los medios públicos, rompe el histórico cordón sanitario alemán y alerta a toda Europa.",
-      "coverage": {
-        "left": 55,
-        "center": 35,
-        "right": 10
-      },
-      "blindspot": {
-        "has_blindspot": true,
-        "ignored_by": "derecha",
-        "explanation": "La prensa de derechas en España apenas repara en la gravedad democrática del primer gobierno de AfD, centrando su cobertura internacional en ataques al progresismo o viajes de sus líderes a Roma."
-      },
-      "perspectives": [
-        {
-          "source_name": "Le Monde",
-          "bias": "izquierda",
-          "headline": "En Allemagne, des dizaines de milliers de personnes manifestent contre l'arrivée au pouvoir de l'AfD en Saxe-Anhalt",
-          "angle": "Destaca la repulsa cívica y sindical ante el programa reaccionario y la amenaza a la memoria histórica democrática.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/12/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-afd-en-saxe-anhalt_6821195_3210.html"
-        },
-        {
-          "source_name": "Kloshletter",
-          "bias": "centro",
-          "headline": "La ultraderecha logra gobernar por primera vez un estado alemán desde la Segunda Guerra Mundial",
-          "angle": "Subraya el valor simbólico e institucional sin precedentes de la investidura de Ulrich Siegmund.",
-          "url": "https://kloshletter.substack.com/p/la-ultraderecha-logra-gobernar-por"
-        },
-        {
-          "source_name": "The Guardian",
-          "bias": "izquierda",
-          "headline": "Tens of thousands march in Germany as far-right AfD takes regional power",
-          "angle": "Examina la ruptura del cordón sanitario y la alarma de los colectivos de derechos humanos ante las medidas de remigración.",
-          "url": "https://www.theguardian.com/world/2026/dec/12/germany-afd-protests-saxony-anhalt"
-        }
-      ]
-    },
-    {
-      "id": 4,
       "category": "Derechos Humanos",
-      "editorial_title": "La hambruna planificada y el tráfico de armas en Sudán exponen la complicidad de las potencias en la catástrofe",
+      "editorial_title": "Organismos internacionales denuncian el uso del hambre como arma bélica sistemática en la guerra de Sudán",
       "image_url": "https://i.guim.co.uk/img/media/06a019b5803421bb2731f707928db52e142e6fdd/244_0_4850_3880/master/4850.jpg?width=140&quality=85&auto=format&fit=max&s=eb5b2dc7ac7b0ba93b99717e6fd5f0cb",
-      "image_caption": "The Guardian",
-      "executive_summary": "Informes de organismos internacionales y denuncias diplomáticas confirman que el uso de la inanición forzada como táctica de guerra en Sudán constituye un crimen sistemático contra la población civil. Al mismo tiempo, documentos desclasificados revelan maniobras y presiones de los Emiratos Árabes Unidos contra inspectores de la ONU para encubrir rutas clandestinas de suministro bélico, desnudando la hipocresía de la comunidad internacional frente a la peor crisis de desplazamiento del planeta.",
+      "image_caption": "Crisis de hambruna y desplazados en campamentos civiles en Sudán / The Guardian",
+      "executive_summary": "Nuevas investigaciones documentan el bloqueo deliberado de suministros humanitarios y cosechas por parte de las fuerzas enfrentadas en Sudán, provocando niveles extremos de hambruna en millones de personas. El silencio diplomático de las grandes potencias contrasta con los intereses geoestratégicos y de contrabando de armas que alimentan la matanza y que salpican a mediadores de la región como Emiratos Árabes Unidos.",
       "coverage": {
         "left": 60,
         "center": 30,
@@ -371,222 +309,255 @@
       "blindspot": {
         "has_blindspot": true,
         "ignored_by": "derecha",
-        "explanation": "La cobertura sobre África subsahariana y el comercio ilícito de armas que alimenta hambrunas masivas sufre un silenciamiento casi absoluto en el bloque conservador, priorizando coberturas más afines a sus intereses de política interna."
+        "explanation": "Los conflictos en el continente africano y las violaciones sistemáticas del derecho humanitario quedan habitualmente relegados de la cobertura prioritaria de los medios conservadores occidentales."
       },
       "perspectives": [
         {
           "source_name": "The Guardian",
           "bias": "izquierda",
-          "headline": "Weaponisation of hunger in Sudan war is 'affront to humanity', says UK minister",
-          "angle": "Denuncia el informe que documenta el uso del hambre como arma bélica sistemática ejecutada contra núcleos civiles inocentes.",
+          "headline": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+          "angle": "Denuncia el uso criminal de la inanición contra civiles como crimen de lesa humanidad documentado por investigadores independientes.",
           "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators"
         },
         {
-          "source_name": "The Guardian",
+          "source_name": "The New Yorker",
           "bias": "izquierda",
-          "headline": "UAE 'tried to bully' UN investigator over link to arms smuggled into Sudan",
-          "angle": "Destapa las presiones diplomáticas de Abu Dabi para frenar la investigación de la ONU sobre el tráfico armamentístico hacia el conflicto.",
-          "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan"
+          "headline": "The Global Shadow Over Sudan's Forgotten Catastrophe",
+          "angle": "Profundiza en la complicidad de las monarquías del Golfo y los intereses económicos internacionales en la perpetuación de la guerra civil.",
+          "url": "https://www.newyorker.com/magazine/2026/12/21/presidential-power-after-trump"
+        },
+        {
+          "source_name": "BBC World",
+          "bias": "centro",
+          "headline": "Sudan crisis: UN agencies call for unrestricted humanitarian corridors as famine spreads",
+          "angle": "Recoge las alertas técnicas de las agencias de Naciones Unidas sobre la imposibilidad logística de asistir a millones de desplazados.",
+          "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category": "Comercio Global",
+      "editorial_title": "Canadá e India sellan un acuerdo de libre comercio que suprime los aranceles sobre el 95% de sus intercambios",
+      "image_url": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-Canada-Modi-bjhl/12int-Canada-Modi-bjhl-mediumSquareAt3X.jpg",
+      "image_caption": "Encuentro bilateral entre delegaciones económicas de Ottawa y Nueva Delhi / The New York Times",
+      "executive_summary": "El primer ministro canadiense Mark Carney y el Gobierno indio de Narendra Modi han formalizado un tratado arancelario que liberaliza la casi totalidad del comercio mutuo, sobreponiéndose a meses de fricciones diplomáticas. El acuerdo constata el pragmatismo corporativo en la reordenación de cadenas de valor globales en un escenario multipolar condicionado por las tensiones arancelarias con Estados Unidos.",
+      "coverage": {
+        "left": 25,
+        "center": 55,
+        "right": 20
+      },
+      "blindspot": {
+        "has_blindspot": false,
+        "ignored_by": "ninguno",
+        "explanation": ""
+      },
+      "perspectives": [
+        {
+          "source_name": "The New York Times",
+          "bias": "centro",
+          "headline": "Canada and India Reach Sweeping Trade Deal",
+          "angle": "Detalla el alcance cuantitativo de la rebaja arancelaria y el éxito personal de Mark Carney en su perfil económico.",
+          "url": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html"
+        },
+        {
+          "source_name": "BBC World",
+          "bias": "centro",
+          "headline": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+          "angle": "Expone las oportunidades para exportadores industriales y agrícolas de ambos países tras años de bloqueo.",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
         },
         {
           "source_name": "Le Monde",
           "bias": "izquierda",
-          "headline": "Au Soudan, la famine organisée décime la population civile dans l'indifférence générale",
-          "angle": "Condena la inacción de las potencias globales y el bloqueo a la ayuda humanitaria básica en los corredores de Darfur y Jartum.",
-          "url": "https://www.lemonde.fr/afrique/article/2026/12/12/soudan-famine-crimes_6821204_3212.html"
+          "headline": "Face aux menaces protectionnistes, le Canada et l’Inde concluent un accord commercial majeur",
+          "angle": "Enmarca el pacto como una maniobra defensiva de dos economías medianas para diversificarse ante la imprevisibilidad arancelaria de Washington.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/13/steve-witkoff-et-jared-kushner-les-envoyes-tres-specieux-de-donald-trump-pour-resoudre-le-conflit-ukrainien_6821415_3210.html"
         }
       ]
     },
     {
       "id": 5,
-      "category": "Geopolítica y Recursos",
-      "editorial_title": "Revelan el envío masivo de efectivo y contratos de crudo tras el control de los ingresos de Venezuela",
-      "image_url": "https://i.guim.co.uk/img/media/86f0539ab34d85f08fbc08f9bac74f82262820d3/542_0_5417_4335/master/5417.jpg?width=140&quality=85&auto=format&fit=max&s=2cfb7099c3e20c1cb006c576361214df",
-      "image_caption": "The Guardian",
-      "executive_summary": "Investigaciones periodísticas destapan que la administración estadounidense transfirió más de 500 millones de dólares en billetes físicos al banco central venezolano tras asumir la tutela de los ingresos petroleros, mientras multimillonarios y comisionistas consolidan lucrativos acuerdos de extracción. La información desmonta el relato de una transición humanitaria desinteresada y pone al descubierto el trasfondo de apropiación económica y reparto de recursos energéticos que rige la geopolítica del Caribe.",
+      "category": "Política Europea y Democracia",
+      "editorial_title": "La ultraderecha alemana accede por primera vez a un gobierno regional en Sajonia-Anhalt",
+      "image_url": "https://static.infolibre.es/clip/bb3815f5-4b49-49ec-ac30-541e37012411_16-9-aspect-ratio_default_0.jpg",
+      "image_caption": "Ulrich Siegmund en el parlamento regional de Magdeburgo / infoLibre",
+      "executive_summary": "La investidura de Ulrich Siegmund al frente del Land de Sajonia-Anhalt supone la primera presidencia territorial de Alternativa para Alemania (AfD) desde la fundación de la República Federal. La ruptura del cordón sanitario por parte de sectores democristianos locales desata la alarma en Bruselas y Berlín ante un programa que pone en la diana las políticas de género, la educación cívica y los derechos de la población migrante.",
       "coverage": {
-        "left": 40,
-        "center": 40,
-        "right": 20
+        "left": 55,
+        "center": 30,
+        "right": 15
       },
       "blindspot": {
         "has_blindspot": true,
         "ignored_by": "derecha",
-        "explanation": "La prensa conservadora española prefiere centrarse en la gira de Álvarez de Toledo y María Corina Machado reclamando sanciones, ocultando los negocios petroleros y los envíos opacos de capital estadounidense."
+        "explanation": "La prensa de derechas en el sur de Europa tiende a minimizar los vínculos de AfD con sectores extremistas para no enturbiar las alianzas de gobierno que ellos mismos promueven con fuerzas ultras afines."
       },
       "perspectives": [
         {
-          "source_name": "The Guardian",
+          "source_name": "El País",
           "bias": "izquierda",
-          "headline": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
-          "angle": "Explica la mecánica de los vuelos con palés cargados de dólares generados por las ventas petroleras bajo tutela estadounidense.",
-          "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions"
+          "headline": "El plan de la extrema derecha alemana para laminar la sociedad civil en su primer Gobierno en 80 años",
+          "angle": "Alerta sobre el desmantelamiento institucional de organismos antifascistas y programas de integración social puesto en marcha en Magdeburgo.",
+          "url": "https://elpais.com/internacional/2026-12-13/el-subversivo-plan-de-la-extrema-derecha-alemana-para-su-primer-gobierno-en-80-anos.html"
         },
         {
-          "source_name": "The New York Times",
+          "source_name": "infoLibre",
+          "bias": "izquierda",
+          "headline": "Los obstáculos que frenan a AfD para llegar al poder y que Vox nunca encontró",
+          "angle": "Compara las barreras históricas del sistema constitucional alemán con la normalización de la ultraderecha en las instituciones españolas.",
+          "url": "https://www.infolibre.es/internacional/obstaculos-frenan-afd-llegar-vox-encontro_1_2242402.html"
+        },
+        {
+          "source_name": "La Vanguardia",
           "bias": "centro",
-          "headline": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
-          "angle": "Narra cómo magnates venezolanos y operadores financieros negociaron con la administración Trump para hacerse con el control del crudo.",
-          "url": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html"
-        },
-        {
-          "source_name": "ABC",
-          "bias": "derecha",
-          "headline": "Álvarez de Toledo vincula la liberación de los presos políticos venezolanos al levantamiento de sanciones",
-          "angle": "Aborda la crisis venezolana desde el apoyo exclusivo a la oposición de María Corina Machado, exigiendo endurecer sanciones sin mencionar las tramas empresariales petroleras.",
-          "url": "https://www.abc.es/espana/alvarez-toledo-exige-fecha-elecciones-venezuela-junto-20261212202514-nt.html"
+          "headline": "La ultraderecha que ya está moldeando Europa",
+          "angle": "Analiza la erosión de las mayorías europeístas tradicionales y el impacto de los nuevos gobiernos regionales ultras en la agenda comunitaria.",
+          "url": "https://www.lavanguardia.com/internacional/20261213/11706896/ultraderecha-esta-moldeaando-europa.html"
         }
       ]
     }
   ],
   "precampana": {
-    "overview": "El tablero político entra en una fase decisiva de reconfiguración tras el 29N y el avance de los acuerdos de gobierno entre el bloque de la derecha y la extrema derecha. Mientras el think tank Disenso y las terminales mediáticas conservadoras redoblan la presión sobre Alberto Núñez Feijóo para incorporar ministros de Vox con carteras con peso ideológico, Santiago Abascal ha exhibido sintonía en Roma con Giorgia Meloni para reivindicar un giro reaccionario coordinado en el sur de Europa. En la izquierda, la reorganización de liderazgos tras la salida de Pedro Sánchez coincide con el desafío de rearmar una agenda programática creíble en vivienda, fiscalidad justa y blindaje de los servicios públicos ante el previsible intento de desmantelamiento institucional y derogación de leyes memorialistas.",
+    "overview": "El tablero político asimila las consecuencias de las últimas elecciones generales con la puesta en marcha de los contactos para el traspaso de poderes entre Pedro Sánchez y Alberto Núñez Feijóo en La Moncloa. Mientras el PSOE inicia un convulso proceso de interinidad y debate sucesorio sin liderazgo efectivo, las negociaciones entre PP y Vox se intensifican para cerrar un pacto de investidura que definirá el grado de entrada del partido de Abascal en el Consejo de Ministros y el giro ideológico en materia de migración, fiscalidad ambiental y memoria.",
     "parties_tracker": [
       {
         "party_name": "PSOE",
         "bloc": "izquierda",
-        "program_status": "En proceso de ponencia marco para congreso extraordinario",
-        "what_they_said": "Defienden el legado macroeconómico, la subida continuada del Salario Mínimo y la vigencia del escudo social frente a los recortes de la derecha.",
-        "what_they_did": "Gestionan en funciones el traspaso de poderes mientras la gestora intenta contener la crisis interna y encarar la renovación de liderazgos.",
-        "flagship_proposal": "Blindaje constitucional del sistema público de pensiones vinculado al IPC y ampliación de los fondos para el parque público de vivienda en alquiler."
+        "program_status": "Borrador en revisión y ponencia marco suspendida por la transición de liderazgo",
+        "what_they_said": "Insisten en garantizar un traspaso de carteras institucional y modélico al tiempo que advierten del riesgo de retroceso social ante el futuro pacto de las derechas.",
+        "what_they_did": "Designación formal de los equipos ministeriales salientes para coordinar la entrega de informes de gestión en los departamentos de Estado.",
+        "flagship_proposal": "Blindaje por ley de la revalorización de las pensiones conforme al IPC y consolidación de los fondos de cohesión autonómica."
       },
       {
-        "party_name": "Sumar / Podemos",
+        "party_name": "Sumar / Izquierda Plural",
         "bloc": "izquierda",
-        "program_status": "Borrador de bases programáticas y defensa de derechos laborales",
-        "what_they_said": "Alertan de que la alternativa a la ola reaccionaria pasa obligatoriamente por medidas materiales contundentes sobre precios de alquiler y fiscalidad a las grandes rentas.",
-        "what_they_did": "Mantienen iniciativas parlamentarias para topar los precios del alquiler y fiscalizar el uso de los fondos públicos frente a la precariedad juvenil.",
-        "flagship_proposal": "Reducción obligatoria por ley de la jornada laboral a 37,5 horas semanales sin merma salarial e intervención directa del mercado de la vivienda."
+        "program_status": "Bases programáticas registradas y mesas sectoriales de reorganización abiertas",
+        "what_they_said": "Reclaman a la izquierda reorganizarse desde el arraigo territorial y los movimientos sociales frente a la ofensiva privatizadora en sanidad y educación.",
+        "what_they_did": "Apoyo activo a la huelga educativa de Madrid y presentación de recursos contra los servicios mínimos abusivos en servicios públicos.",
+        "flagship_proposal": "Reducción vinculante de la jornada laboral a 37,5 horas semanales sin merma salarial e intervención directa en los precios del alquiler."
       },
       {
-        "party_name": "PP",
+        "party_name": "Partido Popular",
         "bloc": "derecha",
-        "program_status": "Documento marco de investidura y acuerdos sectoriales",
-        "what_they_said": "Feijóo promete estabilidad institucional, rebajas tributarias generalizadas y un relevo gubernamental ordenado sin ceder formalmente a la radicalidad discursiva.",
-        "what_they_did": "Ultiman con Vox los repartos en comisiones y mesas parlamentarias mientras preparan la derogación prioritaria de la Ley de Memoria Democrática.",
-        "flagship_proposal": "Deflactación del IRPF para todos los tramos, eliminación del impuesto extraordinario a la banca y derogación de la ley estatal de vivienda."
+        "program_status": "Documento marco de gobierno cerrado; mesas sectoriales de negociación con Vox",
+        "what_they_said": "Feijóo reclama al PSOE celeridad y entrega inmediata de auditorías de cuentas públicas en la reunión bilateral de La Moncloa.",
+        "what_they_did": "Remisión de la carta formal para constituir el equipo conjunto de transición y supresión de tasas ecológicas en coaliciones autonómicas como Andalucía.",
+        "flagship_proposal": "Reforma fiscal de urgencia para deflactar el IRPF en rentas medias y bajas y derogación de los impuestos extraordinarios a la banca y energéticas."
       },
       {
         "party_name": "Vox",
         "bloc": "derecha",
-        "program_status": "Programa de máximos 'España Primero' ratificado en asamblea",
-        "what_they_said": "Abascal advierte de que 'no les votaron para ocupar un sitio' y exige un cambio de rumbo estructural y cuotas de poder ministerial junto a Feijóo.",
-        "what_they_did": "Interponen recursos electorales, viajan a Roma a coordinarse con Meloni y condicionan su apoyo parlamentario a la derogación íntegra de las leyes memorialistas y de género.",
-        "flagship_proposal": "Cierre de ministerios sectoriales de Igualdad y Agenda 2030, expulsión exprés de migrantes irregulares y supresión de figuras impositivas a grandes patrimonios."
-      },
-      {
-        "party_name": "Junts / ERC",
-        "bloc": "centro",
-        "program_status": "Plataforma de soberanía fiscal y defensa de competencias",
-        "what_they_said": "Puigdemont llama a recuperar la mayoría independentista tras su regreso, mientras ERC insiste en blindar el concierto económico catalán.",
-        "what_they_did": "Exigen la aplicación judicial inmediata y sin excepciones de la amnistía y condicionan cualquier estabilidad legislativa al traspaso total de Rodalies y recursos tributarios.",
-        "flagship_proposal": "Soberanía fiscal plena con recaudación y gestión del 100% de los impuestos en Cataluña."
+        "program_status": "Programa '100 medidas' y exigencias de gobernanza coordinadas por la Fundación Disenso",
+        "what_they_said": "Exigen a Feijóo ministerios ejecutivos y advierten de que no habrá investidura sin compromisos cerrados de derogación ideológica y control fronterizo.",
+        "what_they_did": "Votación conjunta en parlamentos autonómicos para eliminar gravámenes medioambientales y exigencia de encaje legal al modelo de repatriaciones forzosas.",
+        "flagship_proposal": "Expulsión inmediata de migrantes en situación irregular o con antecedentes penales y liquidación del Ministerio de Igualdad."
       }
     ],
     "program_comparisons": [
       {
-        "axis_title": "Vivienda y Alquiler",
+        "axis_title": "Vivienda y Regulación del Suelo",
         "positions": [
           {
             "party_name": "PSOE",
             "bloc": "izquierda",
-            "proposal": "Despliegue de las zonas tensionadas de la ley de vivienda, bonificaciones fiscales a propietarios que reduzcan precios y ampliación de vivienda pública."
+            "proposal": "Despliegue de los topes al alquiler en zonas tensionadas mediante la Ley de Vivienda estatal y ampliación del parque público en suelo transferido de la Sareb."
           },
           {
-            "party_name": "Sumar / Podemos",
+            "party_name": "Sumar / Izquierda Plural",
             "bloc": "izquierda",
-            "proposal": "Tope vinculante obligatorio al alquiler en todo el territorio, prohibición de compras especulativas a fondos buitre e incautación de pisos vacíos de grandes tenedores."
+            "proposal": "Prohibición efectiva de la compra de inmuebles con fines especulativos a fondos buitre, moratoria a los pisos turísticos y régimen sancionador para grandes tenedores."
           },
           {
-            "party_name": "PP",
+            "party_name": "Partido Popular",
             "bloc": "derecha",
-            "proposal": "Derogación de la Ley de Vivienda, liberación masiva de suelo urbano, incentivos fiscales a promotores y endurecimiento penal inmediato contra la okupación."
+            "proposal": "Derogación del control de rentas de la Ley de Vivienda, liberalización masiva de suelo urbanizable y avales públicos del 20% para la hipoteca de jóvenes."
           },
           {
             "party_name": "Vox",
             "bloc": "derecha",
-            "proposal": "Supresión de licencias y desregulación urbanística total, desalojos policiales de ocupantes en menos de 24 horas y eliminación de subvenciones al alquiler."
+            "proposal": "Desregulación absoluta del suelo para que todo suelo no protegido sea urbanizable, supresión del IVA en primera compra y endurecimiento penal inmediato de los desahucios por usurpación."
           }
         ]
       },
       {
-        "axis_title": "Fiscalidad y Salarios",
+        "axis_title": "Fiscalidad y Reparto de Rentas",
         "positions": [
           {
             "party_name": "PSOE",
             "bloc": "izquierda",
-            "proposal": "Consolidación de los gravámenes extraordinarios a beneficios energéticos y bancarios, y subidas del SMI por encima de la tasa de inflación media."
+            "proposal": "Mantenimiento del tipo mínimo efectivo del 15% en Sociedades, consolidación de la fiscalidad a los beneficios extraordinarios financieros y defensa de los tramos progresivos de IRPF."
           },
           {
-            "party_name": "Sumar / Podemos",
+            "party_name": "Sumar / Izquierda Plural",
             "bloc": "izquierda",
-            "proposal": "Impuesto permanente a las grandes fortunas a partir de 2 millones de euros, reforma de tramos altos del IRPF y aumento del SMI hasta el 65% del salario medio."
+            "proposal": "Creación de un impuesto permanente y progresivo a las grandes fortunas por encima de dos millones de euros e incremento de la presión tributaria sobre rentas del capital."
           },
           {
-            "party_name": "PP",
+            "party_name": "Partido Popular",
             "bloc": "derecha",
-            "proposal": "Supresión del impuesto a las grandes fortunas, rebaja del IRPF a rentas medias y altas, supresión de los impuestos extraordinarios y congelación de cotizaciones."
+            "proposal": "Eliminación del Impuesto sobre el Patrimonio y Sucesiones en todo el territorio, rebaja del IRPF para salarios inferiores a 40.000 euros y eliminación de tasas temporales a energéticas."
           },
           {
             "party_name": "Vox",
             "bloc": "derecha",
-            "proposal": "Tipo único lineal del IRPF (flat tax) del 15% para rentas bajas y 20% para el resto, bonificación del 100% en Sucesiones y supresión del impuesto de Sociedades a pymes."
+            "proposal": "Implantación de un tipo único reducido en el IRPF (flat tax), supresión general de tasas ambientales y bonificación del 99% en todos los tributos ligados a transmisiones hereditarias."
           }
         ]
       },
       {
-        "axis_title": "Memoria Democrática y Derechos Civiles",
+        "axis_title": "Transición Ecológica y Energía",
         "positions": [
           {
             "party_name": "PSOE",
             "bloc": "izquierda",
-            "proposal": "Culminación de las exhumaciones públicas de fosas comunes, extinción judicial definitiva de entidades de apología de la dictadura y memoriales pedagógicos."
+            "proposal": "Mantenimiento del calendario de cierre escalonado de las centrales nucleares, fomento de comunidades energéticas y cumplimiento estricto del Plan Nacional Integrado de Energía y Clima (PNIEC)."
           },
           {
-            "party_name": "Sumar / Podemos",
+            "party_name": "Sumar / Izquierda Plural",
             "bloc": "izquierda",
-            "proposal": "Anulación jurídica de sentencias franquistas con indemnización económica, incautación de patrimonios expoliados por la dictadura y desclasificación de secretos de Estado."
+            "proposal": "Creación de una empresa pública de energía para gestionar concesiones hidroeléctricas caducadas y aceleración de objetivos de descarbonización protegiendo el paisaje rural."
           },
           {
-            "party_name": "PP",
+            "party_name": "Partido Popular",
             "bloc": "derecha",
-            "proposal": "Derogación de la Ley de Memoria Democrática por considerarla divisiva y sustitución por una ley de concordia sin financiación a revisiones del periodo de la Transición."
+            "proposal": "Prolongación de la vida útil del parque nuclear español, incentivos a la inversión privada renovable sin trabas burocráticas y revisión de los objetivos de la Ley de Cambio Climático."
           },
           {
             "party_name": "Vox",
             "bloc": "derecha",
-            "proposal": "Derogación inmediata de toda normativa memorialista, ilegalización de organizaciones que reciban subvenciones por memoria y clausura de archivos de la represión."
+            "proposal": "Derogación inmediata de todas las leyes climáticas y de transición energética, salida de los Acuerdos de París y reactivación prioritaria de la explotación de recursos fósiles y carbón nacional."
           }
         ]
       }
     ]
   },
   "habla_con_un_hetero": {
-    "intro_joke": "Tu dosis de información deportiva indispensable para salvar la charla de ascensor o el café de media mañana sin fingir que viste el partido.",
+    "intro_joke": "El kit ultraconcentrado para sobrevivir indemne a cualquier conversación sobre fichajes, VAR y pizarras tácticas sin haber visto un minuto de césped.",
     "matches_and_news": [
       {
-        "competition": "LaLiga",
-        "headline": "Málaga 0 - 6 Barcelona: paseo triunfal del líder a ritmo de goleada",
-        "talking_point": "El Barça de Hansi Flick no acusó las ausencias de Pedri ni Lamine Yamal y aplastó al colista en La Rosaleda con sendos dobletes de Fermín López y Gabriel Jesus, dejando el campeonato liguero prácticamente encarrilado.",
-        "url": "https://elpais.com/deportes/futbol/2026-12-12/el-barcelona-lider-no-tiene-piedad-del-colista-malaga.html"
+        "competition": "LaLiga EA Sports",
+        "headline": "Atlético de Madrid 2 - 2 Valencia: tropiezo colchonero en el Metropolitano",
+        "talking_point": "El Atlético tropezó en casa al dejarse empatar dos veces; los goles colchoneros llegaron de rebote y el Valencia de Aguirre arañó un punto que desata los pitos de la grada contra el Cholo.",
+        "url": "https://elpais.com/deportes/futbol/2026-12-13/tropiezo-a-tropiezo-el-atletico-desata-la-crisis-en-el-metropolitano-tras-empatar-con-el-valencia.html"
       },
       {
-        "competition": "NBA Cup",
-        "headline": "Boston Celtics 94 - 84 San Antonio Spurs: Tatum reina y Hugo González hace historia",
-        "talking_point": "Los Celtics sumaron la Copa NBA a su palmarés superando a los Spurs de Wembanyama con un soberbio Jayson Tatum (MVP), permitiendo al canterano español Hugo González convertirse en el primer jugador nacional en levantar este título.",
-        "url": "https://elpais.com/deportes/baloncesto/2026-12-12/los-celtics-doman-a-los-spurs-de-wembanyama-para-levantar-la-copa-nba.html"
+        "competition": "Mundial de Fútbol Sub-17",
+        "headline": "Italia 2 - 0 España: La Rojita vuelve a caer en la final",
+        "talking_point": "Quinta final que pierde España en esta categoría. Landi adelantó pronto a los italianos y un error grosero del meta Tunkara en la salida de balón sentenció el subcampeonato para los de Cubillo.",
+        "url": "https://elpais.com/deportes/futbol/2026-12-13/italia-se-impone-a-espana-en-la-final-y-conquista-su-primer-mundial-sub-17.html"
       },
       {
-        "competition": "Tenis",
-        "headline": "Martín Landaluce tumba a Rei Sakamoto y disputará la final mundial",
-        "talking_point": "El madrileño Landaluce superó en cuatro sets al japonés Sakamoto exhibiendo madurez en los puntos calientes y emulando la hazaña de Carlos Alcaraz en 2021 para optar al trono júnior del circuito.",
-        "url": "https://www.abc.es/deportes/tenis/landaluce-derriba-sakamoto-tiro-mejor-junior-mundo-20261212205437-nt.html"
+        "competition": "LaLiga EA Sports",
+        "headline": "Real Madrid - Osasuna: rotaciones obligadas tras el triunfo del Barça",
+        "talking_point": "Mourinho devolvió a Vinicius a la titularidad y sentó a Diomande en el Bernabéu, con los blancos bajo máxima presión en la tabla tras la victoria culé ante el Málaga.",
+        "url": "https://elpais.com/deportes/futbol/2026-12-13/real-madrid-osasuna-en-directo-el-partido-de-laliga-en-vivo.html"
       },
       {
-        "competition": "LaLiga",
-        "headline": "Julián Álvarez y Simeone buscan calmar las aguas en el Metropolitano",
-        "talking_point": "El Atlético de Madrid afronta un clima tenso tras tropezar ante el Betis y empatar con el PSV en Champions, con la grada pendiente del rendimiento de Julián Álvarez para reengancharse a la pelea por los puestos nobles.",
-        "url": "https://www.abc.es/deportes/atletico-madrid/julian-alvarez-esquiva-pitos-metropolitano-20261212175700-nt.html"
+        "competition": "Tenis ATP",
+        "headline": "Martín Landaluce, maestro júnior en las Finales sub-20",
+        "talking_point": "El madrileño de 20 años se coronó como el mejor júnior del planeta tras batir con autoridad a Darwin Blanch en la final, emulando la gesta que firmó Carlos Alcaraz en 2021.",
+        "url": "https://www.abc.es/deportes/tenis/landaluce-proclama-mejor-junior-mundo-20261213184241-nt.html"
       }
     ]
   }
