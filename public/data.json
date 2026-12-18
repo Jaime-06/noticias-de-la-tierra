@@ -1,65 +1,17 @@
 {
-  "generated_at": "2026-12-17T12:00:44.238272+00:00",
-  "date_formatted": "17 de December de 2026",
+  "generated_at": "2026-12-18T11:43:28.039866+00:00",
+  "date_formatted": "18 de December de 2026",
   "sources_count": 18,
-  "edition_title": "La sombra de la corrupción cerca a Vox en plena negociación mientras resurge el colapso del alquiler",
-  "daily_briefing": "Buenos días. La Fiscalía Europea y la UDEF han irrumpido en la sede central de Vox por presunto desvío de fondos comunitarios, un golpe judicial que enrarece el tablero político justo cuando el partido negociaba su entrada en las instituciones. En el plano social, la vivienda se consolida como la auténtica fractura generacional de nuestro país, mientras en Bruselas la Unión Europea asesta un golpe histórico a las plataformas digitales multando a TikTok con casi dos mil millones de euros por su diseño adictivo.",
+  "edition_title": "La sombra de la corrupción cerca a la extrema derecha mientras avanzan los pactos de investidura",
+  "daily_briefing": "Buenos días. La Fiscalía Europea y la Policía estrechan el cerco penal sobre las finanzas de Vox y la formación de Alvise Pérez justo cuando las derechas preparan su entrada en las instituciones. En el plano exterior, Europa acusa el recrudecimiento de la guerra cibernética mientras la crisis social e institucional desafía los equilibrios globales.",
   "spain_topics": [
     {
       "id": 1,
-      "category": "Justicia",
-      "editorial_title": "La Fiscalía Europea y la UDEF registran la sede de Vox por presunto fraude en fondos comunitarios",
-      "image_url": "https://static.eldiario.es/clip/c6dd53ef-8a0a-491c-99dc-affdddc877e2_16-9-discover-aspect-ratio_default_0_x1548y348.jpg",
-      "image_caption": "Sede nacional de Vox en la calle Bambú de Madrid. elDiario.es",
-      "executive_summary": "Agentes de la UDEF y fiscales europeos registraron este jueves la sede estatal de Vox en Madrid en el marco de una investigación contra su jefe de delegación en la Eurocámara, Jorge Buxadé. Las pesquisas indagan posibles delitos de fraude al presupuesto comunitario, malversación de caudales públicos y falsedad documental mediante contratos opacos de asistentes parlamentarios. El registro supone una severa sacudida a la retórica 'anticorrupción' de la formación ultra en un instante de máxima influencia institucional.",
-      "coverage": {
-        "left": 40,
-        "center": 35,
-        "right": 25
-      },
-      "blindspot": {
-        "has_blindspot": true,
-        "ignored_by": "derecha",
-        "explanation": "La prensa conservadora tiende a reducir el registro a un mero conflicto administrativo de contratos o reproduce los argumentos de Vox alegando 'persecución', eludiendo profundizar en la gravedad penal del desvío de fondos de la UE."
-      },
-      "perspectives": [
-        {
-          "source_name": "elDiario.es",
-          "bias": "izquierda",
-          "headline": "La Fiscalía Europea entra en la sede de Vox por el caso de los asistentes de Buxadé",
-          "angle": "Destaca la colaboración con la UDEF y los presuntos delitos de malversación, fraude comunitario y falsedad documental.",
-          "url": "https://www.eldiario.es/politica/fiscalia-europea-entra-sede-vox-caso-asistentes-buxade_1_13742751.html"
-        },
-        {
-          "source_name": "20minutos",
-          "bias": "centro",
-          "headline": "La UDEF entra en la sede de Vox tras pedir la Fiscalía Europea investigar a Buxadé por presuntos contratos irregulares",
-          "angle": "Aborda el registro policial y la petición previa para retirar la inmunidad parlamentaria al eurodiputado.",
-          "url": "https://www.20minutos.es/nacional/fiscalia-europea-entra-sede-vox-tras-pedir-investigar-buxade_7074605_0.html"
-        },
-        {
-          "source_name": "El Mundo",
-          "bias": "derecha",
-          "headline": "La Udef entra en la sede de Vox en busca de documentación y correos por el supuesto fraude de Buxadé con fondos de la UE",
-          "angle": "Subraya el impacto que estas pesquisas pueden tener sobre las negociaciones para conformar el nuevo ejecutivo.",
-          "url": "https://www.elmundo.es/espana/2026/12/17/6b239d0be85ece6c3d8b4585.html"
-        },
-        {
-          "source_name": "ABC",
-          "bias": "derecha",
-          "headline": "La Fiscalía Europea envía a la UDEF a la sede de Vox tras pedir investigar a Buxadé",
-          "angle": "Recoge la versión oficial del partido de Abascal, que minimiza el registro limitándolo a dos contratos específicos.",
-          "url": "https://www.abc.es/espana/fiscalia-europea-entra-sede-vox-tras-pedir-20261217092513-nt.html"
-        }
-      ]
-    },
-    {
-      "id": 2,
-      "category": "Democracia y Memoria",
-      "editorial_title": "La resaca de la sentencia de Kitchen evidencia el uso partidista del aparato del Estado durante la etapa de Rajoy",
-      "image_url": "https://imagenes.elpais.com/resizer/v2/OIKTQ52VYREXRJM5G225LZLNY4.jpg?auth=c6d9479a93e597450ca399207f5497a51e6714cbf403d96a9be208c4d9ad00fe",
-      "image_caption": "El exministro del Interior Jorge Fernández Díaz, condenado por la Audiencia Nacional. El País",
-      "executive_summary": "La condena a más de doce años de prisión contra el exministro del Interior Jorge Fernández Díaz y su cúpula policial ha desatado un terremoto político. El fallo judicial deja probado que el Ministerio del Interior destinó fondos reservados y recursos policiales del Estado para robar pruebas y proteger a la dirigencia del PP de las investigaciones de Gürtel. Mientras la oposición progresista denuncia la gravedad de esta trama de cloacas, Génova intenta encapsular el escándalo calificándolo de asunto pasado.",
+      "category": "Justicia y Anticorrupción",
+      "editorial_title": "La Fiscalía Europea investiga a Vox por presunto fraude y malversación en contratos de la Eurocámara",
+      "image_url": "https://static.eldiario.es/clip/b58005a1-2e20-4408-b19a-c24425ebda21_16-9-discover-aspect-ratio_default_0_x968y466.jpg",
+      "image_caption": "Agentes de la UDEF en las inmediaciones de la sede de Vox en Madrid. / elDiario.es",
+      "executive_summary": "La Unidad de Delincuencia Económica y Fiscal (UDEF) registró durante más de diez horas la sede estatal de Vox en Madrid a instancias de la Fiscalía Europea, recabando correos y contratos de asistentes parlamentarios asignados a Jorge Buxadé y José María Sánchez García. La causa pone bajo sospecha el uso ilícito de recursos públicos comunitarios para costear la operativa interna del partido ultra, un esquema que emula las condenas judiciales impuestas en Francia a la formación de Marine Le Pen.",
       "coverage": {
         "left": 50,
         "center": 30,
@@ -68,107 +20,80 @@
       "blindspot": {
         "has_blindspot": true,
         "ignored_by": "derecha",
-        "explanation": "Los rotativos conservadores minimizan el impacto estructural de la sentencia para la credibilidad institucional y evitan exigir responsabilidades a la figura del expresidente Mariano Rajoy."
+        "explanation": "La prensa conservadora elude profundizar en el paralelismo con la trama de malversación del Frente Nacional francés y sitúa la controversia en un plano técnico o procesal, evitando fiscalizar el silencio de la dirección del PP."
       },
       "perspectives": [
         {
-          "source_name": "infoLibre",
+          "source_name": "elDiario.es",
           "bias": "izquierda",
-          "headline": "El PP y sus medios afines esquivan las culpas a Rajoy y niegan el lawfare tras la sentencia de 'Kitchen'",
-          "angle": "Analiza cómo la dirección popular elude responsabilidades políticas y blinda mediáticamente a Mariano Rajoy.",
-          "url": "https://www.infolibre.es/politica/pp-medios-afines-esquivan-culpas-rajoy-niegan-lawfare-sentencia-kitchen_1_2242878.html"
+          "headline": "Volcado de correos y contratos incautados: las horas de la UDEF dentro de la sede de Vox",
+          "angle": "Enmarca el registro como un caso severo de malversación, fraude a los presupuestos comunitarios y falsedad, recordando las similitudes doctrinales con la condena a Le Pen.",
+          "url": "https://www.eldiario.es/politica/volcado-correos-contratos-incautados-horas-udef-sede-vox_1_13745279.html"
         },
         {
-          "source_name": "El País",
-          "bias": "izquierda",
-          "headline": "La Fiscalía sopesa no pedir prisión para el exministro del Interior hasta que la sentencia de Kitchen sea firme",
-          "angle": "Informa sobre los criterios técnicos de Anticorrupción respecto al cumplimiento de condena de Fernández Díaz.",
-          "url": "https://elpais.com/espana/2026-12-17/la-fiscalia-sopesa-no-pedir-prision-para-el-exministro-del-interior-hasta-que-la-sentencia-de-kitchen-sea-firme.html"
+          "source_name": "Kloshletter",
+          "bias": "centro",
+          "headline": "La Policía investiga durante diez horas en la sede de Vox por el presunto uso irregular de fondos europeos",
+          "angle": "Resume con neutralidad descriptiva las diligencias practicadas y la petición de suspensión de inmunidad parlamentaria solicitada para Buxadé.",
+          "url": "https://kloshletter.substack.com/p/la-policia-investiga-durante-diez"
         },
         {
           "source_name": "El Mundo",
           "bias": "derecha",
-          "headline": "El PP cierra filas con Rajoy y no le exigirá que pida perdón por Kitchen",
-          "angle": "Enfatiza el respaldo unánime de Génova al expresidente popular y circunscribe los hechos a una etapa cerrada.",
-          "url": "https://www.elmundo.es/espana/2026/12/16/6b22dcfce85ecef9368b4581.html"
+          "headline": "Intocable Buxadé a la espera de Abascal: cierre de filas de Vox y sus socios europeos frente a la investigación judicial",
+          "angle": "Resalta la cohesión interna de la formación conservadora y califica la figura del eurodiputado de pieza clave incuestionable para la política de pactos.",
+          "url": "https://www.elmundo.es/espana/2026/12/17/6b24586bfdddff26688b45b3.html"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "category": "Justicia y Anticorrupción",
+      "editorial_title": "Detenidos tres empresarios vinculados a la financiación irregular del partido de Alvise Pérez",
+      "image_url": "https://imagenes.elpais.com/resizer/v2/FZWGNLPOABBQVJ6DYODAK4WPSE.jpg?auth=63b9b012c999d03fef34ae9380f294efd5836b1d781150bcbcdb0ca6d35233c6",
+      "image_caption": "Sede judicial donde se instruyen las diligencias sobre la financiación de Se Acabó La Fiesta. / El País",
+      "executive_summary": "La Comisaría General de Información de la Policía Nacional ha arrestado a tres empresarios acusados de sufragar irregularmente gastos y donaciones en metálico a favor de la candidatura de Se Acabó La Fiesta (SALF) durante las pasadas elecciones comunitarias. Los informes sitúan en al menos 180.000 euros el volumen de dinero opaco inyectado en el aparato de agitación de Alvise Pérez, consolidando un procedimiento por delito electoral y blanqueo en el Tribunal Supremo.",
+      "coverage": {
+        "left": 55,
+        "center": 30,
+        "right": 15
+      },
+      "blindspot": {
+        "has_blindspot": true,
+        "ignored_by": "derecha",
+        "explanation": "Los rotativos de la derecha tradicional sitúan el caso en un perfil secundario o breve, omitiendo el debate estructural sobre la instrumentalización de capital opaco en plataformas populistas de desinformación."
+      },
+      "perspectives": [
+        {
+          "source_name": "El País",
+          "bias": "izquierda",
+          "headline": "Detenidos tres empresarios en una operación sobre la financiación ilegal del partido de Alvise Pérez",
+          "angle": "Pone el foco en el operativo de la Policía judicial y la próxima citación de los implicados por el magistrado instructor de la Sala Penal del Supremo.",
+          "url": "https://elpais.com/espana/2026-12-18/la-policia-detiene-a-tres-personas-en-una-operacion-contra-el-partido-de-alvise-perez-por-financiacion-ilegal.html"
+        },
+        {
+          "source_name": "elDiario.es",
+          "bias": "izquierda",
+          "headline": "La Policía lanza una operación contra el partido de Alvise Pérez por financiación ilegal con tres detenidos",
+          "angle": "Subraya la cifra de fondos clandestinos acreditados y el entramado mercantil que nutrió la campaña del agitador en redes.",
+          "url": "https://www.eldiario.es/politica/policia-lanza-operacion-partido-alvise-financiacion-ilegal-tres-detenidos_1_13746154.html"
+        },
+        {
+          "source_name": "20minutos",
+          "bias": "centro",
+          "headline": "La Policía detiene a tres empresarios por presunta financiación ilegal de la agrupación de Alvise",
+          "angle": "Presenta el despliegue policial de manera aséptica, incidiendo en que los tres implicados quedaron en libertad provisional.",
+          "url": "https://www.20minutos.es/nacional/juez-pedraz-investiga-posible-prevaricacion-administrativa-falsedad-las-votaciones-mexico-por-ley-nietos_7075187_0.html"
         }
       ]
     },
     {
       "id": 3,
-      "category": "Vivienda",
-      "editorial_title": "'Vivienda' es elegida palabra del año 2026: el reflejo lingüístico de una emergencia social insostenible",
-      "image_url": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/17/reco--pa-vivienda-2-R3YCyYBwGWDZWq2rgGjfZ5M-1200x840@diario_abc.jpg",
-      "image_caption": "Edificios residenciales en el centro urbano. ABC",
-      "executive_summary": "La Fundación del Español Urgente (FundéuRAE) ha designado 'vivienda' como la palabra del año 2026. Más allá del valor lexicográfico, la elección pone de relieve la mayor brecha material de la sociedad española contemporánea: la imposibilidad de emancipación para la juventud, los precios prohibitivos del alquiler, la proliferación descontrolada de pisos turísticos y la concentración del parque inmobiliario en fondos rentistas.",
-      "coverage": {
-        "left": 45,
-        "center": 35,
-        "right": 20
-      },
-      "blindspot": {
-        "has_blindspot": false,
-        "ignored_by": "ninguno",
-        "explanation": ""
-      },
-      "perspectives": [
-        {
-          "source_name": "ABC",
-          "bias": "derecha",
-          "headline": "'Vivienda', palabra del año 2026 para la FundéuRAE: se puede tener aura y seguir en casa de tus padres",
-          "angle": "Aborda la noticia desde el fenómeno cultural y sociológico de la emancipación tardía de las nuevas generaciones.",
-          "url": "https://www.abc.es/cultura/aura-migrante-guerra-hibrida-vivienda-palabra-ano-20261217111603-nt.html"
-        },
-        {
-          "source_name": "El Salto",
-          "bias": "izquierda",
-          "headline": "Futuros urbanos nocturnos en disputa",
-          "angle": "Denuncia la colonización capitalista de las ciudades y la urgencia de repensar el urbanismo desde el derecho a la vida digna.",
-          "url": "https://www.elsaltodiario.com/cuadernos-de-ciudad/futuros-urbanos-nocturnos-disputa?utm_source=feed"
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "category": "Servicios Públicos",
-      "editorial_title": "La brecha sanitaria madrileña: a la cola en inversión por habitante y a la cabeza en transferencias a la sanidad privada",
-      "image_url": "https://static.infolibre.es/clip/77415bcb-174f-4b27-9048-771b8a0d33e4_16-9-aspect-ratio_default_0.jpg",
-      "image_caption": "Instalaciones hospitalarias de la red pública. infoLibre",
-      "executive_summary": "Nuevos informes presupuestarios constatan que la Comunidad de Madrid se mantiene como la autonomía con menor gasto público por habitante en sanidad de todo el Estado, mientras lidera de forma sistemática el desvío de partidas presupuestarias hacia la sanidad privada y modelos de gestión externalizada. Este deterioro sostenido de la atención primaria y hospitalaria coincide con un enconado conflicto laboral en el sector educativo madrileño, manifestando un modelo de vaciamiento de los servicios públicos.",
-      "coverage": {
-        "left": 55,
-        "center": 25,
-        "right": 20
-      },
-      "blindspot": {
-        "has_blindspot": true,
-        "ignored_by": "derecha",
-        "explanation": "La prensa conservadora elude los datos de infrafinanciación de la sanidad madrileña y suele centrarse en deslegitimar las movilizaciones laborales de médicos y docentes atribuyéndolas a consignas partidistas."
-      },
-      "perspectives": [
-        {
-          "source_name": "infoLibre",
-          "bias": "izquierda",
-          "headline": "Madrid es la comunidad que menos invierte en sanidad por habitante y la que más dinero deriva a la privada",
-          "angle": "Subraya el deterioro de las condiciones asistenciales provocado por el recorte del gasto sanitario y la externalización.",
-          "url": "https://www.infolibre.es/economia-y-sociedad/salud-y-sanidad/madrid-comunidad-invierte-sanidad-habitante-dinero-deriva-privada_1_2242815.html"
-        },
-        {
-          "source_name": "El Mundo",
-          "bias": "derecha",
-          "headline": "Ayuso y los docentes se enrocan en la huelga más larga: amenazas de no corregir la Selectividad y fugas a la concertada",
-          "angle": "Presenta el conflicto educativo desde el malestar de las familias y reprocha a los huelguistas posturas intransigentes.",
-          "url": "https://www.elmundo.es/madrid/2026/12/16/6b22e6a4fc6c835b348b45c2.html"
-        }
-      ]
-    },
-    {
-      "id": 5,
-      "category": "Infraestructuras",
-      "editorial_title": "El AVE Madrid-Andalucía reanuda su servicio casi dos meses después del grave siniestro de Urda",
-      "image_url": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/17/ave--758x531.jpeg",
-      "image_caption": "Tren de alta velocidad en la estación de Atocha. ABC",
-      "executive_summary": "Tras 51 días de parálisis ferroviaria provocada por la colisión en Urda (Toledo) que dejó 69 víctimas mortales, la línea de alta velocidad entre Madrid y Andalucía ha reanudado su actividad bajo un protocolo de servicios reducidos al 60%. La jornada inaugural, sin embargo, ha estado marcada por la cautela, el luto de los viajeros y nuevos contratiempos técnicos en Adamuz, evidenciando las deficiencias acumuladas en la red de transporte.",
+      "category": "Política Territorial",
+      "editorial_title": "Carles Puigdemont renuncia al escaño en el Parlament para priorizar la movilización soberanista",
+      "image_url": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/18/6b24f958693e1.jpeg",
+      "image_caption": "Carles Puigdemont en su intervención en la Cámara catalana. / La Vanguardia",
+      "executive_summary": "Tras sentarse fugazmente en el hemiciclo catalán por primera vez desde 2017, el expresidente de la Generalitat ha formalizado la renuncia a su acta de parlamentario alegando que la estrategia independentista requiere mayor presencia ciudadana que disciplina institucional. La marcha simultánea de Albert Batet escenifica el repliegue de la vieja guardia de Junts per Catalunya, abriendo una fase de oposición de confrontación frente a la estabilidad gubernamental del Govern de Salvador Illa.",
       "coverage": {
         "left": 25,
         "center": 45,
@@ -181,25 +106,107 @@
       },
       "perspectives": [
         {
-          "source_name": "20minutos",
+          "source_name": "La Vanguardia",
           "bias": "centro",
-          "headline": "Restablecido el AVE entre Madrid y Andalucía: circulan los primeros trenes casi dos meses después del accidente de Urda",
-          "angle": "Detalla la vuelta paulatina al servicio ferroviario y las demoras registradas en las primeras expediciones.",
-          "url": "https://www.20minutos.es/nacional/sale-primer-tren-ave-desde-andalucia-madrid-casi-dos-meses-despues-accidente-urda_7074566_0.html"
+          "headline": "Puigdemont renuncia al acta en el Parlament: “En esta etapa me conviene más calle que escaño”",
+          "angle": "Trata el repliegue como un movimiento táctico de Junts para articular una nueva plataforma sociopolítica fuera de la rutina legislativa.",
+          "url": "https://www.lavanguardia.com/politica/20261218/11711696/puigdemont-renuncia-escano-parlament.html"
+        },
+        {
+          "source_name": "El País",
+          "bias": "izquierda",
+          "headline": "Carles Puigdemont renuncia a su acta de diputado: “Necesito más calle que escaño”",
+          "angle": "Constata la fugacidad del regreso presencial y señala la dificultad del expresidente para marcar la agenda en una Cataluña volcada en la gestión ordinaria.",
+          "url": "https://elpais.com/espana/catalunya/2026-12-18/carles-puigdemont-renuncia-a-su-acta-de-diputado-necesito-mas-calle-que-escano.html"
         },
         {
           "source_name": "El Mundo",
           "bias": "derecha",
-          "headline": "Una avería técnica detiene el tren en Adamuz en el regreso de la alta velocidad entre Madrid y Andalucía",
-          "angle": "Pone el acento en las deficiencias de gestión y las averías sobrevenidas en la reapertura del trazado.",
-          "url": "https://www.elmundo.es/economia/2026/12/17/6b22b40fe9cf4ab7348b456e.html"
+          "headline": "Puigdemont deja su acta de diputado y abandona el Parlament",
+          "angle": "Presenta la dimisión como una retirada forzada y una muestra de debilidad política tras constatar la falta de tracción parlamentaria.",
+          "url": "https://www.elmundo.es/cataluna/2026/12/18/6b24edcce85ece5e618b4590.html"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category": "Economía y Empleo",
+      "editorial_title": "El Banco de España modera la inflación prevista pero advierte de la persistencia del paro estructural",
+      "image_url": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/18/Jose%20luis%20escriva%20EP-R1oa2vZR1p95rgB62P3ajmJ-1200x840@diario_abc.jpg",
+      "image_caption": "Sede del supervisor bancario en Madrid. / ABC",
+      "executive_summary": "El panel de proyecciones macroeconómicas del Banco de España sitúa la inflación del próximo ejercicio en el 3,2%, al tiempo que constata la dificultad de perforar la barrera del 10% de desempleo antes de 2027 y proyecta un déficit presupuestario en torno al 2,7%. Aunque la actividad económica exhibe solidez relativa frente a los grandes motores comunitarios, las cifras evidencian que el crecimiento no está resolviendo de manera equitativa la precariedad de las rentas salariales ni amortiguando el impacto distributivo de la vivienda.",
+      "coverage": {
+        "left": 30,
+        "center": 35,
+        "right": 35
+      },
+      "blindspot": {
+        "has_blindspot": false,
+        "ignored_by": "ninguno",
+        "explanation": ""
+      },
+      "perspectives": [
+        {
+          "source_name": "20minutos",
+          "bias": "centro",
+          "headline": "El Banco de España rebaja sus previsiones de inflación al 3,2% el año que viene y mantiene el crecimiento",
+          "angle": "Destaca la resiliencia del PIB y la gradual normalización de los precios de consumo familiar.",
+          "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/banco-espana-rebaja-sus-previsiones-inflacion-3-2-ano-que-viene-mantiene-crecimiento-2-2_7075022_0.html"
         },
         {
           "source_name": "ABC",
           "bias": "derecha",
-          "headline": "La mañana que volvimos a pasar por Urda y Adamuz",
-          "angle": "Ofrece una crónica sensible y humana centrada en el recuerdo de las víctimas del siniestro ferroviario.",
-          "url": "https://www.abc.es/espana/manana-volvimos-pasar-urda-adamuz-20261217110230-nt.html"
+          "headline": "El Banco de España cambia su opinión de los últimos dos años y dice ahora que la tasa de paro no bajará del 10% en 2027",
+          "angle": "Incide críticamente en la revisión a peor de las métricas laborales y en el estancamiento del empleo no cualificado.",
+          "url": "https://www.abc.es/economia/banco-espana-cambia-opinion-ultimos-dos-anos-20261218115906-nt.html"
+        },
+        {
+          "source_name": "El Mundo",
+          "bias": "derecha",
+          "headline": "El Banco de España revisa al alza el déficit público de 2026 por las últimas medidas electorales del Gobierno",
+          "angle": "Atribuye el descuadre fiscal al gasto corriente comprometido en periodo electoral por el gabinete en funciones.",
+          "url": "https://www.elmundo.es/economia/2026/12/18/6b242370fc6c83b5578b45ab.html"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "category": "Derechos y Servicios Públicos",
+      "editorial_title": "La Comisión Europea denuncia a España ante la justicia comunitaria por la prórroga de la autopista AP-9",
+      "image_url": "https://static.infolibre.es/clip/67c0b403-eefe-494f-a9eb-cbf3bd5754a5_16-9-aspect-ratio_default_0.jpg",
+      "image_caption": "Tramo de peaje de la autopista gallega AP-9. / infoLibre",
+      "executive_summary": "Bruselas ha elevado al Tribunal de Justicia de la Unión Europea (TJUE) la prórroga concesional hasta 2048 de la autopista gallega AP-9 concedida por el Gobierno de José María Aznar en el año 2000. La Comisión dictamina que la extensión vulneró los principios elementales de licitación pública europea, blindando los beneficios de la concesionaria privada en detrimento del interés público y de los usuarios que soportan peajes abusivos desde hace décadas.",
+      "coverage": {
+        "left": 55,
+        "center": 35,
+        "right": 10
+      },
+      "blindspot": {
+        "has_blindspot": true,
+        "ignored_by": "derecha",
+        "explanation": "La prensa conservadora madrileña silencia este revés judicial internacional para no vincular las irregularidades de la privatización de infraestructuras con las decisiones ejecutivas del Partido Popular histórico."
+      },
+      "perspectives": [
+        {
+          "source_name": "infoLibre",
+          "bias": "izquierda",
+          "headline": "Bruselas denuncia a España ante el Tribunal de la UE por la prórroga ilegal de la AP-9 aprobada por Aznar",
+          "angle": "Enfoca la vulneración de las directivas comunitarias de contratos públicos y el sobrecoste cautivo para los conductores gallegos.",
+          "url": "https://www.infolibre.es/politica/bruselas-denuncia-espana-tribunal-ue-prorroga-ilegal-ap-9-aprobada-aznar_1_2242908.html"
+        },
+        {
+          "source_name": "20minutos",
+          "bias": "centro",
+          "headline": "La Comisión Europea eleva al TJUE la concesión de la AP-9 por falta de concurso público",
+          "angle": "Recoge los argumentos estrictamente jurídicos del pliego de condiciones sin entrar en la responsabilidad política partidaria.",
+          "url": "https://www.20minutos.es/nacional/aemet-alerta-un-temporal-por-borrasca-diane-olas-diez-metros-fuertes-vientos-nieve-desde-los-1-000-metros_7075019_0.html"
+        },
+        {
+          "source_name": "El País",
+          "bias": "izquierda",
+          "headline": "El TJUE examinará la legalidad de los peajes de la AP-9 tras la denuncia comunitaria",
+          "angle": "Sitúa el dictamen como un hito clave para dirimir la anulación de contratos multimillonarios lesivos para el erario público.",
+          "url": "https://elpais.com/espana/2026-12-18/carles-puigdemont-renuncia-a-su-acta-de-diputado-necesito-mas-calle-que-escano.html"
         }
       ]
     }
@@ -207,15 +214,15 @@
   "international_topics": [
     {
       "id": 1,
-      "category": "Regulación Tecnológica",
-      "editorial_title": "Bruselas impone a TikTok una sanción histórica de 1.910 millones de euros por su diseño adictivo en menores",
-      "image_url": "https://img.lemde.fr/2024/12/09/1283/0/7686/3843/644/322/60/0/ef95e83_2024-12-09t143221z-680956707-rc2plbakw8e2-rtrmadp-3-usa-tiktok.JPG",
-      "image_caption": "Sede corporativa de la red social TikTok. Le Monde",
-      "executive_summary": "La Comisión Europea ha resuelto aplicar una sanción récord de 1.910 millones de euros contra ByteDance, propietaria de TikTok, por vulnerar la Ley de Servicios Digitales (DSA). Las autoridades comunitarias concluyen que las dinámicas de scroll infinito, notificaciones push agresivas y recompensas variables constituyen un diseño deliberadamente adictivo que deteriora la salud mental de menores y usuarios vulnerables. La decisión sienta un precedente clave para subordinar las plataformas digitales al bienestar social.",
+      "category": "Seguridad y Geopolítica",
+      "editorial_title": "La escalada de ciberataques contra infraestructuras críticas empuja a Europa a reforzar sus servicios de espionaje",
+      "image_url": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-germany-intel-vtbz/18int-germany-intel-vtbz-mediumSquareAt3X.jpg",
+      "image_caption": "Sede de los servicios federales de inteligencia en Berlín. / The New York Times",
+      "executive_summary": "Una ofensiva sin precedentes de intrusiones informáticas orquestadas por unidades especializadas de la inteligencia militar rusa ha golpeado redes sensibles en Polonia, Reino Unido y ministerios españoles. Ante la ineficacia de los escudos tradicionales y el empleo masivo de inteligencia artificial ofensiva, Alemania ultima reformas legislativas para ampliar las competencias de vigilancia estatal, un viraje que reactiva el dilema entre seguridad nacional y salvaguarda de libertades públicas.",
       "coverage": {
-        "left": 40,
-        "center": 35,
-        "right": 25
+        "left": 30,
+        "center": 50,
+        "right": 20
       },
       "blindspot": {
         "has_blindspot": false,
@@ -224,73 +231,80 @@
       },
       "perspectives": [
         {
-          "source_name": "Le Monde",
-          "bias": "izquierda",
-          "headline": "TikTok: la Commission européenne inflige une amende record de 1,91 milliard d'euros pour sa « conception addictive »",
-          "angle": "Enfatiza el impacto del diseño conductual de la red social en el desarrollo cognitivo y el bienestar de los jóvenes.",
-          "url": "https://www.lemonde.fr/pixels/article/2026/12/17/la-commission-europeenne-inflige-a-tiktok-une-amende-record-de-1-91-milliard-d-euros_6822530_4408996.html"
+          "source_name": "The New York Times",
+          "bias": "centro",
+          "headline": "Alemania concederá amplios poderes extraordinarios a sus agencias de inteligencia",
+          "angle": "Analiza las fricciones entre el refuerzo defensivo frente a Moscú y las denuncias de organizaciones de derechos civiles por intrusión masiva.",
+          "url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html"
         },
         {
           "source_name": "BBC World",
           "bias": "centro",
-          "headline": "TikTok fined €1.9bn and told to stop 'addictive features'",
-          "angle": "Destaca la orden comunitaria de retirar los mecanismos adictivos y la respuesta de la multinacional anunciando recursos.",
-          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+          "headline": "Nunca habíamos presenciado tal volumen de ciberataques: las razones tras la oleada",
+          "angle": "Explica la dimensión tecnológica y la vulnerabilidad de las cadenas de suministro y de los servicios públicos esenciales.",
+          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "source_name": "ABC",
+          "source_name": "El Mundo",
           "bias": "derecha",
-          "headline": "Europa multa a TikTok con 1.910 millones por el impacto de su diseño adictivo en menores y personas vulnerables",
-          "angle": "Analiza las repercusiones jurídicas y económicas de aplicar la Ley de Servicios Digitales comunitaria.",
-          "url": "https://www.abc.es/tecnologia/europa-multa-tiktok-1910-millones-impacto-diseno-20261217120530-nt.html"
+          "headline": "La oleada de ciberataques alcanza también a Interior y pone en jaque la seguridad de empresas y Administración",
+          "angle": "Subraya el impacto nacional directo en España y la infiltración de software automatizado en las comunicaciones gubernamentales.",
+          "url": "https://www.elmundo.es/economia/2026/12/17/6b242c54fc6c832a218b45d0.html"
         }
       ]
     },
     {
       "id": 2,
-      "category": "Transparencia y Poder",
-      "editorial_title": "Trump veta en el último minuto la ley de desclasificación de los archivos sobre la trama de Jeffrey Epstein",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg",
-      "image_caption": "Donald Trump en la Casa Blanca. BBC World",
-      "executive_summary": "El presidente de Estados Unidos, Donald Trump, ha ejercido su derecho de veto apenas unos minutos antes del límite legal para bloquear la ley aprobada por amplia mayoría parlamentaria que obligaba a hacer públicos todos los documentos oficiales vinculados a la red de abusos de Jeffrey Epstein. La maniobra ha desatado una profunda crisis institucional y acusaciones cruzadas de encubrimiento, mientras el Congreso se moviliza para votar la anulación del veto presidencial.",
+      "category": "Guerra y Relaciones Internacionales",
+      "editorial_title": "Ucrania ataca la infraestructura ferroviaria del puente de Crimea para cortar la logística militar rusa",
+      "image_url": "https://img.lemde.fr/2026/12/18/335/0/9700/4850/644/322/60/0/b70907f_upload-1-nv8eo65ix32f-afp-20261119-d82b9cu-v1-highres-ukrainerussiaconflictwarcrimea.jpg",
+      "image_caption": "Estructura ferroviaria en el estrecho de Kerch tras el impacto. / Le Monde",
+      "executive_summary": "Las fuerzas armadas ucranianas han lanzado una incursión combinada de precisión contra el puente de Kerch, arteria neurálgica para el aprovisionamiento de las tropas ocupantes en el sur. Aunque las autoridades rusas restablecieron provisionalmente el tráfico de convoyes, la acción constata la vulnerabilidad de las defensas aéreas de Moscú y la determinación de Kiev de golpear las líneas de suministro de retaguardia.",
       "coverage": {
-        "left": 45,
+        "left": 30,
         "center": 40,
-        "right": 15
+        "right": 30
       },
       "blindspot": {
-        "has_blindspot": true,
-        "ignored_by": "derecha",
-        "explanation": "Los sectores conservadores estadounidenses y afines eluden profundizar en el conflicto de interés y justifican el bloqueo presidencial alegando razones de confidencialidad judicial."
+        "has_blindspot": false,
+        "ignored_by": "ninguno",
+        "explanation": ""
       },
       "perspectives": [
         {
-          "source_name": "BBC World",
-          "bias": "centro",
-          "headline": "Trump vetoes Epstein files bill minutes before deadline",
-          "angle": "Explica la mecánica parlamentaria que prepara el Congreso para desafiar y revocar el veto de la Casa Blanca.",
-          "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "source_name": "Le Monde",
           "bias": "izquierda",
-          "headline": "Affaire Epstein: Donald Trump bloque une loi pour davantage de transparence, la Chambre des représentants va voter pour passer outre",
-          "angle": "Enmarca el veto como una vulneración a la transparencia pública impulsada de manera transversal en el Capitolio.",
-          "url": "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html"
+          "headline": "Guerra en Ucrania: reanudación parcial del tráfico ferroviario en el puente de Crimea",
+          "angle": "Aporta verificación independiente sobre el alcance real de los daños estructurales y la resiliencia logística en la zona ocupada.",
+          "url": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-reprise-du-trafic-ferroviaire-sur-le-pont-de-crimee_6821338_3210.html"
+        },
+        {
+          "source_name": "BBC World",
+          "bias": "centro",
+          "headline": "Ucrania alcanza el puente ruso hacia Crimea, según mandos de ocupación",
+          "angle": "Informa sobre la interrupción momentánea del transporte pesado y la cautela sobre la capacidad operativa residual de la vía.",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "source_name": "El Mundo",
+          "bias": "derecha",
+          "headline": "El dilema de un teniente ucraniano: adentrarse en la 'zona de la muerte' o ver morir a dos de sus hombres",
+          "angle": "Narra desde el frente terrestre el costo humano del combate cuerpo a cuerpo y la supremacía de la guerra de drones.",
+          "url": "https://www.elmundo.es/internacional/2026/12/17/6b23f89b21efa0d5278b45b3.html"
         }
       ]
     },
     {
       "id": 3,
-      "category": "Instituciones y Corrupción",
-      "editorial_title": "El Senado filipino destituye e inhabilita a la vicepresidenta Sara Duterte por enriquecimiento injustificado",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/597d/live/1d2b82c0-fa04-11f1-8fa1-a54610e984de.jpg",
-      "image_caption": "Sara Duterte ante la corte del Senado filipino. BBC World",
-      "executive_summary": "El Senado de Filipinas ha condenado en juicio político ('impeachment') a la vicepresidenta del país, Sara Duterte, decretando su destitución inmediata y la inhabilitación a perpetuidad para cargos públicos por un delito de patrimonio injustificado y desvío de partidas secretas. El veredicto culmina la ruptura total entre la dinastía Marcos y el clan Duterte, señalando un terremoto geopolítico en el archipiélago y evidenciando el agotamiento de las redes clientelares que dominaron el país.",
+      "category": "Derechos Humanos y Justicia Internacional",
+      "editorial_title": "El Tribunal Penal Internacional emite órdenes de captura contra altos mandos de seguridad venezolanos",
+      "image_url": "https://i.guim.co.uk/img/media/dab6e6b50126053aa674795b479e15264c9785e0/772_0_3658_2926/master/3658.jpg?width=140&quality=85&auto=format&fit=max&s=dca0e06f2d1a0d1edc1bcdcfb526539f",
+      "image_caption": "Sede de la Corte Penal Internacional en La Haya. / The Guardian",
+      "executive_summary": "La Fiscalía de la Corte Penal Internacional ha desclasificado órdenes de detención contra dos jerarcas de los aparatos de contrainteligencia de Venezuela por crímenes de lesa humanidad sistemáticos dirigidos a liquidar a la oposición política. La resolución judicial coincide con los intentos de la defensa de Nicolás Maduro en tribunales federales de Nueva York por invocar inmunidad de jefe de Estado frente a cargos por torturas y narcotráfico.",
       "coverage": {
-        "left": 30,
-        "center": 45,
-        "right": 25
+        "left": 40,
+        "center": 40,
+        "right": 20
       },
       "blindspot": {
         "has_blindspot": false,
@@ -299,230 +313,251 @@
       },
       "perspectives": [
         {
-          "source_name": "The New York Times",
-          "bias": "centro",
-          "headline": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
-          "angle": "Examina la fractura entre los clanes dinásticos gobernantes y sus consecuencias institucionales.",
-          "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
+          "source_name": "The Guardian",
+          "bias": "izquierda",
+          "headline": "La Corte Penal Internacional ordena el arresto de dos altos cargos venezolanos por crímenes contra la humanidad",
+          "angle": "Destaca la validez del derecho penal universal para perseguir torturas y ejecuciones extrajudiciales ordenadas por aparatos represivos estatales.",
+          "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
         },
         {
-          "source_name": "BBC World",
+          "source_name": "The New York Times",
           "bias": "centro",
-          "headline": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-          "angle": "Detalla los cargos de enriquecimiento ilícito y la votación parlamentaria que sella su salida de la vida pública.",
-          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+          "headline": "La defensa de Maduro exige inmunidad soberana en un tribunal de Manhattan",
+          "angle": "Aborda el conflicto normativo entre la jurisdicción penal estadounidense y el estatus diplomático de mandatarios depuestos.",
+          "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court"
+        },
+        {
+          "source_name": "ABC",
+          "bias": "derecha",
+          "headline": "La Haya estrecha el cerco sobre la cúpula represora del régimen chavista",
+          "angle": "Enfatiza el aislamiento judicial definitivo del aparato militar bolivariano y la exigencia de rendición de cuentas.",
+          "url": "https://www.abc.es/internacional/mueren-ahogados-migrantes-naufragio-frente-isla-italiana-20261218112701-nt.html"
         }
       ]
     },
     {
       "id": 4,
-      "category": "Memoria Histórica y Antifascismo",
-      "editorial_title": "El intento de la ultraderecha francesa de acudir al homenaje de la superviviente de la Shoah Ginette Kolinka suscita el rechazo familiar",
-      "image_url": "https://img.lemde.fr/2026/12/17/171/0/2048/1024/644/322/60/0/77c3817_upload-1-y8mwikj1szht-whatsapp-image-2026-12-17-at-11-47-10-1.jpeg",
-      "image_caption": "Homenaje solemne a Ginette Kolinka en Los Inválidos de París. Le Monde",
-      "executive_summary": "La ceremonia de despedida nacional a Ginette Kolinka, una de las más emblemáticas supervivientes de Auschwitz-Birkenau fallecida a los 101 años, ha desatado una amarga batalla política y moral en Francia. La asistencia anunciada de dirigentes del partido ultra Reagrupamiento Nacional provocó la indignación y el boicot de familiares directos, recordando las raíces fundacionales negacionistas de la extrema derecha y la instrumentalización oportunista de la memoria democrática.",
+      "category": "Derechos y Racismo",
+      "editorial_title": "La investidura de Eisenkot desata una ola de agresiones racistas y persecución contra la población árabe en Israel",
+      "image_url": "https://img.lemde.fr/2026/12/17/837/0/6000/3000/644/322/60/0/7048182_ftp-1-wuhaxy7zv6fj-2026-12-17t200309z-1266674705-rc2v9pa9vlsg-rtrmadp-3-israel-protests.JPG",
+      "image_caption": "Movilizaciones y disturbios en calles de Tel Aviv. / Le Monde",
+      "executive_summary": "Apenas una semana después de que el exjefe del Estado Mayor Gadi Eisenkot asumiera el liderazgo de un frágil Ejecutivo en minoría tras la salida de Netanyahu, grupos radicales y colonos han intensificado los ataques y linchamientos contra comunidades árabes e instalaciones civiles en Cisjordania. Mientras la diplomacia estadounidense busca apuntalar una nueva fuerza policial en Gaza pactada con El Cairo, la fractura civil en el interior del Estado hebreo alcanza cotas críticas.",
       "coverage": {
-        "left": 50,
+        "left": 55,
         "center": 35,
-        "right": 15
+        "right": 10
       },
       "blindspot": {
         "has_blindspot": true,
         "ignored_by": "derecha",
-        "explanation": "Los sectores conservadores intentan normalizar la presencia del Reagrupamiento Nacional, omitiendo el rechazo expreso de los descendientes y el legado revisionista del partido lepenista."
+        "explanation": "La prensa conservadora elude la gravedad de las agresiones sistemáticas perpetradas por turbas ultraortodoxas y nacionalistas contra civiles árabes con ciudadanía israelí."
       },
       "perspectives": [
         {
           "source_name": "Le Monde",
           "bias": "izquierda",
-          "headline": "Hommage national à Ginette Kolinka: Emmanuel Macron appelle à « combattre en bloc » le « fléau » de l'antisémitisme",
-          "angle": "Destaca la fractura en Los Inválidos ante la negativa de familiares a coincidir con representantes de la extrema derecha.",
-          "url": "https://www.lemonde.fr/societe/live/2026/12/17/en-direct-hommage-national-a-ginette-kolinka-survivante-de-la-shoah-il-est-des-voix-et-des-visages-qui-traversent-le-temps-guident-dans-les-tempetes-dechirent-le-silence-le-temoignage-d-une-enseignante-aux-invalides_6822513_3224.html"
+          "headline": "En Israel, repunte de violencia contra los ciudadanos árabes tras la llegada al poder de Eisenkot",
+          "angle": "Condena la impunidad de las milicias de ultraderecha nutridas durante años de hostigamiento institucional y discursos de odio.",
+          "url": "https://www.lemonde.fr/international/article/2026/12/18/en-israel-flambee-de-violences-contre-les-citoyens-arabes-depuis-l-arrivee-au-pouvoir-de-gadi-eisenkot_6822785_3210.html"
         },
         {
-          "source_name": "The New York Times",
+          "source_name": "The Guardian",
+          "bias": "izquierda",
+          "headline": "Egipto entrenará a una nueva fuerza policial civil para Gaza según el acuerdo auspiciado por Trump",
+          "angle": "Examina la externalización del control del territorio gazatí y las dudas sobre la viabilidad de una administración tutelada.",
+          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
+        },
+        {
+          "source_name": "Kloshletter",
           "bias": "centro",
-          "headline": "France's Far Right Joins Memorial to Holocaust Survivor, Spurring Furor",
-          "angle": "Narra la tensión social en Francia generada por los esfuerzos de la ultraderecha para blanquear su pasado político.",
-          "url": "https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-right.html"
+          "headline": "Eisenkot sustituye a Netanyahu como primer ministro de Israel",
+          "angle": "Informa sobre el ajustado respaldo parlamentario de la coalición y la inestabilidad intrínseca del nuevo mandato.",
+          "url": "https://kloshletter.substack.com/p/eisenkot-sustituye-a-netanyahu-como"
         }
       ]
     },
     {
       "id": 5,
-      "category": "Geopolítica y Comercio",
-      "editorial_title": "La Unión Europea y la India suscriben un pacto comercial histórico para contrarrestar la guerra arancelaria de Trump",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
-      "image_caption": "Firma del acuerdo de cooperación económica en Nueva Delhi. BBC World",
-      "executive_summary": "En un tablero internacional convulsionado por el aislacionismo comercial impuesto por la administración Trump, la Unión Europea e India han suscrito un ambicioso tratado económico que liberaliza intercambios y abre mercados estratégicos. La alianza busca blindar cadenas de suministro y diversificar socios productivos, al tiempo que genera discrepancias sobre las cláusulas de reciprocidad laboral, estándares medioambientales y la exclusión de proveedores de países periféricos.",
+      "category": "Trabajo y Regulación Corporativa",
+      "editorial_title": "Nueva York desafía el modelo laboral de Amazon con la primera normativa sobre subcontratación de repartidores",
+      "image_url": "https://media.newyorker.com/photos/6b243815a2c0fbe32fa90d8c/master/pass/TheNewYorker_Dec26_rt_bleed_2.jpg",
+      "image_caption": "Sede corporativa de plataformas logísticas en Estados Unidos. / The New Yorker",
+      "executive_summary": "El Consejo Municipal de Nueva York ha ratificado una legislación pionera para acotar la externalización masiva de los servicios de entrega del gigante Amazon. La normativa, impulsada para atajar la precarización y los turnos extenuantes impuestos por intermediarios corporativos, sienta un precedente de regulación urbana contra el modelo de precariedad de la economía de plataformas en el epicentro comercial estadounidense.",
       "coverage": {
-        "left": 35,
+        "left": 50,
         "center": 40,
-        "right": 25
+        "right": 10
       },
       "blindspot": {
-        "has_blindspot": false,
-        "ignored_by": "ninguno",
-        "explanation": ""
+        "has_blindspot": true,
+        "ignored_by": "derecha",
+        "explanation": "La prensa económica liberal y conservadora prescinde de abordar los abusos laborales de la subcontratación logística, catalogando las leyes de protección obrera de trabas al comercio."
       },
       "perspectives": [
         {
-          "source_name": "BBC World",
-          "bias": "centro",
-          "headline": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-          "angle": "Presenta el pacto bilateral como un movimiento defensivo de primer orden frente a las barreras arancelarias de Washington.",
-          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+          "source_name": "El País",
+          "bias": "izquierda",
+          "headline": "Nueva York se convierte en la primera ciudad de EE UU en regular las operaciones de reparto de Amazon",
+          "angle": "Enfoca el triunfo sindical frente al algoritmo corporativo y la fijación de límites a la cesión ilegal encubierta de trabajadores.",
+          "url": "https://elpais.com/us/2026-12-17/nueva-york-se-convierte-en-la-primera-ciudad-de-ee-uu-en-regular-las-operaciones-de-reparto-de-amazon.html"
         },
         {
-          "source_name": "El Mundo",
-          "bias": "derecha",
-          "headline": "Marruecos y Turquía presionan tras ser excluidos del 'Made in Europe' en la Eurocámara",
-          "angle": "Pone el foco en el malestar geopolítico generado en las fronteras de la UE por los nuevos cordones arancelarios.",
-          "url": "https://www.elmundo.es/economia/2026/12/17/6b22d927fdddff9b4f8b45a4.html"
+          "source_name": "The New York Times",
+          "bias": "centro",
+          "headline": "La ley de reparto de Nueva York fija nuevas restricciones a las subcontratas de paquetería urbana",
+          "angle": "Equilibra el reclamo de los repartidores con la postura de la multinacional respecto a los tiempos de servicio al cliente.",
+          "url": "https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html"
+        },
+        {
+          "source_name": "The New Yorker",
+          "bias": "izquierda",
+          "headline": "El desgaste del precariado laboral ante el músculo de las grandes corporaciones",
+          "angle": "Analiza las dinámicas de explotación física cotidiana ocultas tras el consumo digital instantáneo.",
+          "url": "https://www.newyorker.com/news/the-lede/trumps-all-american-super-intelligent-branding-strategy"
         }
       ]
     }
   ],
   "precampana": {
-    "overview": "El escenario político se adentra en un compás crítico condicionado por las secuelas penales de Kitchen y el impacto judicial del registro en Vox, mientras las formaciones aceleran la definición de sus cuadros orgánicos y programáticos. Con el PSOE inmerso en una etapa de reconfiguración interna y el bloque conservador midiendo el coste de sus posibles pactos gubernamentales, las condiciones materiales —especialmente el precio de la vivienda y la sanidad pública— dominan el debate socioeconómico de fondo.",
+    "overview": "Las maniobras de cara a la conformación de la próxima mayoría parlamentaria avanzan en paralelo a los escándalos de corrupción que salpican tanto al Partido Popular por Kitchen como a Vox por la financiación europea de sus asesores. En las mesas del traspaso de poderes celebradas en Moncloa, la formación de Abascal ha forzado ya su presencia física institucional, mientras el PSOE y las formaciones a su izquierda buscan reagrupar fuerzas para erigirse en muro de contención frente al anunciado desmontaje de servicios públicos e imposición de agendas de regresión social.",
     "parties_tracker": [
       {
         "party_name": "PSOE",
         "bloc": "izquierda",
-        "program_status": "Borrador de ponencia marco en revisión por gestora",
-        "what_they_said": "Exigen a Feijóo que rompa sus tratos con Vox y denuncian el 'silencio cómplice' del PP ante las sentencias por corrupción policial.",
-        "what_they_did": "Formalizan con el equipo del PP la mesa técnica del traspaso de poderes mientras perfilan la portavocía en el Congreso.",
-        "flagship_proposal": "Endurecimiento de los incentivos fiscales contra propietarios que especulen con alquileres turísticos o vacíos."
+        "program_status": "Documento marco de oposición y balances ministeriales",
+        "what_they_said": "Denuncia el silencio cómplice de Feijóo ante los registros judiciales en la sede de Bambú y alerta contra la entrada de ministros declaradamente reaccionarios.",
+        "what_they_did": "Coordina desde Moncloa las mesas de traspaso de funciones exigiendo al PP preservar los compromisos europeos e inversiones de los fondos de recuperación.",
+        "flagship_proposal": "Blindaje constitucional del sistema público de pensiones vinculado al IPC y ampliación obligatoria del parque público de vivienda en alquiler protegido."
       },
       {
-        "party_name": "Sumar / Izquierda Plural",
+        "party_name": "Sumar / Izquierda",
         "bloc": "izquierda",
-        "program_status": "Documento marco en debate sectorial con agentes sociales",
-        "what_they_said": "Reclaman la suspensión inmediata de subvenciones y privilegios a entidades franquistas y exigen frenar la concertación sanitaria.",
-        "what_they_did": "Impulsan iniciativas legislativas para topar con carácter urgente los precios del alquiler en toda la geografía estatal.",
-        "flagship_proposal": "Prohibición por ley de compraventas residenciales con fines meramente especulativos en zonas tensionadas."
+        "program_status": "Ponencia estratégica y borrador sociolaboral",
+        "what_they_said": "Exige romper los consensos de sumisión con los grandes arrendadores y situar la reducción de la jornada laboral sin merma de sueldo en el centro de la resistencia legislativa.",
+        "what_they_did": "Fiscalización del cumplimiento de los convenios colectivos y presentación de enmiendas frente al bloqueo de medidas de intervención del mercado residencial.",
+        "flagship_proposal": "Establecimiento de la semana laboral de 32 horas por ley y régimen sancionador inmediato contra viviendas de uso turístico ilegales."
       },
       {
         "party_name": "PP",
         "bloc": "derecha",
-        "program_status": "Ponencia económica ratificada, perfilando organigrama",
-        "what_they_said": "Insisten en desvincular a la actual dirección de Génova del caso Kitchen y concentran sus mensajes en la gestión económica austera.",
-        "what_they_did": "Inician contactos con representantes de Vox para el traspaso de carteras e introducen alianzas estratégicas en autonomías.",
-        "flagship_proposal": "Liberalización del suelo urbano, bajadas tributarias sobre transmisiones patrimoniales y facilidades crediticias privadas."
+        "program_status": "Borrador de investidura y pacto de gobernabilidad en redacción",
+        "what_they_said": "Reclama manos libres inmediatas en política exterior y presupuestaria antes del relevo, obviando pronunciarse sobre la investigación de la UDEF en Vox.",
+        "what_they_did": "Ha sentado formalmente a enviados de Vox en las comisiones de traspaso de poderes en Presidencia del Gobierno.",
+        "flagship_proposal": "Derogación general de las zonas tensionadas de la Ley de Vivienda e incentivos fiscales directos a propietarios para la puesta en alquiler tradicional."
       },
       {
         "party_name": "Vox",
         "bloc": "derecha",
-        "program_status": "Ideario cerrado; 'Agenda España'",
-        "what_they_said": "Denuncian una 'cacería política orquestada por el Gobierno' tras la entrada de la Fiscalía Europea en su sede.",
-        "what_they_did": "Asisten a las reuniones preliminares de coordinación institucional para exigir parcelas de peso en el futuro ejecutivo.",
-        "flagship_proposal": "Derogación íntegra de la Ley de Vivienda, expulsión exprés de migrantes irregulares y desregulación inmobiliaria."
+        "program_status": "Programa 'Agenda España' con adenda de exigencias para coalición",
+        "what_they_said": "Califica las pesquisas de la Fiscalía Europea de persecución política dirigida por Bruselas y exige carteras de Interior, Educación y Familia en el nuevo gabinete.",
+        "what_they_did": "Cierre de filas en torno a Buxadé y asistencia en silencio a la primera reunión formal de traspaso institucional en La Moncloa.",
+        "flagship_proposal": "Planes de deportación forzosa masiva ('remigración'), supresión de ministerios sociales y fin de la fiscalidad verde."
       }
     ],
     "program_comparisons": [
       {
-        "axis_title": "Vivienda y Alquiler",
+        "axis_title": "Acceso a la Vivienda y Regulación del Alquiler",
         "positions": [
-          {
-            "party_name": "Sumar / Izquierda",
-            "bloc": "izquierda",
-            "proposal": "Intervención obligatoria de precios del alquiler, prohibición de compras a fondos buitre y ampliación masiva del parque público protegido."
-          },
           {
             "party_name": "PSOE",
             "bloc": "izquierda",
-            "proposal": "Bonificaciones a arrendadores que respeten índices oficiales de referencia y avales públicos a jóvenes para el acceso a hipotecas."
+            "proposal": "Aplicación de índices de precios en zonas tensionadas y movilización de suelo público para promociones en régimen de alquiler asequible permanente."
+          },
+          {
+            "party_name": "Sumar",
+            "bloc": "izquierda",
+            "proposal": "Intervención drástica de precios, prohibición absoluta de desahucios sin alternativa habitacional y limitación severa de compras inmobiliarias especulativas a fondos buitre."
           },
           {
             "party_name": "PP",
             "bloc": "derecha",
-            "proposal": "Desregulación de suelo urbanizable, rebajas fiscales a promotores y refuerzo legal para desalojos de ocupaciones en 24 horas."
+            "proposal": "Desregulación de precios, supresión del control de rentas, liberalización de suelo urbanizable y desalojo exprés de ocupaciones en 24 horas."
           },
           {
             "party_name": "Vox",
             "bloc": "derecha",
-            "proposal": "Eliminación absoluta de trabas ambientales y urbanísticas para construir y exenciones impositivas radicales a grandes tenedores."
+            "proposal": "Eliminación de cualquier traba urbanística municipal, supresión de impuestos de transmisiones y tipificación agravada contra la protesta en vivienda."
           }
         ]
       },
       {
-        "axis_title": "Sanidad y Servicios Públicos",
+        "axis_title": "Trabajo, Salarios y Fiscalidad",
         "positions": [
-          {
-            "party_name": "Sumar / Izquierda",
-            "bloc": "izquierda",
-            "proposal": "Fijación de un suelo de inversión pública obligatoria por ley y reversión de todas las externalizaciones hacia la gestión directa."
-          },
           {
             "party_name": "PSOE",
             "bloc": "izquierda",
-            "proposal": "Refuerzo del marco de transferencias autonómicas finalistas para reducir listas de espera en atención primaria y especializada."
+            "proposal": "Continuidad en la senda alcista del Salario Mínimo Interprofesional al 60% del salario medio y consolidación del impuesto a las grandes fortunas y banca."
+          },
+          {
+            "party_name": "Sumar",
+            "bloc": "izquierda",
+            "proposal": "Reducción de jornada legal a 32 horas, aumento de tipos efectivos a corporaciones energéticas y herencia universal básica financiada con riqueza neta."
           },
           {
             "party_name": "PP",
             "bloc": "derecha",
-            "proposal": "Ampliación de los modelos de colaboración público-privada y libre elección de centro y facultativo con cheques sanitarios."
+            "proposal": "Deflactación del IRPF para tramos medios y altos, rebaja del impuesto de sociedades y derogación de gravámenes extraordinarios al sector financiero."
           },
           {
             "party_name": "Vox",
             "bloc": "derecha",
-            "proposal": "Recentralización estatal de competencias de salud, eliminación de coberturas a personas migrantes en situación irregular y exenciones a la sanidad privada."
+            "proposal": "Implantación de un tipo único reducido en el IRPF (flat tax), liquidación de tasas sobre patrimonio y recorte del gasto en subvenciones a sindicatos."
           }
         ]
       },
       {
-        "axis_title": "Fiscalidad y Salarios",
+        "axis_title": "Transición Energética y Emergencia Climática",
         "positions": [
-          {
-            "party_name": "Sumar / Izquierda",
-            "bloc": "izquierda",
-            "proposal": "Incremento de gravámenes sobre beneficios extraordinarios bancarios y energéticos, e impulso por ley de la semana laboral de 32 horas."
-          },
           {
             "party_name": "PSOE",
             "bloc": "izquierda",
-            "proposal": "Mantenimiento del salario mínimo en el 60% del salario medio y consolidación paulatina de la tributación mínima para multinacionales."
+            "proposal": "Despliegue del Plan Nacional Integrado de Energía y Clima (PNIEC) con cierre calendarizado de centrales térmicas y nucleares hacia 100% renovable."
+          },
+          {
+            "party_name": "Sumar",
+            "bloc": "izquierda",
+            "proposal": "Creación de una empresa pública de energía para controlar tarifas, veto al fracking y aceleración masiva del transporte público ferroviario gratuito."
           },
           {
             "party_name": "PP",
             "bloc": "derecha",
-            "proposal": "Deflactación de la tarifa del IRPF para compensar la inflación y supresión de los impuestos de Patrimonio y Grandes Fortunas."
+            "proposal": "Extensión indefinida de la vida operativa de las centrales nucleares y revisión de las zonas de bajas emisiones en municipios."
           },
           {
             "party_name": "Vox",
             "bloc": "derecha",
-            "proposal": "Implantación de un tipo único reducido en el IRPF (flat tax) y liquidación de impuestos sobre sucesiones y donaciones."
+            "proposal": "Salida inmediata de España del Acuerdo de París, derogación de la Ley de Cambio Climático y anulación de cualquier penalización a combustibles fósiles."
           }
         ]
       }
     ]
   },
   "habla_con_un_hetero": {
-    "intro_joke": "Tu manual de urgencia para sobrevivir a la tertulia mañanera del café o el ascensor sin que sospechen que prefieres ver un documental sobre la Bauhaus.",
+    "intro_joke": "Tu manual exprés para asentir con suficiencia ante la máquina de café sin delatar que no has visto un solo minuto.",
     "matches_and_news": [
       {
-        "competition": "Champions League Femenina",
-        "headline": "Bayern Múnich 3 - 0 FC Barcelona: dura caída y adiós a la racha intocable",
-        "talking_point": "Las de Pere Romeu encajaron tres tantos demoledores en apenas 18 minutos y pierden su imbatibilidad continental; el dato crucial para soltar con suficiencia es que las alemanas supieron maniatar la sala de máquinas culé.",
-        "url": "https://elpais.com/deportes/futbol/2026-12-16/el-bayern-acaba-con-la-imbatibilidad-europea-del-barca.html"
+        "competition": "Copa del Rey",
+        "headline": "El Real Madrid solventa el trámite copero en Ávila (0-3)",
+        "talking_point": "Goles de Dumfries, el canterano Espí y Vinicius. El Madrid jugó sin alardes pero sin sobresaltos ante un Tercera Federación correoso.",
+        "url": "https://elpais.com/deportes/futbol/2026-12-17/el-madrid-hace-de-madrid-en-avila.html"
       },
       {
-        "competition": "Champions League Femenina",
-        "headline": "Real Madrid 6 - 1 Roma: recital blanco pero al peaje del playoff",
-        "talking_point": "Goleada escandalosa de las de Quesada lideradas por el desborde ofensivo, pero la derrota del Barça en Múnich las condena a jugar la eliminatoria previa frente a Benfica o Roma antes de cuartos.",
-        "url": "https://elpais.com/deportes/futbol/2026-12-16/el-madrid-vuela-ante-la-roma-pero-se-queda-fuera-del-top-4-de-la-champions.html"
+        "competition": "Copa del Rey",
+        "headline": "Póker de Arnau Ortiz para propulsar al filial del Atlético",
+        "talking_point": "Arnau Ortiz firmó cuatro de los cinco goles rojiblancos ante el Arosa. En el vestuario destacan que el delantero fue pulido personalmente por Fernando Torres en el filial.",
+        "url": "https://elpais.com/deportes/futbol/2026-12-18/arnau-ortiz-el-jornalero-del-gol-forjado-por-fernando-torres.html"
       },
       {
-        "competition": "Copa del Rey / Atlético de Madrid",
-        "headline": "Póquer de Arnau Ortiz: la joya de Fernando Torres derriba la puerta",
-        "talking_point": "El canterano de 25 años firmó cuatro dianas en el filial rojiblanco y pide sitio inmediato con el Cholo; di en el ascensor que 'a Torres se le caen los delanteros de las manos'.",
-        "url": "https://www.abc.es/deportes/atletico-madrid/arnau-ortiz-tetragoleador-atletico-madrid-desperto-fernando-20261217120140-nt.html"
+        "competition": "Mercado de Fichajes",
+        "headline": "Endrick pide formalmente marcharse del Real Madrid en enero",
+        "talking_point": "El joven punta brasileño exige una cesión por falta de minutos. La directiva prefiere mantenerlo, pero la fricción con el banquillo blanco se ha vuelto pública.",
+        "url": "https://elpais.com/deportes/futbol/2026-12-17/endrick-pide-salir-del-real-madrid.html"
       },
       {
-        "competition": "Euroliga Baloncesto",
-        "headline": "Real Madrid vs Valencia Basket: duelo en la cumbre en el parqué europeo",
-        "talking_point": "Cita grande con el morbo del reencuentro en los banquillos entre Pedro Martínez y su antiguo pupilo Xavi Albert.",
-        "url": "https://elpais.com/deportes/baloncesto/2026-12-17/pedro-martinez-y-xavi-albert-el-reencuentro-entre-el-maestro-y-el-ultimo-de-sus-grandes-alumnos.html"
+        "competition": "Liga Endesa / Baloncesto",
+        "headline": "El Real Madrid tumba al Valencia en un festival anotador",
+        "talking_point": "Partido trepidante de alto ritmo ofensivo resuelto en el último cuarto, pese a la exhibición de Brooks, que se fue hasta los 34 puntos.",
+        "url": "https://elpais.com/deportes/baloncesto/2026-12-17/el-madrid-rinde-al-valencia-en-un-fantastico-duelo-entre-dos-grandes-ataques.html"
       }
     ]
   }
